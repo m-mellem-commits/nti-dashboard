@@ -921,11 +921,28 @@ async function drawMap(D,M,fleet){
 
 (async()=>{try{const b=await (await fetch('team.jpg?t='+Date.now())).blob();el('bannerImg').style.backgroundImage='url('+URL.createObjectURL(b)+')';}catch(e){}})();
 
+function mergeLive(D, Lv){
+  if(!Lv || typeof Lv!=='object') return;
+  const newer=(a,b)=> a && (!b || new Date(a)>new Date(b));
+  if(Lv.weather && newer(Lv.weather.fetched, D.weather && D.weather.fetched)) D.weather=Lv.weather;
+  if(Array.isArray(Lv.positions) && Lv.positions.length >= (D.positions||[]).length) D.positions=Lv.positions;
+  if(Array.isArray(Lv.fleet) && Lv.fleet.length) D.fleet=Lv.fleet;
+  if(Lv.status && Lv.status!=='pre-race') D.status=Lv.status;
+  if(Lv.race){ for(const k of ['actualStart','trackerUrl']) if(Lv.race[k]) D.race[k]=Lv.race[k]; }
+  if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
+}
+
 let DATA=null;
 async function load(){
   try{
     const r = await fetch('data.json?t='+Date.now(), {cache:'no-store'});
-    DATA = await r.json(); render(DATA);
+    const D = await r.json();
+    // live.json (fra GitHub Actions) har ferskere vær/posisjon når den finnes
+    try{
+      const lr = await fetch('live.json?t='+Date.now(), {cache:'no-store'});
+      if(lr.ok){ const L2 = await lr.json(); mergeLive(D, L2); }
+    }catch(e){}
+    DATA = D; render(DATA);
   }catch(e){ el('status').querySelector('span').textContent=L.loadFail; console.error(e); }
 }
 load();
