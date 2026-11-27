@@ -216,7 +216,7 @@
    {
     "date": "2026-11-27",
     "code": 3,
-    "tmax": 22,
+    "tmax": 22.0,
     "tmin": 17.7,
     "windMax": 5.85,
     "windDir": 343
@@ -380,7 +380,7 @@
   "caption": "Nearly three years of planning. 15 days until we set off🌊🚣‍♂️",
   "likes": 78,
   "comments": 7,
-  "image": "latest-post.jpg"
+  "image": "posts/DgPlYs6I_eX.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
