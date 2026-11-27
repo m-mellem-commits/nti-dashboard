@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T20:11:34Z",
+ "updated": "2026-11-27T20:20:12Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -216,7 +216,7 @@
    {
     "date": "2026-11-27",
     "code": 3,
-    "tmax": 22.0,
+    "tmax": 22,
     "tmin": 17.7,
     "windMax": 5.85,
     "windDir": 343
