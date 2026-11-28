@@ -46,6 +46,7 @@ def weather(lat, lon, at_sea):
     if at_sea:
         out["location"] = "Midt i Atlanterhavet, " + fmt_pos(lat, lon, "no")
         out["location_en"] = "Mid-Atlantic, " + fmt_pos(lat, lon, "en")
+        out["location_hi"] = "अटलांटिक के बीच, " + fmt_pos(lat, lon, "en")
         try:
             m = get_json(("https://marine-api.open-meteo.com/v1/marine?latitude={:.3f}&longitude={:.3f}"
                           "&current=wave_height,swell_wave_height&daily=wave_height_max&timezone=UTC&forecast_days=4").format(lat, lon))
@@ -59,6 +60,7 @@ def weather(lat, lon, at_sea):
     else:
         out["location"] = "San Sebastián de La Gomera (startstedet)"
         out["location_en"] = "San Sebastián de La Gomera (start location)"
+        out["location_hi"] = "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
     return out
 
 
