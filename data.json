@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:40:41Z",
+ "updated": "2026-11-28T18:40:59Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-28T12:40:41Z",
+  "fetched": "2026-11-28T18:40:59Z",
   "current": {
-   "temp": 22.1,
-   "wind": 1.56,
-   "gust": 3.7,
-   "windDir": 45,
-   "code": 3,
-   "cloud": 86
+   "temp": 20.8,
+   "wind": 2.43,
+   "gust": 5.9,
+   "windDir": 351,
+   "code": 1,
+   "cloud": 45
   },
   "daily": [
    {
     "date": "2026-11-28",
     "code": 3,
-    "tmax": 22.5,
+    "tmax": 22.3,
     "tmin": 16.9,
-    "windMax": 3.79,
-    "windDir": 335
+    "windMax": 3.32,
+    "windDir": 336
    },
    {
     "date": "2026-11-29",
-    "code": 1,
-    "tmax": 23.1,
-    "tmin": 19.2,
-    "windMax": 5.79,
-    "windDir": 340
+    "code": 2,
+    "tmax": 23.2,
+    "tmin": 19.3,
+    "windMax": 5.44,
+    "windDir": 342
    },
    {
     "date": "2026-11-30",
-    "code": 3,
+    "code": 2,
     "tmax": 23.6,
-    "tmin": 18.9,
-    "windMax": 4.35,
-    "windDir": 336
+    "tmin": 18.8,
+    "windMax": 4.88,
+    "windDir": 335
    },
    {
     "date": "2026-12-01",
     "code": 2,
-    "tmax": 23.3,
-    "tmin": 18.4,
-    "windMax": 3.18,
-    "windDir": 325
+    "tmax": 23.1,
+    "tmin": 17.8,
+    "windMax": 3.27,
+    "windDir": 319
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -296,6 +296,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-11-28",
+    "text": "Ny selfievideo fra laget, to uker før start.",
+    "text_en": "New selfie video from the team, two weeks before the start.",
+    "text_hi": "टीम का नया सेल्फ़ी वीडियो, शुरुआत से दो हफ़्ते पहले।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgS25RgIsPD/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-27",
     "text": "Snart tre år med planlegging og 15 dager til avreise – båtsjekk og testroing gjenstår, og det begynner å føles veldig ekte.",
@@ -394,13 +402,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgPlYs6I_eX/",
-  "date": "2026-11-27",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgS25RgIsPD/",
+  "date": "2026-11-28",
   "type": "reel",
-  "caption": "Nearly three years of planning. 15 days until we set off🌊🚣‍♂️",
-  "likes": 100,
-  "comments": 7,
-  "image": "posts/DgPlYs6I_eX.jpg"
+  "caption": "",
+  "likes": 14,
+  "comments": 0,
+  "image": "posts/DgS25RgIsPD.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
