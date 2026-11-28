@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:40:59Z",
+ "updated": "2026-11-28T21:05:44Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-28T18:40:59Z",
+  "fetched": "2026-11-28T21:05:44Z",
   "current": {
-   "temp": 20.8,
-   "wind": 2.43,
-   "gust": 5.9,
-   "windDir": 351,
+   "temp": 20.4,
+   "wind": 3.3,
+   "gust": 7.4,
+   "windDir": 346,
    "code": 1,
-   "cloud": 45
+   "cloud": 42
   },
   "daily": [
    {
@@ -296,6 +296,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-11-28",
+    "text": "Laget på flyplassen med fulle bagasjetraller – badeleker, flagg og godt humør: «A happy boat is a fast boat».",
+    "text_en": "The team at the airport with loaded luggage trolleys – pool toys, flags and good spirits: “A happy boat is a fast boat”.",
+    "text_hi": "टीम हवाई अड्डे पर सामान से भरी ट्रॉलियों के साथ – पूल खिलौने, झंडे और अच्छा मूड: “A happy boat is a fast boat”।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgS887jIY4d/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-28",
     "text": "Ny selfievideo fra laget, to uker før start.",
@@ -402,13 +410,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgS25RgIsPD/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgS887jIY4d/",
   "date": "2026-11-28",
-  "type": "reel",
+  "type": "photo",
   "caption": "",
-  "likes": 14,
-  "comments": 0,
-  "image": "posts/DgS25RgIsPD.jpg"
+  "likes": 83,
+  "comments": 2,
+  "image": "posts/DgS887jIY4d.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
