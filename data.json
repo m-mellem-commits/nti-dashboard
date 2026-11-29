@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:40:54Z",
+ "updated": "2026-11-29T20:41:05Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,12 +206,12 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-29T18:40:54Z",
+  "fetched": "2026-11-29T20:41:05Z",
   "current": {
-   "temp": 21.1,
-   "wind": 4.66,
-   "gust": 11,
-   "windDir": 345,
+   "temp": 20.4,
+   "wind": 4.85,
+   "gust": 12.0,
+   "windDir": 338,
    "code": 1,
    "cloud": 31
   },
@@ -296,6 +296,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-11-29",
+    "text": "Første dag i San Sebastián: laget så båtene ligge klare i havna, opplevde julelysene i byen og spiste middag sammen.",
+    "text_en": "First day in San Sebastián: the team saw the boats lined up in the harbour, took in the Christmas lights in town and had dinner together.",
+    "text_hi": "सान सेबेस्टियन में पहला दिन: टीम ने बंदरगाह में कतार में खड़ी नावें देखीं, शहर की क्रिसमस रोशनी का आनंद लिया और साथ में खाना खाया।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgVg-v4CJ1O/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-29",
     "text": "Laget er på plass i La Gomera og har hatt første forberedelsesdag – med obligatorisk morgentrening før frokost.",
@@ -418,13 +426,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgVYxzECPNH/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgVg-v4CJ1O/",
   "date": "2026-11-29",
   "type": "photo",
-  "caption": "God morgen☀️Da er vi på plass i La Gomera, og har hatt vår første dag med forberedelser.",
-  "likes": 37,
-  "comments": 0,
-  "image": "posts/DgVYxzECPNH.jpg"
+  "caption": "First day in San Sebastián, and it’s starting to sink in that this is where we’ll row out into the Atlantic. 🌊",
+  "likes": 82,
+  "comments": 2,
+  "image": "posts/DgVg-v4CJ1O.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
