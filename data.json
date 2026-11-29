@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:05:39Z",
+ "updated": "2026-11-29T08:41:01Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-29T08:05:39Z",
+  "fetched": "2026-11-29T08:41:01Z",
   "current": {
-   "temp": 19.9,
+   "temp": 20.0,
    "wind": 4.32,
-   "gust": 9.8,
+   "gust": 10.4,
    "windDir": 347,
-   "code": 2,
-   "cloud": 45
+   "code": 1,
+   "cloud": 39
   },
   "daily": [
    {
@@ -414,8 +414,8 @@
   "date": "2026-11-28",
   "type": "photo",
   "caption": "",
-  "likes": 141,
-  "comments": 7,
+  "likes": 145,
+  "comments": 9,
   "image": "posts/DgS887jIY4d.jpg"
  },
  "notes_en": [
