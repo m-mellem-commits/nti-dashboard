@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:53:30Z",
+ "updated": "2026-11-30T20:29:25Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,31 +206,31 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-30T16:53:30Z",
+  "fetched": "2026-11-30T20:29:25Z",
   "current": {
-   "temp": 22.6,
-   "wind": 1.5,
-   "gust": 4.5,
-   "windDir": 4,
+   "temp": 20.0,
+   "wind": 3.05,
+   "gust": 5.4,
+   "windDir": 319,
    "code": 2,
-   "cloud": 61
+   "cloud": 75
   },
   "daily": [
    {
     "date": "2026-11-30",
-    "code": 2,
+    "code": 3,
     "tmax": 23.7,
-    "tmin": 19.3,
+    "tmin": 19.6,
     "windMax": 5.1,
-    "windDir": 338
+    "windDir": 337
    },
    {
     "date": "2026-12-01",
     "code": 3,
-    "tmax": 23.3,
+    "tmax": 23.5,
     "tmin": 18.3,
-    "windMax": 3.22,
-    "windDir": 335
+    "windMax": 3.2,
+    "windDir": 336
    },
    {
     "date": "2026-12-02",
@@ -438,8 +438,8 @@
   "date": "2026-11-30",
   "type": "reel",
   "caption": "We brought 480 kg of luggage from Norway to La Gomera👀👀 Safe to say we’ve got a bit of unpacking to do😅",
-  "likes": 53,
-  "comments": 2,
+  "likes": 92,
+  "comments": 3,
   "image": "posts/DgXnu3zIvNp.jpg"
  },
  "notes_en": [
