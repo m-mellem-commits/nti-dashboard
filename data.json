@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:40:55Z",
+ "updated": "2026-11-30T16:53:30Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-29T22:40:55Z",
+  "fetched": "2026-11-30T16:53:30Z",
   "current": {
-   "temp": 20.1,
-   "wind": 4.92,
-   "gust": 12.3,
-   "windDir": 336,
-   "code": 1,
-   "cloud": 33
+   "temp": 22.6,
+   "wind": 1.5,
+   "gust": 4.5,
+   "windDir": 4,
+   "code": 2,
+   "cloud": 61
   },
   "daily": [
    {
-    "date": "2026-11-29",
-    "code": 2,
-    "tmax": 23.5,
-    "tmin": 19.4,
-    "windMax": 4.97,
-    "windDir": 342
-   },
-   {
     "date": "2026-11-30",
-    "code": 3,
-    "tmax": 23.5,
+    "code": 2,
+    "tmax": 23.7,
     "tmin": 19.3,
-    "windMax": 4.92,
-    "windDir": 337
+    "windMax": 5.1,
+    "windDir": 338
    },
    {
     "date": "2026-12-01",
     "code": 3,
     "tmax": 23.3,
-    "tmin": 18.4,
-    "windMax": 3.26,
-    "windDir": 332
+    "tmin": 18.3,
+    "windMax": 3.22,
+    "windDir": 335
    },
    {
     "date": "2026-12-02",
     "code": 3,
-    "tmax": 23.3,
-    "tmin": 17.2,
-    "windMax": 3.12,
-    "windDir": 214
+    "tmax": 22.9,
+    "tmin": 17.4,
+    "windMax": 2.52,
+    "windDir": 293
+   },
+   {
+    "date": "2026-12-03",
+    "code": 3,
+    "tmax": 23.2,
+    "tmin": 17.6,
+    "windMax": 2.72,
+    "windDir": 308
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -296,6 +296,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-11-30",
+    "text": "Dag 2 på La Gomera: laget har med seg 480 kg bagasje fra Norge og har mye utpakking foran seg.",
+    "text_en": "Day 2 on La Gomera: the team brought 480 kg of luggage from Norway and has plenty of unpacking ahead.",
+    "text_hi": "ला गोमेरा पर दूसरा दिन: टीम नॉर्वे से 480 किलो सामान लेकर आई है और अब ढेर सारा सामान खोलना बाकी है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgXnu3zIvNp/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-29",
     "text": "Første dag i San Sebastián: laget så båtene ligge klare i havna, opplevde julelysene i byen og spiste middag sammen.",
@@ -426,13 +434,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgVg-v4CJ1O/",
-  "date": "2026-11-29",
-  "type": "photo",
-  "caption": "First day in San Sebastián, and it’s starting to sink in that this is where we’ll row out into the Atlantic. 🌊",
-  "likes": 135,
-  "comments": 5,
-  "image": "posts/DgVg-v4CJ1O.jpg"
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgXnu3zIvNp/",
+  "date": "2026-11-30",
+  "type": "reel",
+  "caption": "We brought 480 kg of luggage from Norway to La Gomera👀👀 Safe to say we’ve got a bit of unpacking to do😅",
+  "likes": 53,
+  "comments": 2,
+  "image": "posts/DgXnu3zIvNp.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
