@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:40:29Z",
+ "updated": "2026-12-01T21:16:40Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -32,12 +32,12 @@
  "positions": [],
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
-  "area": "Skagerrak",
-  "time": "2026-09-11T06:42:00Z",
+  "area": "San Sebastián de La Gomera",
+  "time": "2026-12-01T17:18:00Z",
   "speedKn": 0,
-  "note": "Siste AIS-melding er fra 11.09.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "The last AIS message is from 11/09/2026. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "अंतिम AIS संदेश 11/09/2026 का है। सटीक स्थिति MarineTraffic पर सशुल्क सदस्यता के पीछे है।"
+  "note": "AIS viser at AMPHITRITE ankom La Gomera 01.12.2026 kl. 11.23 UTC (havn: San Sebastián) og ligger stille (0 knop) før start. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE arrived in La Gomera on 01/12/2026 at 11:23 UTC (port: San Sebastián) and is stationary (0 knots) ahead of the start. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE 01/12/2026 को 11:23 UTC पर ला गोमेरा पहुँची (बंदरगाह: सान सेबेस्टियन) और शुरुआत से पहले स्थिर है (0 नॉट)। सटीक स्थिति MarineTraffic पर सशुल्क सदस्यता के पीछे है।"
  },
  "fleet": [
   {
@@ -206,31 +206,31 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-01T16:40:29Z",
+  "fetched": "2026-12-01T21:16:40Z",
   "current": {
-   "temp": 22.4,
-   "wind": 1.97,
-   "gust": 4.0,
-   "windDir": 24,
-   "code": 2,
-   "cloud": 54
+   "temp": 19.3,
+   "wind": 2.55,
+   "gust": 4.4,
+   "windDir": 315,
+   "code": 0,
+   "cloud": 17
   },
   "daily": [
    {
     "date": "2026-12-01",
     "code": 3,
     "tmax": 23.2,
-    "tmin": 18.2,
+    "tmin": 18.1,
     "windMax": 3.33,
-    "windDir": 335
+    "windDir": 336
    },
    {
     "date": "2026-12-02",
     "code": 3,
-    "tmax": 22.7,
-    "tmin": 17.2,
-    "windMax": 2.8,
-    "windDir": 266
+    "tmax": 23.2,
+    "tmin": 17.0,
+    "windMax": 2.98,
+    "windDir": 265
    },
    {
     "date": "2026-12-03",
@@ -254,6 +254,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-01",
+    "text": "Stemningen stiger på La Gomera: 121 roere i 40 lag fra 18 nasjoner gjør seg klare til start 12. desember – daglige oppdateringer i arrangørens stories.",
+    "text_en": "Excitement is building in La Gomera: 121 rowers in 40 teams from 18 nations are getting ready for the 12 December start – daily updates in the organiser's stories.",
+    "text_hi": "ला गोमेरा में उत्साह बढ़ रहा है: 18 देशों की 40 टीमों के 121 नाविक 12 दिसंबर की शुरुआत की तैयारी कर रहे हैं – आयोजक की स्टोरीज़ में रोज़ अपडेट।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/Dgau_LRNWIT/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-11-30",
     "text": "Hele flåten er ankommet La Gomera: 121 roere, 40 lag fra 18 nasjoner har fått velkomstbrief og startet forberedelser og båtinspeksjoner.",
@@ -454,7 +462,7 @@
   "date": "2026-11-30",
   "type": "reel",
   "caption": "I dag har det vært en lang, innholdsrik, og hektisk dag.",
-  "likes": 87,
+  "likes": 102,
   "comments": 1,
   "image": "posts/DgYVbcEI2Zj.jpg"
  },
