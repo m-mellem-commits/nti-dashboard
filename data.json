@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:40:19Z",
+ "updated": "2026-12-01T07:48:22Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-11-30T20:40:19Z",
+  "fetched": "2026-12-01T07:48:22Z",
   "current": {
-   "temp": 20.0,
-   "wind": 3.06,
-   "gust": 5.4,
-   "windDir": 322,
-   "code": 2,
-   "cloud": 67
+   "temp": 19.1,
+   "wind": 3.26,
+   "gust": 7.3,
+   "windDir": 317,
+   "code": 0,
+   "cloud": 4
   },
   "daily": [
    {
-    "date": "2026-11-30",
-    "code": 3,
-    "tmax": 23.7,
-    "tmin": 19.6,
-    "windMax": 5.1,
-    "windDir": 337
-   },
-   {
     "date": "2026-12-01",
     "code": 3,
-    "tmax": 23.5,
+    "tmax": 23.3,
     "tmin": 18.3,
-    "windMax": 3.2,
-    "windDir": 336
+    "windMax": 3.33,
+    "windDir": 334
    },
    {
     "date": "2026-12-02",
     "code": 3,
-    "tmax": 22.9,
-    "tmin": 17.4,
-    "windMax": 2.52,
-    "windDir": 293
+    "tmax": 23.1,
+    "tmin": 17.3,
+    "windMax": 2.94,
+    "windDir": 269
    },
    {
     "date": "2026-12-03",
     "code": 3,
-    "tmax": 23.2,
+    "tmax": 23.3,
     "tmin": 17.6,
-    "windMax": 2.72,
-    "windDir": 308
+    "windMax": 2.56,
+    "windDir": 290
+   },
+   {
+    "date": "2026-12-04",
+    "code": 2,
+    "tmax": 22.9,
+    "tmin": 18.5,
+    "windMax": 2.76,
+    "windDir": 345
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -254,6 +254,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-11-30",
+    "text": "Hele flåten er ankommet La Gomera: 121 roere, 40 lag fra 18 nasjoner har fått velkomstbrief og startet forberedelser og båtinspeksjoner.",
+    "text_en": "The whole fleet has arrived in La Gomera: 121 rowers in 40 teams from 18 nations got the welcome brief and started preparations and boat inspections.",
+    "text_hi": "पूरा बेड़ा ला गोमेरा पहुँच गया है: 18 देशों की 40 टीमों के 121 नाविकों को स्वागत ब्रीफ़िंग मिली और उन्होंने तैयारी व नाव निरीक्षण शुरू किया।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgYYUV_iHs_/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-11-18",
     "text": "Startlisten for Atlanterhavet 2026 har 40 lag: 6 solo, 7 par, 8 trioer, 18 firere og 1 femmer. Start 12. desember.",
@@ -296,6 +304,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-11-30",
+    "text": "Lang og hektisk dag på La Gomera: laget besto matinspeksjonen – mat for 55 dager, til sammen 1,3 millioner kalorier.",
+    "text_en": "A long, hectic day on La Gomera: the team passed the food inspection – food for 55 days, 1.3 million calories in total.",
+    "text_hi": "ला गोमेरा पर लंबा और व्यस्त दिन: टीम ने भोजन निरीक्षण पास किया – 55 दिनों का खाना, कुल 13 लाख कैलोरी।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgYVbcEI2Zj/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-30",
     "text": "Dag 2 på La Gomera: laget har med seg 480 kg bagasje fra Norge og har mye utpakking foran seg.",
@@ -434,13 +450,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgXnu3zIvNp/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgYVbcEI2Zj/",
   "date": "2026-11-30",
   "type": "reel",
-  "caption": "We brought 480 kg of luggage from Norway to La Gomera👀👀 Safe to say we’ve got a bit of unpacking to do😅",
-  "likes": 93,
-  "comments": 4,
-  "image": "posts/DgXnu3zIvNp.jpg"
+  "caption": "I dag har det vært en lang, innholdsrik, og hektisk dag.",
+  "likes": 61,
+  "comments": 0,
+  "image": "posts/DgYVbcEI2Zj.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
