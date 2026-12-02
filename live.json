@@ -2,14 +2,14 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-02T21:12:53Z",
+  "fetched": "2026-12-02T22:56:58Z",
   "current": {
-   "temp": 19.8,
-   "wind": 1.6,
-   "gust": 2.7,
-   "windDir": 274,
+   "temp": 18.7,
+   "wind": 2.35,
+   "gust": 3.9,
+   "windDir": 282,
    "code": 3,
-   "cloud": 89
+   "cloud": 100
   },
   "daily": [
    {
@@ -18,36 +18,36 @@
     "tmax": 23.5,
     "tmin": 17.0,
     "windMax": 2.92,
-    "windDir": 251
+    "windDir": 249
    },
    {
     "date": "2026-12-03",
     "code": 3,
-    "tmax": 23.2,
-    "tmin": 17.7,
-    "windMax": 2.62,
-    "windDir": 243
+    "tmax": 23.1,
+    "tmin": 17.6,
+    "windMax": 2.53,
+    "windDir": 241
    },
    {
     "date": "2026-12-04",
     "code": 3,
-    "tmax": 23.4,
-    "tmin": 17.6,
-    "windMax": 3.05,
-    "windDir": 253
+    "tmax": 23.0,
+    "tmin": 17.7,
+    "windMax": 2.76,
+    "windDir": 267
    },
    {
     "date": "2026-12-05",
-    "code": 2,
-    "tmax": 22.9,
-    "tmin": 18.0,
-    "windMax": 6.89,
-    "windDir": 186
+    "code": 3,
+    "tmax": 22.8,
+    "tmin": 17.8,
+    "windMax": 6.86,
+    "windDir": 185
    }
   ],
   "location": "San Sebastián de La Gomera (startstedet)",
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-02T21:12:53Z"
+ "updated": "2026-12-02T22:56:58Z"
 }
