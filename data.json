@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:58:00Z",
+ "updated": "2026-12-02T14:41:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -33,7 +33,7 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-02T13:42:00Z",
+  "time": "2026-12-02T14:05:00Z",
   "speedKn": 0,
   "note": "AIS viser at AMPHITRITE ligger stille (0 knop) i San Sebastián de La Gomera etter ankomst 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
   "note_en": "AIS shows AMPHITRITE stationary (0 knots) in San Sebastián de La Gomera after arriving on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-02T13:58:00Z",
+  "fetched": "2026-12-02T14:41:00Z",
   "current": {
    "temp": 23.2,
-   "wind": 2.44,
-   "gust": 5.1,
-   "windDir": 125,
+   "wind": 2.22,
+   "gust": 4.7,
+   "windDir": 126,
    "code": 3,
-   "cloud": 92
+   "cloud": 87
   },
   "daily": [
    {
@@ -486,7 +486,7 @@
   "date": "2026-12-01",
   "type": "reel",
   "caption": "1.2 million calories. That’s what it takes to row across the Atlantic🌊",
-  "likes": 67,
+  "likes": 69,
   "comments": 3,
   "image": "posts/DgbGADCIytR.jpg"
  },
