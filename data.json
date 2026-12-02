@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:16:40Z",
+ "updated": "2026-12-02T13:58:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -33,11 +33,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-01T17:18:00Z",
+  "time": "2026-12-02T13:42:00Z",
   "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE ankom La Gomera 01.12.2026 kl. 11.23 UTC (havn: San Sebastián) og ligger stille (0 knop) før start. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE arrived in La Gomera on 01/12/2026 at 11:23 UTC (port: San Sebastián) and is stationary (0 knots) ahead of the start. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "AIS के अनुसार AMPHITRITE 01/12/2026 को 11:23 UTC पर ला गोमेरा पहुँची (बंदरगाह: सान सेबेस्टियन) और शुरुआत से पहले स्थिर है (0 नॉट)। सटीक स्थिति MarineTraffic पर सशुल्क सदस्यता के पीछे है।"
+  "note": "AIS viser at AMPHITRITE ligger stille (0 knop) i San Sebastián de La Gomera etter ankomst 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE stationary (0 knots) in San Sebastián de La Gomera after arriving on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE 01/12/2026 को 11:23 UTC पर पहुँचने के बाद सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट)। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-01T21:16:40Z",
+  "fetched": "2026-12-02T13:58:00Z",
   "current": {
-   "temp": 19.3,
-   "wind": 2.55,
-   "gust": 4.4,
-   "windDir": 315,
-   "code": 0,
-   "cloud": 17
+   "temp": 23.2,
+   "wind": 2.44,
+   "gust": 5.1,
+   "windDir": 125,
+   "code": 3,
+   "cloud": 92
   },
   "daily": [
-   {
-    "date": "2026-12-01",
-    "code": 3,
-    "tmax": 23.2,
-    "tmin": 18.1,
-    "windMax": 3.33,
-    "windDir": 336
-   },
    {
     "date": "2026-12-02",
     "code": 3,
     "tmax": 23.2,
     "tmin": 17.0,
-    "windMax": 2.98,
-    "windDir": 265
+    "windMax": 2.64,
+    "windDir": 260
    },
    {
     "date": "2026-12-03",
     "code": 3,
-    "tmax": 23.1,
-    "tmin": 17.2,
-    "windMax": 2.52,
-    "windDir": 272
+    "tmax": 23.3,
+    "tmin": 17.6,
+    "windMax": 2.6,
+    "windDir": 286
    },
    {
     "date": "2026-12-04",
+    "code": 3,
+    "tmax": 23.0,
+    "tmin": 17.6,
+    "windMax": 2.83,
+    "windDir": 260
+   },
+   {
+    "date": "2026-12-05",
     "code": 2,
     "tmax": 22.9,
-    "tmin": 17.5,
-    "windMax": 2.69,
-    "windDir": 300
+    "tmin": 18.0,
+    "windMax": 7.29,
+    "windDir": 183
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -312,6 +312,30 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-01",
+    "text": "1,2 millioner kalorier: laget la ut all maten på kaia, pakket den i ukesposer og besto inspeksjonen – ett steg nærmere start.",
+    "text_en": "1.2 million calories: the team laid out all the food on the dock, packed it into weekly bags and passed the inspection – one step closer to the start.",
+    "text_hi": "12 लाख कैलोरी: टीम ने सारा खाना घाट पर फैलाया, साप्ताहिक थैलों में पैक किया और निरीक्षण पास किया – शुरुआत की ओर एक और कदम।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgbGADCIytR/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Oddbjørn teller og pakker måltider til overfarten – og mister tellingen etter 20.",
+    "text_en": "Oddbjørn counts and packs meals for the crossing – and loses count after 20.",
+    "text_hi": "ओडब्योर्न पार करने के लिए भोजन गिनते और पैक करते हैं – और 20 के बाद गिनती भूल जाते हैं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgbA4wpovmU/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Dag 2 på La Gomera: første offisielle løpsbriefing, tilgang til båten, utstyrssjekk og matinspeksjon, avsluttet med felles middag.",
+    "text_en": "Day 2 in La Gomera: first official race briefing, access to the boat, gear check and food inspection, rounded off with a dinner together.",
+    "text_hi": "ला गोमेरा में दिन 2: पहली आधिकारिक रेस ब्रीफ़िंग, नाव तक पहुँच, उपकरण जाँच और भोजन निरीक्षण, और अंत में साथ में डिनर।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgbAHMMCK5u/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-11-30",
     "text": "Lang og hektisk dag på La Gomera: laget besto matinspeksjonen – mat for 55 dager, til sammen 1,3 millioner kalorier.",
@@ -458,13 +482,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgYVbcEI2Zj/",
-  "date": "2026-11-30",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgbGADCIytR/",
+  "date": "2026-12-01",
   "type": "reel",
-  "caption": "I dag har det vært en lang, innholdsrik, og hektisk dag.",
-  "likes": 102,
-  "comments": 1,
-  "image": "posts/DgYVbcEI2Zj.jpg"
+  "caption": "1.2 million calories. That’s what it takes to row across the Atlantic🌊",
+  "likes": 67,
+  "comments": 3,
+  "image": "posts/DgbGADCIytR.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
