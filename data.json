@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:41:00Z",
+ "updated": "2026-12-03T15:35:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -33,11 +33,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-02T14:05:00Z",
+  "time": "2026-12-03T14:57:00Z",
   "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE ligger stille (0 knop) i San Sebastián de La Gomera etter ankomst 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE stationary (0 knots) in San Sebastián de La Gomera after arriving on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "AIS के अनुसार AMPHITRITE 01/12/2026 को 11:23 UTC पर पहुँचने के बाद सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट)। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
+  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera, hvor båten ankom 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera, where the boat arrived on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट), जहाँ नाव 01/12/2026 को 11:23 UTC पर पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-02T14:41:00Z",
+  "fetched": "2026-12-03T15:35:00Z",
   "current": {
-   "temp": 23.2,
-   "wind": 2.22,
-   "gust": 4.7,
-   "windDir": 126,
-   "code": 3,
-   "cloud": 87
+   "temp": 22.3,
+   "wind": 2.0,
+   "gust": 4.5,
+   "windDir": 127,
+   "code": 2,
+   "cloud": 76
   },
   "daily": [
    {
-    "date": "2026-12-02",
-    "code": 3,
-    "tmax": 23.2,
-    "tmin": 17.0,
-    "windMax": 2.64,
-    "windDir": 260
-   },
-   {
     "date": "2026-12-03",
     "code": 3,
-    "tmax": 23.3,
-    "tmin": 17.6,
-    "windMax": 2.6,
-    "windDir": 286
+    "tmax": 22.6,
+    "tmin": 17.7,
+    "windMax": 2.69,
+    "windDir": 213
    },
    {
     "date": "2026-12-04",
     "code": 3,
     "tmax": 23.0,
-    "tmin": 17.6,
-    "windMax": 2.83,
-    "windDir": 260
+    "tmin": 17.8,
+    "windMax": 3.47,
+    "windDir": 243
    },
    {
     "date": "2026-12-05",
-    "code": 2,
-    "tmax": 22.9,
-    "tmin": 18.0,
-    "windMax": 7.29,
-    "windDir": 183
+    "code": 3,
+    "tmax": 22.8,
+    "tmin": 17.8,
+    "windMax": 7.02,
+    "windDir": 188
+   },
+   {
+    "date": "2026-12-06",
+    "code": 3,
+    "tmax": 23.6,
+    "tmin": 17.7,
+    "windMax": 3.23,
+    "windDir": 289
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -254,6 +254,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-02",
+    "text": "Dag 3 for flåten: daglig briefing, fortsatt båtinspeksjoner og fotografering av offisielle lagbilder, som lanseres med ny nettside lørdag 5. desember.",
+    "text_en": "Day 3 for the fleet: daily briefing, ongoing boat inspections and shooting of official team photos, to be launched with a new website on Saturday 5 December.",
+    "text_hi": "बेड़े का तीसरा दिन: रोज़ की ब्रीफ़िंग, नावों का निरीक्षण जारी और आधिकारिक टीम फ़ोटो की शूटिंग, जो शनिवार 5 दिसंबर को नई वेबसाइट के साथ जारी होंगी।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgdMrFkiO-k/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-01",
     "text": "Stemningen stiger på La Gomera: 121 roere i 40 lag fra 18 nasjoner gjør seg klare til start 12. desember – daglige oppdateringer i arrangørens stories.",
@@ -312,6 +320,30 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-03",
+    "text": "Episode 1 av «Hva ville Chirag ha gjort?»: Chirag fra Karpe, fetter av Rakesh og Dippo, forteller hva turen betyr for familien hjemme.",
+    "text_en": "Episode 1 of “Hva ville Chirag ha gjort?”: Chirag from Karpe, cousin of Rakesh and Dippo, talks about what the crossing means to the family back home.",
+    "text_hi": "“Hva ville Chirag ha gjort?” का पहला एपिसोड: Karpe के Chirag, जो Rakesh और Dippo के चचेरे भाई हैं, बताते हैं कि यह सफ़र घर पर इंतज़ार कर रहे परिवार के लिए क्या मायने रखता है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgfU4TUoD2W/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Dansk mot norsk stil: det danske laget Row for Police Veterans har perfekt ordnede matposer, mens NTI-bordet er «organisert kaos».",
+    "text_en": "Danish vs. Norwegian style: the Danish team Row for Police Veterans has perfectly lined-up food bags, while the NTI table is “organised chaos”.",
+    "text_hi": "डेनिश बनाम नॉर्वेजियन अंदाज़: डेनिश टीम Row for Police Veterans के खाने के थैले एकदम क़तार में हैं, जबकि NTI की मेज़ पर “व्यवस्थित अव्यवस्था” है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgdiADtoXsg/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-02",
+    "text": "Dag 3 på La Gomera: alt utstyr ble tatt ut av båten og sjekket av inspektørene – noen småting skal fikses før laget blir klarert til start.",
+    "text_en": "Day 3 in La Gomera: all gear came out of the boat and was checked by the inspectors – a few small things to fix before the team is cleared to start.",
+    "text_hi": "ला गोमेरा में तीसरा दिन: सारा सामान नाव से निकालकर निरीक्षकों ने जाँचा – शुरुआत की मंज़ूरी से पहले कुछ छोटी चीज़ें ठीक करनी हैं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgdK9OTCGLi/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-12-01",
     "text": "1,2 millioner kalorier: laget la ut all maten på kaia, pakket den i ukesposer og besto inspeksjonen – ett steg nærmere start.",
@@ -482,13 +514,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgbGADCIytR/",
-  "date": "2026-12-01",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgfU4TUoD2W/",
+  "date": "2026-12-03",
   "type": "reel",
-  "caption": "1.2 million calories. That’s what it takes to row across the Atlantic🌊",
-  "likes": 69,
-  "comments": 3,
-  "image": "posts/DgbGADCIytR.jpg"
+  "caption": "As the team behind the camera at @wisemarketing.no, we’ve spent a lot of time with the NTI crew as they get ready for the crossing.",
+  "likes": 68,
+  "comments": 10,
+  "image": "posts/DgfU4TUoD2W.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
