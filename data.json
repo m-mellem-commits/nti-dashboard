@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:41:00Z",
+ "updated": "2026-12-03T20:45:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,12 +206,12 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-03T18:41:00Z",
+  "fetched": "2026-12-03T20:45:00Z",
   "current": {
-   "temp": 21.3,
-   "wind": 0.6,
-   "gust": 1.9,
-   "windDir": 90,
+   "temp": 19.9,
+   "wind": 1.43,
+   "gust": 2.8,
+   "windDir": 335,
    "code": 3,
    "cloud": 100
   },
@@ -254,6 +254,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-03",
+    "text": "Dag 4: over halve flåten er sjøsatt og ligger klar i marinaen i San Sebastián, og de siste sikkerhetsinspeksjonene er fullført.",
+    "text_en": "Day 4: over half the fleet is launched and lined up in the marina in San Sebastián, and the final compliance inspections are complete.",
+    "text_hi": "दिन 4: आधे से ज़्यादा बेड़ा पानी में उतर चुका है और सान सेबेस्टियन की मरीना में तैयार खड़ा है, और अंतिम अनुपालन निरीक्षण पूरे हो गए हैं।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/Dgf-L0ZiKQx/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-02",
     "text": "Dag 3 for flåten: daglig briefing, fortsatt båtinspeksjoner og fotografering av offisielle lagbilder, som lanseres med ny nettside lørdag 5. desember.",
@@ -320,6 +328,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-03",
+    "text": "Ny milepæl på La Gomera: mer fiksing og polering, fotoshoot – og båten ble heist på vannet.",
+    "text_en": "A new milestone on La Gomera: more fixing and polishing, a photo shoot – and the boat was lifted into the water.",
+    "text_hi": "ला गोमेरा पर नया पड़ाव: और मरम्मत व पॉलिश, फ़ोटोशूट – और नाव को पानी में उतारा गया।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgf5VO0CPj-/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-12-03",
     "text": "Episode 1 av «Hva ville Chirag ha gjort?»: Chirag fra Karpe, fetter av Rakesh og Dippo, forteller hva turen betyr for familien hjemme.",
@@ -514,13 +530,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgfU4TUoD2W/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgf5VO0CPj-/",
   "date": "2026-12-03",
-  "type": "reel",
-  "caption": "As the team behind the camera at @wisemarketing.no, we’ve spent a lot of time with the NTI crew as they get ready for the crossing.",
-  "likes": 191,
-  "comments": 24,
-  "image": "posts/DgfU4TUoD2W.jpg"
+  "type": "photo",
+  "caption": "I dag har det vært nok en fin dag m mer fiksing og polering av båt, fotoshoot og heising av båt på vannet.",
+  "likes": 44,
+  "comments": 1,
+  "image": "posts/Dgf5VO0CPj-.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
