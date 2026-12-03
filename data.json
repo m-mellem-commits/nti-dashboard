@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:40:00Z",
+ "updated": "2026-12-03T18:41:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -33,7 +33,7 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-03T16:34:00Z",
+  "time": "2026-12-03T16:51:00Z",
   "speedKn": 0,
   "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera, hvor båten ankom 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
   "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera, where the boat arrived on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-03T16:40:00Z",
+  "fetched": "2026-12-03T18:41:00Z",
   "current": {
-   "temp": 22.0,
-   "wind": 1.8,
-   "gust": 3.7,
-   "windDir": 124,
+   "temp": 21.3,
+   "wind": 0.6,
+   "gust": 1.9,
+   "windDir": 90,
    "code": 3,
-   "cloud": 83
+   "cloud": 100
   },
   "daily": [
    {
@@ -222,15 +222,15 @@
     "tmax": 22.6,
     "tmin": 17.7,
     "windMax": 2.69,
-    "windDir": 213
+    "windDir": 228
    },
    {
     "date": "2026-12-04",
     "code": 3,
-    "tmax": 23.0,
+    "tmax": 22.9,
     "tmin": 17.8,
-    "windMax": 3.47,
-    "windDir": 243
+    "windMax": 3.04,
+    "windDir": 269
    },
    {
     "date": "2026-12-05",
@@ -518,8 +518,8 @@
   "date": "2026-12-03",
   "type": "reel",
   "caption": "As the team behind the camera at @wisemarketing.no, we’ve spent a lot of time with the NTI crew as they get ready for the crossing.",
-  "likes": 138,
-  "comments": 20,
+  "likes": 191,
+  "comments": 24,
   "image": "posts/DgfU4TUoD2W.jpg"
  },
  "notes_en": [
