@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:45:00Z",
+ "updated": "2026-12-04T07:45:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-03T20:45:00Z",
+  "fetched": "2026-12-04T07:45:00Z",
   "current": {
-   "temp": 19.9,
-   "wind": 1.43,
-   "gust": 2.8,
-   "windDir": 335,
-   "code": 3,
-   "cloud": 100
+   "temp": 17.7,
+   "wind": 2.0,
+   "gust": 3.3,
+   "windDir": 267,
+   "code": 0,
+   "cloud": 0
   },
   "daily": [
    {
-    "date": "2026-12-03",
-    "code": 3,
-    "tmax": 22.6,
-    "tmin": 17.7,
-    "windMax": 2.69,
-    "windDir": 228
-   },
-   {
     "date": "2026-12-04",
-    "code": 3,
-    "tmax": 22.9,
-    "tmin": 17.8,
-    "windMax": 3.04,
-    "windDir": 269
+    "code": 80,
+    "tmax": 22.3,
+    "tmin": 17.7,
+    "windMax": 2.5,
+    "windDir": 243
    },
    {
     "date": "2026-12-05",
     "code": 3,
-    "tmax": 22.8,
-    "tmin": 17.8,
-    "windMax": 7.02,
-    "windDir": 188
+    "tmax": 22.6,
+    "tmin": 17.4,
+    "windMax": 7.05,
+    "windDir": 181
    },
    {
     "date": "2026-12-06",
+    "code": 2,
+    "tmax": 22.7,
+    "tmin": 17.5,
+    "windMax": 4.03,
+    "windDir": 258
+   },
+   {
+    "date": "2026-12-07",
     "code": 3,
-    "tmax": 23.6,
-    "tmin": 17.7,
-    "windMax": 3.23,
-    "windDir": 289
+    "tmax": 22.9,
+    "tmin": 17.9,
+    "windMax": 3.55,
+    "windDir": 311
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -534,7 +534,7 @@
   "date": "2026-12-03",
   "type": "photo",
   "caption": "I dag har det vært nok en fin dag m mer fiksing og polering av båt, fotoshoot og heising av båt på vannet.",
-  "likes": 44,
+  "likes": 120,
   "comments": 1,
   "image": "posts/Dgf5VO0CPj-.jpg"
  },
