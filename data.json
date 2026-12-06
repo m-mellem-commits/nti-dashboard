@@ -3,8 +3,8 @@
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-12T11:00:00Z",
-  "startNote": "Planlagt start 12.12.2026 kl. 11.00 UTC ifølge nedtellingen i den offisielle YB-trackeren (arrangøren kan utsette ved dårlig vær). Laget skrev 06.12.2026 at starten ser ut til å heller mot 11. desember – ikke bekreftet av arrangøren ennå.",
+  "start": "2026-12-12T08:00:00Z",
+  "startNote": "Planlagt start 12.12.2026 kl. 09:00 norsk tid (08:00 UTC) ifølge nedtellingen på arrangørens nettside og den offisielle trackeren. Arrangøren kan utsette ved dårlig vær; laget skrev 06.12. at starten kanskje flyttes til 11. desember.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "Planned start 12/12/2026 at 11:00 UTC according to the countdown on the official YB tracker (the organiser may postpone in bad weather). On 06/12/2026 the team wrote that the start looks to be leaning towards 11 December – not yet confirmed by the organiser.",
-  "startNote_hi": "आधिकारिक YB ट्रैकर की उलटी गिनती के अनुसार नियोजित शुरुआत 12/12/2026 को 11:00 UTC पर (ख़राब मौसम में आयोजक इसे टाल सकते हैं)। टीम ने 06/12/2026 को लिखा कि शुरुआत 11 दिसंबर की ओर जाती दिख रही है – आयोजक ने अभी इसकी पुष्टि नहीं की है।"
+  "startNote_en": "Planned start 12/12/2026 at 08:00 UTC (09:00 in Norway) according to the countdown on the organiser's website and the official tracker. The organiser may postpone in bad weather; on 06/12 the team wrote the start may move to 11 December.",
+  "startNote_hi": "आयोजक की वेबसाइट और आधिकारिक ट्रैकर की उलटी गिनती के अनुसार नियोजित शुरुआत 12/12/2026 को 08:00 UTC (नॉर्वे में 09:00) पर। ख़राब मौसम में आयोजक इसे टाल सकते हैं; टीम ने 06/12 को लिखा कि शुरुआत 11 दिसंबर हो सकती है।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -27,7 +27,60 @@
   "goal": "Slå den norske rekorden på 36 dager",
   "instagram": "https://www.instagram.com/worlds_toughest_row_nti/",
   "goal_en": "Beat the Norwegian record of 36 days",
-  "goal_hi": "36 दिनों का नॉर्वेजियन रिकॉर्ड तोड़ना"
+  "goal_hi": "36 दिनों का नॉर्वेजियन रिकॉर्ड तोड़ना",
+  "crew": [
+   {
+    "name": "Rakesh Patel",
+    "age": 51,
+    "role": "captain"
+   },
+   {
+    "name": "Kim Gulbrandsen",
+    "age": 52
+   },
+   {
+    "name": "Dipesh Aasbø-Patel",
+    "age": 48
+   },
+   {
+    "name": "Oddbjørn Rundtom",
+    "age": 50
+   }
+  ],
+  "story": "Fire venner som krysset Grønland på ski i 2022, og som nå tar fatt på havet. Budskapet deres: drømmer og eventyrlyst har ingen aldersgrense.",
+  "story_en": "Four friends who crossed Greenland on skis in 2022 and are now taking on the ocean. Their message: dreams and the urge to explore have no age limit.",
+  "story_hi": "चार दोस्त जिन्होंने 2022 में स्की पर ग्रीनलैंड पार किया था और अब समुद्र की चुनौती ले रहे हैं। उनका संदेश: सपनों और खोज की चाह की कोई उम्र सीमा नहीं होती।",
+  "charity": {
+   "name": "Born To Play",
+   "url": "https://borntoplay.no",
+   "text": "Gir barn og unge i Oslo gratis idrett og aktiviteter, og hjelp på veien ut i arbeid.",
+   "text_en": "Gives children and young people in Oslo free sport and activities, plus help into work.",
+   "text_hi": "ओस्लो के बच्चों और युवाओं को मुफ़्त खेल और गतिविधियाँ, और रोज़गार की ओर मदद देता है।"
+  },
+  "boatLengthM": 9.6,
+  "ybId": 25,
+  "links": [
+   {
+    "label": "norwegianteamindia.com",
+    "url": "https://norwegianteamindia.com/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/norwegianteamindia"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/"
+   },
+   {
+    "label": "World's Toughest Row",
+    "url": "https://www.worldstoughestrow.com/teams/norwegian-team-india/"
+   },
+   {
+    "label": "Tracker (YB)",
+    "url": "https://pro.yb.tl/wtrotlprhu26/"
+   }
+  ]
  },
  "positions": [],
  "lastKnown": {

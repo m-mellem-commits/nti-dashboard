@@ -16,8 +16,8 @@
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-12T11:00:00Z",
-  "startNote": "Planlagt start 12.12.2026 kl. 11.00 UTC ifølge nedtellingen i den offisielle YB-trackeren (arrangøren kan utsette ved dårlig vær). Laget skrev 06.12.2026 at starten ser ut til å heller mot 11. desember – ikke bekreftet av arrangøren ennå.",
+  "start": "2026-12-12T08:00:00Z",
+  "startNote": "Planlagt start 12.12.2026 kl. 09:00 norsk tid (08:00 UTC) ifølge nedtellingen på arrangørens nettside og den offisielle trackeren. Arrangøren kan utsette ved dårlig vær; laget skrev 06.12. at starten kanskje flyttes til 11. desember.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -29,8 +29,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "Planned start 12/12/2026 at 11:00 UTC according to the countdown on the official YB tracker (the organiser may postpone in bad weather). On 06/12/2026 the team wrote that the start looks to be leaning towards 11 December – not yet confirmed by the organiser.",
-  "startNote_hi": "आधिकारिक YB ट्रैकर की उलटी गिनती के अनुसार नियोजित शुरुआत 12/12/2026 को 11:00 UTC पर (ख़राब मौसम में आयोजक इसे टाल सकते हैं)। टीम ने 06/12/2026 को लिखा कि शुरुआत 11 दिसंबर की ओर जाती दिख रही है – आयोजक ने अभी इसकी पुष्टि नहीं की है।"
+  "startNote_en": "Planned start 12/12/2026 at 08:00 UTC (09:00 in Norway) according to the countdown on the organiser's website and the official tracker. The organiser may postpone in bad weather; on 06/12 the team wrote the start may move to 11 December.",
+  "startNote_hi": "आयोजक की वेबसाइट और आधिकारिक ट्रैकर की उलटी गिनती के अनुसार नियोजित शुरुआत 12/12/2026 को 08:00 UTC (नॉर्वे में 09:00) पर। ख़राब मौसम में आयोजक इसे टाल सकते हैं; टीम ने 06/12 को लिखा कि शुरुआत 11 दिसंबर हो सकती है।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -40,7 +40,60 @@
   "goal": "Slå den norske rekorden på 36 dager",
   "instagram": "https://www.instagram.com/worlds_toughest_row_nti/",
   "goal_en": "Beat the Norwegian record of 36 days",
-  "goal_hi": "36 दिनों का नॉर्वेजियन रिकॉर्ड तोड़ना"
+  "goal_hi": "36 दिनों का नॉर्वेजियन रिकॉर्ड तोड़ना",
+  "crew": [
+   {
+    "name": "Rakesh Patel",
+    "age": 51,
+    "role": "captain"
+   },
+   {
+    "name": "Kim Gulbrandsen",
+    "age": 52
+   },
+   {
+    "name": "Dipesh Aasbø-Patel",
+    "age": 48
+   },
+   {
+    "name": "Oddbjørn Rundtom",
+    "age": 50
+   }
+  ],
+  "story": "Fire venner som krysset Grønland på ski i 2022, og som nå tar fatt på havet. Budskapet deres: drømmer og eventyrlyst har ingen aldersgrense.",
+  "story_en": "Four friends who crossed Greenland on skis in 2022 and are now taking on the ocean. Their message: dreams and the urge to explore have no age limit.",
+  "story_hi": "चार दोस्त जिन्होंने 2022 में स्की पर ग्रीनलैंड पार किया था और अब समुद्र की चुनौती ले रहे हैं। उनका संदेश: सपनों और खोज की चाह की कोई उम्र सीमा नहीं होती।",
+  "charity": {
+   "name": "Born To Play",
+   "url": "https://borntoplay.no",
+   "text": "Gir barn og unge i Oslo gratis idrett og aktiviteter, og hjelp på veien ut i arbeid.",
+   "text_en": "Gives children and young people in Oslo free sport and activities, plus help into work.",
+   "text_hi": "ओस्लो के बच्चों और युवाओं को मुफ़्त खेल और गतिविधियाँ, और रोज़गार की ओर मदद देता है।"
+  },
+  "boatLengthM": 9.6,
+  "ybId": 25,
+  "links": [
+   {
+    "label": "norwegianteamindia.com",
+    "url": "https://norwegianteamindia.com/"
+   },
+   {
+    "label": "Facebook",
+    "url": "https://www.facebook.com/norwegianteamindia"
+   },
+   {
+    "label": "Instagram",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/"
+   },
+   {
+    "label": "World's Toughest Row",
+    "url": "https://www.worldstoughestrow.com/teams/norwegian-team-india/"
+   },
+   {
+    "label": "Tracker (YB)",
+    "url": "https://pro.yb.tl/wtrotlprhu26/"
+   }
+  ]
  },
  "positions": [],
  "lastKnown": {
@@ -659,6 +712,22 @@
   .langsw button{background:none;border:0;color:var(--ink2);font:600 12px Inter,'Noto Sans Devanagari',sans-serif;padding:6px 11px;cursor:pointer;letter-spacing:.04em}
   .langsw button.on{background:var(--accent);color:#1b0c05}
   .langsw button:focus-visible{outline:2px solid var(--orange);outline-offset:-2px}
+  .crewgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+  .crew-story{margin:0 0 12px;color:var(--ink);font-size:15px}
+  .crew{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .crew li{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .crew b{display:block;font-size:14px}
+  .crew small{color:var(--ink2);font-size:12px}
+  .crew .cap{color:var(--orange);font-weight:600}
+  .crew-charity small{display:block;color:var(--ink2);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+  .crew-charity a{font:700 20px Fraunces,'Noto Sans Devanagari',serif;color:var(--ink);text-decoration:none}
+  .crew-charity a:hover{text-decoration:underline}
+  .crew-charity p{margin:4px 0 10px;color:var(--ink2);font-size:13px}
+  .crew-boat{font-size:13px;color:var(--ink2);margin-bottom:10px}
+  .crew-links{display:flex;flex-wrap:wrap;gap:6px}
+  .crew-links a{font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--bg2);border-radius:99px;padding:4px 10px}
+  .crew-links a:hover{border-color:var(--accent)}
+  @media (max-width:900px){.crewgrid{grid-template-columns:1fr}.crew{grid-template-columns:repeat(2,1fr)}}
   .stripes{display:flex;flex-direction:column}
   .stripes i{display:block;height:4px}
   .brand{display:flex;align-items:center;gap:20px}
@@ -824,6 +893,21 @@
     </div>
   </section>
 
+  <section class="card crewcard" id="crewCard" style="margin-bottom:16px">
+    <h2 data-i18n="crewTitle"></h2>
+    <div class="crewgrid">
+      <div>
+        <p class="crew-story" id="crewStory"></p>
+        <ul class="crew" id="crewList"></ul>
+      </div>
+      <div class="crew-side">
+        <div class="crew-charity"><small data-i18n="rowingFor"></small><a id="charityLink" target="_blank" rel="noopener"></a><p id="charityText"></p></div>
+        <div class="crew-boat" id="crewBoat"></div>
+        <div class="crew-links" id="crewLinks"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="grid2b">
     <div class="card">
       <h2 data-i18n="orgTitle"></h2>
@@ -862,7 +946,7 @@ const I18N = {
   dtfTip:n=>`${n} km til mål`, mStart:'Start: La Gomera', mFinish:'Mål: Antigua',
   mapTitle:'Posisjon og flåten', mapAria:'Kart over Atlanterhavet med rute og båtposisjoner', lgRoute:'Rett linje start–mål', lgTrack:'NTI sitt spor', lgNow:'NTI nå', lgOthers:'Andre båter',
   standTitle:'Stilling', thTeam:'Lag', thClass:'Klasse', thDtf:'Til mål', th24:'24 t',
-  wxTitle:'Vær der de er', teamTitle:'Siste fra Norwegian Team India', igAlt:'Siste Instagram-innlegg', orgTitle:'Nyheter fra arrangøren', sponsorTitle:'Fra sponsorene' },
+  wxTitle:'Vær der de er', teamTitle:'Siste fra Norwegian Team India', igAlt:'Siste Instagram-innlegg', orgTitle:'Nyheter fra arrangøren', sponsorTitle:'Fra sponsorene', crewTitle:'Om laget', rowingFor:'Ror for', captain:'kaptein', age:a=>`${a} år`, boat:(m,n)=>`Båt: AMPHITRITE · ${m} m · nr. ${n} i trackeren` },
  en:{ locale:'en-GB', title:"Norwegian Team India – World's Toughest Row 2026",
   sub:'La Gomera → Antigua · Fours class · Boat: AMPHITRITE', loading:'Loading …', loadFail:'Could not load data',
   stFinished:'Finished!', stLive:'Race in progress', stPre:'Pre-race', updated:'Data updated ',
@@ -884,7 +968,7 @@ const I18N = {
   dtfTip:n=>`${n} km to finish`, mStart:'Start: La Gomera', mFinish:'Finish: Antigua',
   mapTitle:'Position and fleet', mapAria:'Map of the Atlantic with route and boat positions', lgRoute:'Straight line start–finish', lgTrack:'NTI track', lgNow:'NTI now', lgOthers:'Other boats',
   standTitle:'Standings', thTeam:'Team', thClass:'Class', thDtf:'To finish', th24:'24 h',
-  wxTitle:'Weather where they are', teamTitle:'Latest from Norwegian Team India', igAlt:'Latest Instagram post', orgTitle:'News from the organiser', sponsorTitle:'From the sponsors' },
+  wxTitle:'Weather where they are', teamTitle:'Latest from Norwegian Team India', igAlt:'Latest Instagram post', orgTitle:'News from the organiser', sponsorTitle:'From the sponsors', crewTitle:'About the team', rowingFor:'Rowing for', captain:'captain', age:a=>`age ${a}`, boat:(m,n)=>`Boat: AMPHITRITE · ${m} m · no. ${n} on the tracker` },
  hi:{ locale:'hi-IN', title:"Norwegian Team India – World's Toughest Row 2026",
   sub:'ला गोमेरा → एंटीगुआ · फोर्स वर्ग · नाव: AMPHITRITE', loading:'लोड हो रहा है …', loadFail:'डेटा लोड नहीं हो सका',
   stFinished:'फिनिश!', stLive:'रेस जारी है', stPre:'रेस से पहले', updated:'डेटा अपडेट: ',
@@ -906,7 +990,7 @@ const I18N = {
   dtfTip:n=>`फिनिश तक ${n} किमी`, mStart:'शुरुआत: ला गोमेरा', mFinish:'फिनिश: एंटीगुआ',
   mapTitle:'स्थिति और बेड़ा', mapAria:'अटलांटिक का नक्शा, मार्ग और नावों की स्थिति के साथ', lgRoute:'शुरुआत–फिनिश सीधी रेखा', lgTrack:'NTI का मार्ग', lgNow:'NTI अभी', lgOthers:'अन्य नावें',
   standTitle:'स्थिति तालिका', thTeam:'टीम', thClass:'वर्ग', thDtf:'फिनिश तक', th24:'24 घं',
-  wxTitle:'जहाँ वे हैं, वहाँ का मौसम', teamTitle:'Norwegian Team India से ताज़ा', igAlt:'नवीनतम Instagram पोस्ट', orgTitle:'आयोजक से समाचार', sponsorTitle:'प्रायोजकों से' }
+  wxTitle:'जहाँ वे हैं, वहाँ का मौसम', teamTitle:'Norwegian Team India से ताज़ा', igAlt:'नवीनतम Instagram पोस्ट', orgTitle:'आयोजक से समाचार', sponsorTitle:'प्रायोजकों से', crewTitle:'टीम के बारे में', rowingFor:'किसके लिए रो रहे हैं', captain:'कप्तान', age:a=>`उम्र ${a}`, boat:(m,n)=>`नाव: AMPHITRITE · ${m} मी · ट्रैकर पर नंबर ${n}` }
 };
 function pickLang(){
   const h=(location.hash||'').replace('#','').toLowerCase(); if(I18N[h]) return h;
@@ -1050,6 +1134,7 @@ function render(D){
   drawTable();
   el('fleetNote').textContent = ranked.length ? (fleet.some(f=>f.dtf_nm!=null) ? L.rankedYB : L.ranked) : L.unranked;
 
+  renderCrew(D.team);
   // Weather
   renderWx(D.weather);
 
@@ -1113,6 +1198,17 @@ async function renderIg(P){
     media.classList.toggle('noimg',!ok); }
 }
 
+function renderCrew(T){
+  const card=el('crewCard'); if(!T||!T.crew){card.style.display='none';return;} card.style.display='';
+  el('crewStory').textContent=tr(T,'story')||'';
+  const ul=el('crewList'); ul.innerHTML='';
+  T.crew.forEach(c=>{const li=document.createElement('li');li.append(txt(document.createElement('b'),c.name));
+    const sm=document.createElement('small'); sm.textContent=c.age?L.age(c.age):''; li.append(sm);
+    if(c.role==='captain'){const cp=document.createElement('small');cp.className='cap';cp.textContent=' · '+L.captain;li.append(cp);} ul.append(li);});
+  const ch=T.charity||{}; const a=el('charityLink'); a.textContent=ch.name||''; if(ch.url) a.href=ch.url; el('charityText').textContent=tr(ch,'text')||'';
+  el('crewBoat').textContent = T.boatLengthM ? L.boat(nf(T.boatLengthM,1),T.ybId||'') : '';
+  const ln=el('crewLinks'); ln.innerHTML=''; (T.links||[]).forEach(l=>{const x=document.createElement('a');x.href=l.url;x.target='_blank';x.rel='noopener';x.textContent=l.label;ln.append(x);});
+}
 const MAX_NEWS = 5;
 function renderNews(ul, items){
   ul.innerHTML='';
