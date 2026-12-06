@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T14:45:00Z",
+ "updated": "2026-12-06T09:40:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-12T12:00:00Z",
-  "startNote": "Planlagt start 12.12.2026 (klokkeslett ikke bekreftet; arrangøren kan utsette ved dårlig vær)",
+  "start": "2026-12-12T11:00:00Z",
+  "startNote": "Planlagt start 12.12.2026 kl. 11.00 UTC ifølge nedtellingen i den offisielle YB-trackeren (arrangøren kan utsette ved dårlig vær)",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -15,9 +15,9 @@
    "lat": 17.007,
    "lon": -61.762
   },
-  "trackerUrl": null,
-  "startNote_en": "Planned start 12/12/2026 (time not confirmed; the organiser may postpone in bad weather)",
-  "startNote_hi": "नियोजित शुरुआत 12/12/2026 (समय की पुष्टि नहीं; ख़राब मौसम में आयोजक इसे टाल सकते हैं)"
+  "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
+  "startNote_en": "Planned start 12/12/2026 at 11:00 UTC according to the countdown on the official YB tracker (the organiser may postpone in bad weather)",
+  "startNote_hi": "आधिकारिक YB ट्रैकर की उलटी गिनती के अनुसार नियोजित शुरुआत 12/12/2026 को 11:00 UTC पर (ख़राब मौसम में आयोजक इसे टाल सकते हैं)"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -33,11 +33,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-04T13:56:00Z",
+  "time": "2026-12-05T13:44:00Z",
   "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera, hvor båten ankom 01.12.2026 kl. 11.23 UTC. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera, where the boat arrived on 01/12/2026 at 11:23 UTC. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट), जहाँ नाव 01/12/2026 को 11:23 UTC पर पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
+  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera (siste signal 05.12.2026 kl. 13.44 UTC). Båten ankom 01.12.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera (last signal 05/12/2026 at 13:44 UTC). The boat arrived on 01/12/2026. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 05/12/2026 को 13:44 UTC)। नाव 01/12/2026 को पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -206,47 +206,47 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-04T14:30:00Z",
+  "fetched": "2026-12-06T09:30:00Z",
   "current": {
-   "temp": 22.0,
-   "wind": 1.64,
-   "gust": 5.2,
-   "windDir": 128,
-   "code": 3,
-   "cloud": 92
+   "temp": 20.9,
+   "wind": 1.66,
+   "gust": 5.9,
+   "windDir": 205,
+   "code": 0,
+   "cloud": 0
   },
   "daily": [
    {
-    "date": "2026-12-04",
-    "code": 3,
-    "tmax": 22.7,
-    "tmin": 17.4,
-    "windMax": 2.36,
-    "windDir": 273
-   },
-   {
-    "date": "2026-12-05",
-    "code": 3,
-    "tmax": 22.6,
-    "tmin": 17.3,
-    "windMax": 7.94,
-    "windDir": 182
-   },
-   {
     "date": "2026-12-06",
     "code": 3,
-    "tmax": 23.2,
-    "tmin": 17.5,
-    "windMax": 4.35,
-    "windDir": 247
+    "tmax": 23.8,
+    "tmin": 17.4,
+    "windMax": 4.3,
+    "windDir": 310
    },
    {
     "date": "2026-12-07",
     "code": 3,
-    "tmax": 23.4,
-    "tmin": 17.7,
-    "windMax": 3.32,
-    "windDir": 304
+    "tmax": 23.2,
+    "tmin": 18,
+    "windMax": 4.37,
+    "windDir": 337
+   },
+   {
+    "date": "2026-12-08",
+    "code": 3,
+    "tmax": 23.5,
+    "tmin": 18.3,
+    "windMax": 4.7,
+    "windDir": 350
+   },
+   {
+    "date": "2026-12-09",
+    "code": 2,
+    "tmax": 23.5,
+    "tmin": 17.2,
+    "windMax": 3.2,
+    "windDir": 323
    }
   ],
   "location_en": "San Sebastián de La Gomera (start location)",
@@ -254,6 +254,30 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-05",
+    "text": "Båtene er på vannet og nervene blir til fokus: de neste dagene gjennomfører lagene bekreftelsesroing for å sjekke at alle systemer virker.",
+    "text_en": "The boats are in the water and nerves are turning into focus: in the coming days the teams do their confirmatory rows to check that all systems work.",
+    "text_hi": "नावें पानी में हैं और घबराहट अब एकाग्रता में बदल रही है: अगले दिनों में टीमें पुष्टि-रोइंग करेंगी ताकि सभी सिस्टम ठीक काम करें।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgkwPNKCFtu/",
+    "source": "Instagram @worlds.toughest.row"
+   },
+   {
+    "date": "2026-12-05",
+    "text": "Arrangøren har lansert ny nettside med en live-side som lenker til den offisielle YB-trackeren for Atlantic 2026.",
+    "text_en": "The organiser has launched a new website with a live page linking to the official YB tracker for Atlantic 2026.",
+    "text_hi": "आयोजक ने नई वेबसाइट लॉन्च की है, जिसके लाइव पेज पर Atlantic 2026 के आधिकारिक YB ट्रैकर का लिंक है।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
+   {
+    "date": "2026-12-04",
+    "text": "«Endelig skjer det – ingen vei tilbake nå»: kort video fra La Gomera før start 12. desember.",
+    "text_en": "“It’s finally happening – no turning back now”: short video from La Gomera ahead of the 12 December start.",
+    "text_hi": "“आख़िरकार यह हो रहा है – अब पीछे मुड़ना नहीं”: 12 दिसंबर की शुरुआत से पहले ला गोमेरा से छोटा वीडियो।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/DgiIjviowkj/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-03",
     "text": "Dag 4: over halve flåten er sjøsatt og ligger klar i marinaen i San Sebastián, og de siste sikkerhetsinspeksjonene er fullført.",
@@ -328,6 +352,22 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-05",
+    "text": "Ny forberedelsesdag på La Gomera: morgentrening kl. 06, brief i teltet, mye fokus på sikkerhet og detaljer i båten – og kaptein Rakesh viser hvordan man lader batteriene.",
+    "text_en": "Another prep day on La Gomera: morning workout at 06:00, briefing in the tent, lots of focus on safety and boat details – and captain Rakesh shows how to recharge.",
+    "text_hi": "ला गोमेरा पर तैयारी का एक और दिन: सुबह 6 बजे कसरत, टेंट में ब्रीफ़िंग, सुरक्षा और नाव की बारीकियों पर ख़ास ध्यान – और कप्तान Rakesh दिखाते हैं कि बैटरी कैसे चार्ज करें।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgk2P1MCD0X/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-05",
+    "text": "Laget takker hovedpartner Delphi: et samarbeid bygget på felles verdier, og Delphi-navnet skal bæres 4 800 km over Atlanteren.",
+    "text_en": "The team thanks main partner Delphi: a partnership built on shared values, with the Delphi name to be carried 4,800 km across the Atlantic.",
+    "text_hi": "टीम ने मुख्य साझेदार Delphi को धन्यवाद दिया: साझा मूल्यों पर बनी साझेदारी, और Delphi का नाम अटलांटिक के पार 4,800 किमी तक जाएगा।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgkcKfEIiZr/",
+    "source": "Instagram @worlds_toughest_row_nti (samarbeid med Delphi / collab with Delphi)"
+   },
    {
     "date": "2026-12-03",
     "text": "Ny milepæl på La Gomera: mer fiksing og polering, fotoshoot – og båten ble heist på vannet.",
@@ -530,13 +570,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgf5VO0CPj-/",
-  "date": "2026-12-03",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgk2P1MCD0X/",
+  "date": "2026-12-05",
   "type": "photo",
-  "caption": "I dag har det vært nok en fin dag m mer fiksing og polering av båt, fotoshoot og heising av båt på vannet.",
-  "likes": 141,
-  "comments": 1,
-  "image": "posts/Dgf5VO0CPj-.jpg"
+  "caption": "Nok en fantastisk dag med forberedelser i La Gomera.",
+  "likes": 70,
+  "comments": 0,
+  "image": "posts/Dgk2P1MCD0X.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
