@@ -49,5 +49,213 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-06T20:56:46Z"
+ "updated": "2026-12-06T21:15:49Z",
+ "fleet": [
+  {
+   "name": "Force Atlantic",
+   "cls": "Fives",
+   "ybId": 39
+  },
+  {
+   "name": "Atlantic Aardvarks",
+   "cls": "Fours",
+   "ybId": 36
+  },
+  {
+   "name": "Atlantic Rowmance",
+   "cls": "Fours",
+   "ybId": 21
+  },
+  {
+   "name": "Atlantic Waterbirds",
+   "cls": "Fours",
+   "ybId": 28
+  },
+  {
+   "name": "Atlantx",
+   "cls": "Fours",
+   "ybId": 30
+  },
+  {
+   "name": "Blades of Oary",
+   "cls": "Fours",
+   "ybId": 32
+  },
+  {
+   "name": "Gurkha Salty Sappers",
+   "cls": "Fours",
+   "ybId": 37
+  },
+  {
+   "name": "HMS Oardacious",
+   "cls": "Fours",
+   "ybId": 27
+  },
+  {
+   "name": "Norwegian Team India",
+   "cls": "Fours",
+   "ybId": 25,
+   "isTeam": true
+  },
+  {
+   "name": "Oardinary Crew",
+   "cls": "Fours",
+   "ybId": 24
+  },
+  {
+   "name": "Oxford Data Plan Through The Blue",
+   "cls": "Fours",
+   "ybId": 20
+  },
+  {
+   "name": "Remiges V",
+   "cls": "Fours",
+   "ybId": 38
+  },
+  {
+   "name": "Rogue Wave",
+   "cls": "Fours",
+   "ybId": 34
+  },
+  {
+   "name": "Row for Police Veterans",
+   "cls": "Fours",
+   "ybId": 26
+  },
+  {
+   "name": "Row4Tomorrow",
+   "cls": "Fours",
+   "ybId": 35
+  },
+  {
+   "name": "The Racing Mos",
+   "cls": "Fours",
+   "ybId": 33
+  },
+  {
+   "name": "The Seabirds",
+   "cls": "Fours",
+   "ybId": 31
+  },
+  {
+   "name": "United4Hope",
+   "cls": "Fours",
+   "ybId": 40
+  },
+  {
+   "name": "You Row Girl",
+   "cls": "Fours",
+   "ybId": 29
+  },
+  {
+   "name": "Beyond the Blue",
+   "cls": "Pairs",
+   "ybId": 9
+  },
+  {
+   "name": "Claverdon Lions",
+   "cls": "Pairs",
+   "ybId": 11
+  },
+  {
+   "name": "One Row Live It",
+   "cls": "Pairs",
+   "ybId": 12
+  },
+  {
+   "name": "The Daisy Voyage",
+   "cls": "Pairs",
+   "ybId": 13
+  },
+  {
+   "name": "The Entrepreneur Ship",
+   "cls": "Pairs",
+   "ybId": 10
+  },
+  {
+   "name": "The Exploring Duo",
+   "cls": "Pairs",
+   "ybId": 8
+  },
+  {
+   "name": "gROW",
+   "cls": "Pairs",
+   "ybId": 7
+  },
+  {
+   "name": "C'OAR'nish Maid",
+   "cls": "Solo",
+   "ybId": 4
+  },
+  {
+   "name": "Firefly",
+   "cls": "Solo",
+   "ybId": 2
+  },
+  {
+   "name": "Out of the Ordinary",
+   "cls": "Solo",
+   "ybId": 3
+  },
+  {
+   "name": "Renate Solo",
+   "cls": "Solo",
+   "ybId": 1
+  },
+  {
+   "name": "Talia",
+   "cls": "Solo",
+   "ybId": 6
+  },
+  {
+   "name": "The Jolly Roger",
+   "cls": "Solo",
+   "ybId": 5
+  },
+  {
+   "name": "Blue Star Rowing",
+   "cls": "Trios",
+   "ybId": 22
+  },
+  {
+   "name": "Coastal Commanders",
+   "cls": "Trios",
+   "ybId": 15
+  },
+  {
+   "name": "Grannies on Waves",
+   "cls": "Trios",
+   "ybId": 19
+  },
+  {
+   "name": "Just Row With It",
+   "cls": "Trios",
+   "ybId": 14
+  },
+  {
+   "name": "Saltire Tides",
+   "cls": "Trios",
+   "ybId": 17
+  },
+  {
+   "name": "Team Spirit",
+   "cls": "Trios",
+   "ybId": 23
+  },
+  {
+   "name": "Trasna na dTonnta",
+   "cls": "Trios",
+   "ybId": 16
+  },
+  {
+   "name": "Wrekin OARsome",
+   "cls": "Trios",
+   "ybId": 18
+  }
+ ],
+ "race": {
+  "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
+  "courseKm": 4745.2
+ },
+ "status": "pre-race"
 }
