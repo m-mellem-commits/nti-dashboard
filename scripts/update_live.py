@@ -64,8 +64,129 @@ def weather(lat, lon, at_sea):
     return out
 
 
+YB_KEY = "wtrotlprhu26"            # https://pro.yb.tl/wtrotlprhu26/
+YB_BASE = "https://cf.yb.tl"
+TEAM_NAME = "Norwegian Team India"
+CLS = {"Solo": "Solo", "Pair": "Pairs", "Trio": "Trios", "Four": "Fours", "Five": "Fives"}
+
+
+def get_bytes(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": "nti-dashboard (github.com/m-mellem-commits/nti-dashboard)"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def decode_positions(buf):
+    """Avkoder YB Trackings binære posisjonsformat (AllPositions3/LatestPositions3).
+    Returnerer {team_id: [{"at": unix, "lat": .., "lon": ..}, ...]} sortert eldst først."""
+    import struct
+    if len(buf) < 5:
+        return {}
+    flags = buf[0]
+    has_alt, has_dtf, has_lap, has_pc = flags & 1, flags & 2, flags & 4, flags & 8
+    base = struct.unpack_from(">I", buf, 1)[0]
+    pos, out = 5, {}
+    while pos + 4 <= len(buf):
+        tid, n = struct.unpack_from(">HH", buf, pos); pos += 4
+        moments, prev = [], None
+        for _ in range(n):
+            m = {}
+            if buf[pos] & 0x80:
+                d, dlat, dlon = struct.unpack_from(">Hhh", buf, pos); pos += 6
+                if has_alt: pos += 2
+                if has_dtf:
+                    pos += 2
+                    if has_lap: pos += 1
+                if has_pc: pos += 2
+                m = {"at": prev["at"] - (d & 0x7FFF), "lat": prev["lat"] + dlat, "lon": prev["lon"] + dlon}
+            else:
+                t, lat, lon = struct.unpack_from(">Iii", buf, pos); pos += 12
+                if has_alt: pos += 2
+                if has_dtf:
+                    pos += 4
+                    if has_lap: pos += 1
+                if has_pc: pos += 4
+                m = {"at": base + t, "lat": lat, "lon": lon}
+            moments.append(m); prev = m
+        pts = [{"at": m["at"], "lat": m["lat"] / 1e5, "lon": m["lon"] / 1e5} for m in moments]
+        out[tid] = sorted(pts, key=lambda x: x["at"])
+    return out
+
+
+def plausible(pts):
+    """Sjekker at avkodede punkter ser ut som Atlanterhavet i desember-februar."""
+    if not pts:
+        return False
+    lo, hi = 1_796_000_000, 1_830_000_000   # ca. des 2026 – des 2027
+    return all(0 < p["lat"] < 40 and -70 < p["lon"] < -10 and lo < p["at"] < hi for p in pts)
+
+
+def iso(ts):
+    return datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def tracker(live, data):
-    """Plass for arrangørens tracker (YB Tracking). Legges inn når lenken for 2026 er publisert."""
+    """Henter stilling (og posisjoner når de finnes) fra arrangørens YB-tracker."""
+    try:
+        setup = get_json(f"{YB_BASE}/JSON/{YB_KEY}/RaceSetup")
+        lb = get_json(f"{YB_BASE}/JSON/{YB_KEY}/leaderboard")
+    except Exception as e:
+        print("tracker failed:", e, file=sys.stderr)
+        return live
+    tagname = {t["id"]: t["name"] for t in setup.get("tags", [])}
+    teams = {t["id"]: t for t in setup.get("teams", [])}
+    all_tag = next((t for t in lb.get("tags", []) if tagname.get(t["id"]) == "All Boats"), (lb.get("tags") or [None])[0])
+    rows = {r["id"]: r for r in (all_tag or {}).get("teams", [])}
+    me = next((t for t in teams.values() if t["name"].strip().lower() == TEAM_NAME.lower()), None)
+
+    # Posisjoner (tomt før start)
+    tracks, latest = {}, {}
+    try:
+        tracks = decode_positions(get_bytes(f"{YB_BASE}/BIN/{YB_KEY}/AllPositions3"))
+        bad = [tid for tid, pts in tracks.items() if pts and not plausible(pts)]
+        if bad:
+            print("positions look wrong, ignoring:", bad[:5], file=sys.stderr); tracks = {}
+        latest = {tid: pts[-1] for tid, pts in tracks.items() if pts}
+    except Exception as e:
+        print("positions failed:", e, file=sys.stderr)
+
+    course_m = max((r.get("dtf") or 0) for r in rows.values()) if rows else 0
+    fleet = []
+    for tid, t in teams.items():
+        r = rows.get(tid, {})
+        cls = next((CLS[tagname[g]] for g in t.get("tags", []) if tagname.get(g) in CLS), "")
+        f = {"name": t["name"].strip(), "cls": cls, "ybId": tid}
+        if t is me: f["isTeam"] = True
+        if r.get("dtf") is not None and (r.get("started") or tid in latest):
+            f["dtf_nm"] = round(r["dtf"] / 1852, 1)
+            f["km24"] = round((r.get("d24") or 0) / 1000, 1)
+            f["rankYB"] = r.get("rankR")
+        if tid in latest:
+            f["lat"], f["lon"] = round(latest[tid]["lat"], 4), round(latest[tid]["lon"], 4)
+        if r.get("status") and r["status"] != "RACING": f["status"] = r["status"]
+        fleet.append(f)
+    if fleet:
+        live["fleet"] = sorted(fleet, key=lambda f: (f["cls"], f["name"]))
+
+    race = live.setdefault("race", {})
+    race["trackerUrl"] = f"https://pro.yb.tl/{YB_KEY}/"
+    if course_m: race["courseKm"] = round(course_m / 1000, 1)
+    if me:
+        # Planlagt starttid i tracker-dataene kan være en plassholder; den settes bare når laget faktisk har startet.
+        r = rows.get(me["id"], {})
+        started = bool(r.get("started") or me.get("started") or me["id"] in latest)
+        if started:
+            race["actualStart"] = iso(me["start"])
+            live["status"] = "finished" if (r.get("status") or "").upper() == "FINISHED" else "racing"
+        else:
+            live["status"] = "pre-race"
+        if r and started:
+            live["team"] = {"dtf_nm": round(r["dtf"] / 1852, 1), "km24": round((r.get("d24") or 0) / 1000, 1),
+                            "rank": r.get("rankR"),
+                            "fetched": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        pts = tracks.get(me["id"]) or []
+        if pts:
+            live["positions"] = [{"t": iso(p["at"]), "lat": round(p["lat"], 4), "lon": round(p["lon"], 4), "source": "YB Tracking"} for p in pts][-2000:]
     return live
 
 
