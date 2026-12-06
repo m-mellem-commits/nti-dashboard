@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:40:37Z",
+ "updated": "2026-12-06T12:40:38Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,12 +206,12 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-06T10:40:37Z",
+  "fetched": "2026-12-06T12:40:38Z",
   "current": {
-   "temp": 22.6,
-   "wind": 2.15,
-   "gust": 5.1,
-   "windDir": 158,
+   "temp": 23.6,
+   "wind": 2.88,
+   "gust": 5.8,
+   "windDir": 146,
    "code": 0,
    "cloud": 0
   },
@@ -219,18 +219,18 @@
    {
     "date": "2026-12-06",
     "code": 3,
-    "tmax": 23.8,
+    "tmax": 23.9,
     "tmin": 17.4,
-    "windMax": 4.3,
+    "windMax": 4.93,
     "windDir": 310
    },
    {
     "date": "2026-12-07",
     "code": 3,
-    "tmax": 23.2,
-    "tmin": 18,
+    "tmax": 23.1,
+    "tmin": 18.2,
     "windMax": 4.37,
-    "windDir": 337
+    "windDir": 338
    },
    {
     "date": "2026-12-08",
@@ -574,8 +574,8 @@
   "date": "2026-12-05",
   "type": "photo",
   "caption": "Nok en fantastisk dag med forberedelser i La Gomera.",
-  "likes": 72,
-  "comments": 0,
+  "likes": 79,
+  "comments": 1,
   "image": "posts/Dgk2P1MCD0X.jpg"
  },
  "notes_en": [
