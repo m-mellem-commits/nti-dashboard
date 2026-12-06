@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:40:38Z",
+ "updated": "2026-12-06T20:45:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-06T18:40:38Z",
+  "fetched": "2026-12-06T20:45:00Z",
   "current": {
-   "temp": 21.0,
-   "wind": 3.28,
-   "gust": 7.8,
-   "windDir": 348,
+   "temp": 20.2,
+   "wind": 3.22,
+   "gust": 7.5,
+   "windDir": 330,
    "code": 0,
-   "cloud": 11
+   "cloud": 53
   },
   "daily": [
    {
@@ -352,6 +352,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-06",
+    "text": "Starlink er montert på båten, så laget kan holde kontakten hjemme og dele turen over Atlanteren – men Netflix hver kveld blir det neppe.",
+    "text_en": "Starlink has been installed on the boat so the team can stay in touch with home and share the Atlantic crossing – though Netflix every night is unlikely.",
+    "text_hi": "नाव पर Starlink लगा दिया गया है ताकि टीम घर से जुड़ी रहे और अटलांटिक पार करने का सफ़र साझा कर सके – हालाँकि हर रात Netflix शायद नहीं होगा।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgnhyAAInem/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-12-06",
     "text": "Laget forteller om hvordan de har trent på å møte det uforutsette sammen – ledelse som omsorg og «a happy boat is a fast boat» – og skriver at starten ser ut til å heller mot 11. desember.",
@@ -578,13 +586,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgnD0mEiA_1/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgnhyAAInem/",
   "date": "2026-12-06",
-  "type": "photo",
-  "caption": "Det å bygge og investere i laget er viktig.",
-  "likes": 104,
-  "comments": 3,
-  "image": "posts/DgnD0mEiA_1.jpg"
+  "type": "reel",
+  "caption": "Starlink installed ✅ Netflix every night? Not quite… 😂",
+  "likes": 20,
+  "comments": 0,
+  "image": "posts/DgnhyAAInem.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
