@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:40:24Z",
+ "updated": "2026-12-06T18:40:38Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -206,14 +206,14 @@
   "location": "San Sebastián de La Gomera (startstedet)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-06T16:40:24Z",
+  "fetched": "2026-12-06T18:40:38Z",
   "current": {
-   "temp": 22.4,
-   "wind": 4.06,
-   "gust": 7.9,
-   "windDir": 10,
-   "code": 1,
-   "cloud": 43
+   "temp": 21.0,
+   "wind": 3.28,
+   "gust": 7.8,
+   "windDir": 348,
+   "code": 0,
+   "cloud": 11
   },
   "daily": [
    {
@@ -221,16 +221,16 @@
     "code": 3,
     "tmax": 23.4,
     "tmin": 17.4,
-    "windMax": 4.42,
-    "windDir": 300
+    "windMax": 4.84,
+    "windDir": 302
    },
    {
     "date": "2026-12-07",
     "code": 3,
-    "tmax": 22.7,
-    "tmin": 17.2,
+    "tmax": 23.0,
+    "tmin": 17.5,
     "windMax": 3.85,
-    "windDir": 326
+    "windDir": 330
    },
    {
     "date": "2026-12-08",
@@ -582,7 +582,7 @@
   "date": "2026-12-06",
   "type": "photo",
   "caption": "Det å bygge og investere i laget er viktig.",
-  "likes": 74,
+  "likes": 104,
   "comments": 3,
   "image": "posts/DgnD0mEiA_1.jpg"
  },
