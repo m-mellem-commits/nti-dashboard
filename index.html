@@ -1093,8 +1093,10 @@ function render(D){
   // Fleet ranking
   const fleet = (D.fleet||[]).map(f=>{const g={...f}; if(g.dtf_nm!=null) g.dtf=g.dtf_nm*KN; else if(g.lat!=null) g.dtf=hav(g,D.race.finishPoint); return g;});
   const me = fleet.find(f=>f.isTeam);
-  if(me && M.dtf!=null && me.dtf==null){ me.dtf=M.dtf; me.km24=M.km24; if(M.last){ me.lat=M.last.lat; me.lon=M.last.lon; } }
-  const ranked = fleet.filter(f=>f.dtf!=null).sort((a,b)=>a.dtf-b.dtf);
+  if(live && me && M.dtf!=null && me.dtf==null){ me.dtf=M.dtf; me.km24=M.km24; if(M.last){ me.lat=M.last.lat; me.lon=M.last.lon; } }
+  // Plassering vises først når løpet faktisk er i gang
+  const ranked = live ? fleet.filter(f=>f.dtf!=null).sort((a,b)=>a.dtf-b.dtf) : [];
+  if(!live) fleet.forEach(f=>{ delete f.dtf; delete f.rank; });
   ranked.forEach((f,i)=>f.rank=i+1);
   const clsRank = cls => ranked.filter(f=>f.cls===cls);
   const meClsRank = me && me.rank ? clsRank(me.cls).indexOf(me)+1 : null;
