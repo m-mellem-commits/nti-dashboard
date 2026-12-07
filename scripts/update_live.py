@@ -150,6 +150,11 @@ def tracker(live, data):
     except Exception as e:
         print("positions failed:", e, file=sys.stderr)
 
+    now_s = datetime.datetime.now(datetime.timezone.utc).timestamp()
+    def begun(t):
+        # Laget regnes som startet bare når den planlagte starttiden er passert (tracker-flagg alene er ikke nok)
+        st = t.get("start")
+        return bool(st) and st <= now_s + 600
     course_m = max((r.get("dtf") or 0) for r in rows.values()) if rows else 0
     fleet = []
     for tid, t in teams.items():
@@ -157,7 +162,7 @@ def tracker(live, data):
         cls = next((CLS[tagname[g]] for g in t.get("tags", []) if tagname.get(g) in CLS), "")
         f = {"name": t["name"].strip(), "cls": cls, "ybId": tid}
         if t is me: f["isTeam"] = True
-        if r.get("dtf") is not None and (r.get("started") or tid in latest):
+        if r.get("dtf") is not None and begun(t) and (r.get("started") or tid in latest):
             f["dtf_nm"] = round(r["dtf"] / 1852, 1)
             f["km24"] = round((r.get("d24") or 0) / 1000, 1)
             f["rankYB"] = r.get("rankR")
@@ -174,17 +179,18 @@ def tracker(live, data):
     if me:
         # Planlagt starttid i tracker-dataene kan være en plassholder; den settes bare når laget faktisk har startet.
         r = rows.get(me["id"], {})
-        started = bool(r.get("started") or me.get("started") or me["id"] in latest)
+        started = begun(me) and bool(r.get("started") or me.get("started") or me["id"] in latest)
         if started:
             race["actualStart"] = iso(me["start"])
             live["status"] = "finished" if (r.get("status") or "").upper() == "FINISHED" else "racing"
         else:
             live["status"] = "pre-race"
+            race.pop("actualStart", None); live.pop("team", None)
         if r and started:
             live["team"] = {"dtf_nm": round(r["dtf"] / 1852, 1), "km24": round((r.get("d24") or 0) / 1000, 1),
                             "rank": r.get("rankR"),
                             "fetched": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
-        pts = tracks.get(me["id"]) or []
+        pts = (tracks.get(me["id"]) or []) if started else []
         if pts:
             live["positions"] = [{"t": iso(p["at"]), "lat": round(p["lat"], 4), "lon": round(p["lon"], 4), "source": "YB Tracking"} for p in pts][-2000:]
     return live
