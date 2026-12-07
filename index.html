@@ -1062,7 +1062,7 @@ function applyOfficial(m,T,total){
 function render(D){
   const now = Date.now();
   const start = new Date(D.race.actualStart || D.race.start).getTime();
-  const live = D.status==='racing' || (D.positions||[]).length>0 && now>start;
+  const live = now>=start && (D.status==='racing' || D.status==='finished' || (D.positions||[]).length>0);
   const finished = D.status==='finished';
   const st = el('status');
   st.className = 'pill ' + (live?'live':'pre');
@@ -1271,10 +1271,15 @@ function mergeLive(D, Lv){
   if(Lv.weather && newer(Lv.weather.fetched, D.weather && D.weather.fetched)) D.weather=Lv.weather;
   if(Array.isArray(Lv.positions) && Lv.positions.length >= (D.positions||[]).length) D.positions=Lv.positions;
   if(Array.isArray(Lv.fleet) && Lv.fleet.length) D.fleet=Lv.fleet;
-  if(Lv.status && Lv.status!=='pre-race') D.status=Lv.status;
-  if(Lv.race){ for(const k of ['actualStart','trackerUrl','start','courseKm']) if(Lv.race[k]) D.race[k]=Lv.race[k]; }
-  if(Lv.team) D.teamLive=Lv.team;
-  if(Lv.status) D.status=Lv.status;
+  // Trackerdata regnes bare som «i gang» når starttiden faktisk er passert
+  const begun = Lv.race && Lv.race.actualStart && new Date(Lv.race.actualStart).getTime() <= Date.now();
+  if(Lv.race){ for(const k of ['trackerUrl','courseKm']) if(Lv.race[k]) D.race[k]=Lv.race[k]; if(begun) D.race.actualStart=Lv.race.actualStart; }
+  if(begun){
+    if(Lv.team) D.teamLive=Lv.team;
+    if(Lv.status) D.status=Lv.status;
+  } else if(Array.isArray(D.fleet)) {
+    D.fleet = D.fleet.map(f=>{ const g=Object.assign({},f); delete g.dtf_nm; delete g.km24; delete g.rankYB; delete g.lat; delete g.lon; return g; });
+  }
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
