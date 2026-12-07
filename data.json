@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T10:15:00Z",
+ "updated": "2026-12-07T16:50:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-10T08:00:00Z",
-  "startNote": "Starten er flyttet fram til torsdag 10.12.2026 (bekreftet 07.12.). Klokkeslettet er foreløpig satt til 09:00 norsk tid (08:00 UTC) og justeres når arrangøren melder nøyaktig tid.",
+  "start": "2026-12-10T11:10:00Z",
+  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Nedtellingen på worldstoughestrow.com viser kl. 12:10 norsk tid (11:10 UTC); arrangøren skriver på Instagram at nøyaktig starttid ennå ikke er bekreftet.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start has been brought forward to Thursday 10 December 2026 (confirmed 7 Dec). The time is provisionally set to 09:00 Norwegian time (08:00 UTC) and will be adjusted when the organiser announces the exact time.",
-  "startNote_hi": "शुरुआत अब गुरुवार 10 दिसंबर 2026 कर दी गई है (7 दिसंबर को पुष्टि)। समय फ़िलहाल नॉर्वे के समय अनुसार 09:00 (08:00 UTC) रखा गया है और आयोजक द्वारा सटीक समय घोषित होने पर बदला जाएगा।"
+  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The countdown on worldstoughestrow.com shows 12:10 Norwegian time (11:10 UTC); on Instagram the organiser says the exact start time is still to be confirmed.",
+  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। worldstoughestrow.com की उलटी गिनती नॉर्वे के समय अनुसार 12:10 (11:10 UTC) दिखाती है; आयोजक ने Instagram पर लिखा है कि सटीक समय की पुष्टि अभी बाक़ी है।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -257,56 +257,64 @@
  ],
  "weather": {
   "location": "San Sebastián de La Gomera (startstedet)",
+  "location_en": "San Sebastián de La Gomera (start location)",
+  "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-06T20:45:00Z",
+  "fetched": "2026-12-07T16:45:00Z",
   "current": {
-   "temp": 20.2,
-   "wind": 3.22,
-   "gust": 7.5,
-   "windDir": 330,
-   "code": 0,
-   "cloud": 53
+   "temp": 22.4,
+   "wind": 4.52,
+   "gust": 8.2,
+   "windDir": 5,
+   "code": 2,
+   "cloud": 76
   },
   "daily": [
    {
-    "date": "2026-12-06",
-    "code": 3,
-    "tmax": 23.4,
-    "tmin": 17.4,
-    "windMax": 4.84,
-    "windDir": 302
-   },
-   {
     "date": "2026-12-07",
     "code": 3,
-    "tmax": 23.0,
-    "tmin": 17.5,
-    "windMax": 3.85,
-    "windDir": 330
+    "tmax": 23.1,
+    "tmin": 18.5,
+    "windMax": 4.71,
+    "windDir": 345
    },
    {
     "date": "2026-12-08",
     "code": 3,
-    "tmax": 23.1,
-    "tmin": 18.7,
-    "windMax": 3.73,
-    "windDir": 350
+    "tmax": 22.8,
+    "tmin": 19.0,
+    "windMax": 4.9,
+    "windDir": 353
    },
    {
     "date": "2026-12-09",
+    "code": 2,
+    "tmax": 23.2,
+    "tmin": 17.8,
+    "windMax": 3.34,
+    "windDir": 342
+   },
+   {
+    "date": "2026-12-10",
     "code": 3,
-    "tmax": 22.9,
-    "tmin": 17.3,
-    "windMax": 3.37,
-    "windDir": 327
+    "tmax": 23.6,
+    "tmin": 18.7,
+    "windMax": 4.69,
+    "windDir": 334
    }
-  ],
-  "location_en": "San Sebastián de La Gomera (start location)",
-  "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
+  ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-07",
+    "text": "Ny start: løpsleder Carsten Heron har flyttet starten to dager fram til torsdag 10. desember av sikkerhetshensyn – klokkeslett kommer senere.",
+    "text_en": "New start: race director Carsten Heron has moved the start forward two days to Thursday 10 December for safety reasons – the time will follow.",
+    "text_hi": "नई शुरुआत: रेस डायरेक्टर Carsten Heron ने सुरक्षा कारणों से शुरुआत दो दिन पहले गुरुवार 10 दिसंबर कर दी है – समय बाद में बताया जाएगा।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgpHisQtsVx/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-05",
     "text": "Båtene er på vannet og nervene blir til fokus: de neste dagene gjennomfører lagene bekreftelsesroing for å sjekke at alle systemer virker.",
@@ -405,6 +413,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-07",
+    "text": "Ny startdato: arrangøren har fremskyndet starten på grunn av værprognosene, og laget skrur opp tempoet på de siste praktiske og mentale forberedelsene.",
+    "text_en": "New start date: the organiser has brought the start forward because of the weather forecasts, and the team is speeding up its final practical and mental preparations.",
+    "text_hi": "नई शुरुआती तारीख़: मौसम पूर्वानुमान के कारण आयोजक ने शुरुआत पहले कर दी है, और टीम अपनी आख़िरी व्यावहारिक और मानसिक तैयारियाँ तेज़ कर रही है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgpJ92AxM9h/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-12-06",
     "text": "Starlink er montert på båten, så laget kan holde kontakten hjemme og dele turen over Atlanteren – men Netflix hver kveld blir det neppe.",
@@ -639,13 +655,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgnhyAAInem/",
-  "date": "2026-12-06",
-  "type": "reel",
-  "caption": "Starlink installed ✅ Netflix every night? Not quite… 😂",
-  "likes": 20,
-  "comments": 0,
-  "image": "posts/DgnhyAAInem.jpg"
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgpJ92AxM9h/",
+  "date": "2026-12-07",
+  "type": "photo",
+  "caption": "NY DATO START!",
+  "likes": 59,
+  "comments": 6,
+  "image": "posts/DgpJ92AxM9h.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
