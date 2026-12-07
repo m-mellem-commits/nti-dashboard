@@ -2,31 +2,31 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-07T04:23:47Z",
+  "fetched": "2026-12-07T06:25:01Z",
   "current": {
-   "temp": 19.2,
-   "wind": 2.69,
-   "gust": 4.5,
-   "windDir": 315,
-   "code": 1,
-   "cloud": 34
+   "temp": 19.4,
+   "wind": 2.56,
+   "gust": 5.4,
+   "windDir": 329,
+   "code": 3,
+   "cloud": 64
   },
   "daily": [
    {
     "date": "2026-12-07",
     "code": 3,
-    "tmax": 23.3,
-    "tmin": 18.4,
-    "windMax": 4.36,
-    "windDir": 341
+    "tmax": 23.0,
+    "tmin": 19.3,
+    "windMax": 5.04,
+    "windDir": 347
    },
    {
     "date": "2026-12-08",
     "code": 3,
     "tmax": 22.9,
-    "tmin": 19.2,
-    "windMax": 4.5,
-    "windDir": 352
+    "tmin": 18.3,
+    "windMax": 4.54,
+    "windDir": 350
    },
    {
     "date": "2026-12-09",
@@ -49,7 +49,7 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-07T04:23:47Z",
+ "updated": "2026-12-07T06:25:01Z",
  "fleet": [
   {
    "name": "Force Atlantic",
