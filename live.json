@@ -2,12 +2,12 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-07T18:10:29Z",
+  "fetched": "2026-12-07T21:05:38Z",
   "current": {
-   "temp": 21.5,
-   "wind": 3.6,
-   "gust": 8.4,
-   "windDir": 358,
+   "temp": 20.7,
+   "wind": 4.81,
+   "gust": 11.0,
+   "windDir": 348,
    "code": 3,
    "cloud": 100
   },
@@ -49,13 +49,13 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-07T18:10:29Z",
+ "updated": "2026-12-07T21:05:38Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
-   "lat": 28.0887,
+   "lat": 28.0886,
    "lon": -17.1094
   },
   {
@@ -63,7 +63,7 @@
    "cls": "Fours",
    "ybId": 36,
    "lat": 28.0886,
-   "lon": -17.1092
+   "lon": -17.1093
   },
   {
    "name": "Atlantic Rowmance",
@@ -76,8 +76,8 @@
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0886,
+   "lon": -17.1091
   },
   {
    "name": "Atlantx",
@@ -98,7 +98,7 @@
    "cls": "Fours",
    "ybId": 37,
    "lat": 28.0886,
-   "lon": -17.1093
+   "lon": -17.1092
   },
   {
    "name": "HMS Oardacious",
@@ -112,35 +112,35 @@
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.109
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "lat": 28.0885,
-   "lon": -17.1089
+   "lat": 28.0886,
+   "lon": -17.109
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "lat": 28.0886,
-   "lon": -17.109
+   "lat": 28.0887,
+   "lon": -17.1094
   },
   {
    "name": "Remiges V",
    "cls": "Fours",
    "ybId": 38,
-   "lat": 28.0886,
+   "lat": 28.0887,
    "lon": -17.1093
   },
   {
    "name": "Rogue Wave",
    "cls": "Fours",
    "ybId": 34,
-   "lat": 28.0886,
+   "lat": 28.0888,
    "lon": -17.1092
   },
   {
@@ -161,15 +161,15 @@
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "lat": 28.0886,
-   "lon": -17.1092
+   "lat": 28.0904,
+   "lon": -17.1086
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "lat": 28.0887,
-   "lon": -17.1092
+   "lat": 28.0885,
+   "lon": -17.1091
   },
   {
    "name": "United4Hope",
@@ -183,7 +183,7 @@
    "cls": "Fours",
    "ybId": 29,
    "lat": 28.0886,
-   "lon": -17.109
+   "lon": -17.1091
   },
   {
    "name": "Beyond the Blue",
@@ -197,20 +197,20 @@
    "cls": "Pairs",
    "ybId": 11,
    "lat": 28.0885,
-   "lon": -17.1086
+   "lon": -17.1087
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "lat": 28.0885,
+   "lat": 28.0884,
    "lon": -17.1087
   },
   {
    "name": "The Daisy Voyage",
    "cls": "Pairs",
    "ybId": 13,
-   "lat": 28.0885,
+   "lat": 28.0884,
    "lon": -17.1087
   },
   {
@@ -225,7 +225,7 @@
    "cls": "Pairs",
    "ybId": 8,
    "lat": 28.0884,
-   "lon": -17.1088
+   "lon": -17.1086
   },
   {
    "name": "gROW",
@@ -246,21 +246,21 @@
    "cls": "Solo",
    "ybId": 2,
    "lat": 28.0884,
-   "lon": -17.1084
+   "lon": -17.1085
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
    "lat": 28.0884,
-   "lon": -17.1085
+   "lon": -17.1084
   },
   {
    "name": "Renate Solo",
    "cls": "Solo",
    "ybId": 1,
    "lat": 28.0884,
-   "lon": -17.1084
+   "lon": -17.1083
   },
   {
    "name": "Talia",
@@ -273,8 +273,8 @@
    "name": "The Jolly Roger",
    "cls": "Solo",
    "ybId": 5,
-   "lat": 28.0884,
-   "lon": -17.1085
+   "lat": 28.0885,
+   "lon": -17.1086
   },
   {
    "name": "Blue Star Rowing",
@@ -288,7 +288,7 @@
    "cls": "Trios",
    "ybId": 15,
    "lat": 28.0885,
-   "lon": -17.1088
+   "lon": -17.1089
   },
   {
    "name": "Grannies on Waves",
@@ -316,7 +316,7 @@
    "cls": "Trios",
    "ybId": 23,
    "lat": 28.0885,
-   "lon": -17.1089
+   "lon": -17.1088
   },
   {
    "name": "Trasna na dTonnta",
