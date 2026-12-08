@@ -2,14 +2,14 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T12:12:34Z",
+  "fetched": "2026-12-08T13:28:33Z",
   "current": {
-   "temp": 22.3,
-   "wind": 2.01,
-   "gust": 5.2,
-   "windDir": 354,
-   "code": 3,
-   "cloud": 100
+   "temp": 22.8,
+   "wind": 2.4,
+   "gust": 6.3,
+   "windDir": 360,
+   "code": 2,
+   "cloud": 92
   },
   "daily": [
    {
@@ -49,34 +49,34 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-08T12:12:34Z",
+ "updated": "2026-12-08T13:28:33Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
-   "lat": 28.0886,
+   "lat": 28.0889,
    "lon": -17.1094
   },
   {
    "name": "Atlantic Aardvarks",
    "cls": "Fours",
    "ybId": 36,
-   "lat": 28.0886,
-   "lon": -17.1093
+   "lat": 28.0887,
+   "lon": -17.1092
   },
   {
    "name": "Atlantic Rowmance",
    "cls": "Fours",
    "ybId": 21,
-   "lat": 28.0885,
-   "lon": -17.1089
+   "lat": 28.0737,
+   "lon": -17.1115
   },
   {
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "lat": 28.0886,
+   "lat": 28.0885,
    "lon": -17.109
   },
   {
@@ -90,8 +90,8 @@
    "name": "Blades of Oary",
    "cls": "Fours",
    "ybId": 32,
-   "lat": 28.0798,
-   "lon": -17.1118
+   "lat": 28.0886,
+   "lon": -17.1091
   },
   {
    "name": "Gurkha Salty Sappers",
@@ -112,21 +112,21 @@
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "lat": 28.0886,
+   "lat": 28.0885,
    "lon": -17.109
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "lat": 28.0886,
+   "lat": 28.0885,
    "lon": -17.1089
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "lat": 28.0886,
+   "lat": 28.0884,
    "lon": -17.109
   },
   {
@@ -140,50 +140,50 @@
    "name": "Rogue Wave",
    "cls": "Fours",
    "ybId": 34,
-   "lat": 28.0886,
-   "lon": -17.1092
+   "lat": 28.0874,
+   "lon": -17.1099
   },
   {
    "name": "Row for Police Veterans",
    "cls": "Fours",
    "ybId": 26,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.109
   },
   {
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "lat": 28.0682,
-   "lon": -17.1113
+   "lat": 28.0878,
+   "lon": -17.1088
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "lat": 28.0886,
-   "lon": -17.1092
+   "lat": 28.0773,
+   "lon": -17.1107
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "lat": 28.0714,
-   "lon": -17.1127
+   "lat": 28.0887,
+   "lon": -17.1092
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "lat": 28.0789,
-   "lon": -17.1117
+   "lat": 28.0886,
+   "lon": -17.1092
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "lat": 28.0771,
-   "lon": -17.1118
+   "lat": 28.0885,
+   "lon": -17.1091
   },
   {
    "name": "Beyond the Blue",
@@ -196,14 +196,14 @@
    "name": "Claverdon Lions",
    "cls": "Pairs",
    "ybId": 11,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1086
   },
   {
@@ -217,22 +217,22 @@
    "name": "The Entrepreneur Ship",
    "cls": "Pairs",
    "ybId": 10,
-   "lat": 28.0752,
-   "lon": -17.1119
+   "lat": 28.0884,
+   "lon": -17.1086
   },
   {
    "name": "The Exploring Duo",
    "cls": "Pairs",
    "ybId": 8,
-   "lat": 28.0885,
-   "lon": -17.1086
+   "lat": 28.0886,
+   "lon": -17.1088
   },
   {
    "name": "gROW",
    "cls": "Pairs",
    "ybId": 7,
-   "lat": 28.0851,
-   "lon": -17.1116
+   "lat": 28.0884,
+   "lon": -17.1085
   },
   {
    "name": "C'OAR'nish Maid",
@@ -246,13 +246,13 @@
    "cls": "Solo",
    "ybId": 2,
    "lat": 28.0884,
-   "lon": -17.1085
+   "lon": -17.1084
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "lat": 28.0884,
+   "lat": 28.0883,
    "lon": -17.1084
   },
   {
@@ -287,15 +287,15 @@
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "lat": 28.0885,
-   "lon": -17.1088
+   "lat": 28.0881,
+   "lon": -17.1089
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "lat": 28.0885,
-   "lon": -17.1089
+   "lat": 28.0889,
+   "lon": -17.1072
   },
   {
    "name": "Just Row With It",
@@ -329,8 +329,8 @@
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "lat": 28.0729,
-   "lon": -17.1099
+   "lat": 28.0886,
+   "lon": -17.1087
   }
  ],
  "race": {
