@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T18:45:00Z",
+ "updated": "2026-12-08T20:45:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-10T11:10:00Z",
-  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Arrangøren har nå bekreftet starttid kl. 11:10 UTC (12:10 norsk tid) på Instagram 07.12.",
+  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Arrangøren har bekreftet starttid kl. 11:10 UTC (12:10 norsk tid) på Instagram 07.12. og igjen 08.12.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The organiser has now confirmed the start time as 11:10 UTC (12:10 Norwegian time) on Instagram on 7 Dec.",
-  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। आयोजक ने 7 दिसंबर को Instagram पर शुरुआत का समय 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पक्का कर दिया है।"
+  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The organiser confirmed the start time as 11:10 UTC (12:10 Norwegian time) on Instagram on 7 Dec and again on 8 Dec.",
+  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। आयोजक ने 7 और फिर 8 दिसंबर को Instagram पर शुरुआत का समय 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पक्का किया।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -90,11 +90,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-08T14:23:00Z",
+  "time": "2026-12-08T19:38:00Z",
   "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera (siste signal 08.12.2026 kl. 14.23 UTC). Båten ankom 01.12.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera (last signal 08/12/2026 at 14:23 UTC). The boat arrived on 01/12/2026. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 08/12/2026 को 14:23 UTC)। नाव 01/12/2026 को पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
+  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera (siste signal 08.12.2026 kl. 19.38 UTC). Båten ankom 01.12.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera (last signal 08/12/2026 at 19:38 UTC). The boat arrived on 01/12/2026. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 08/12/2026 को 19:38 UTC)। नाव 01/12/2026 को पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -265,14 +265,14 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T18:40:00Z",
+  "fetched": "2026-12-08T20:30:00Z",
   "current": {
-   "temp": 20.5,
-   "wind": 4.8,
-   "gust": 10.7,
-   "windDir": 358,
-   "code": 3,
-   "cloud": 100
+   "temp": 20.0,
+   "wind": 4.84,
+   "gust": 11.0,
+   "windDir": 353,
+   "code": 1,
+   "cloud": 66
   },
   "daily": [
    {
@@ -311,6 +311,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-08",
+    "text": "Bekreftelsesroing del 2: resten av flåten testet utstyret på vannet, og arrangøren gjentar at starten går 10. desember kl. 11:10 UTC.",
+    "text_en": "Confirmation rows part 2: the rest of the fleet tested their kit on the water, and the organiser repeats that the start is 10 December at 11:10 UTC.",
+    "text_hi": "पुष्टि-रोइंग भाग 2: बाक़ी बेड़े ने पानी में अपने उपकरण जाँचे, और आयोजक ने दोहराया कि शुरुआत 10 दिसंबर को 11:10 UTC पर होगी।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/Dgsyf55iD2Y/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-07",
     "text": "Bekreftelsesroing del 1: halve flåten var på vannet for å teste radio og mediekommunikasjon, og starttiden er bekreftet til 10. desember kl. 11:10 UTC.",
@@ -382,14 +390,6 @@
     "text_hi": "पूरा बेड़ा ला गोमेरा पहुँच गया है: 18 देशों की 40 टीमों के 121 नाविकों को स्वागत ब्रीफ़िंग मिली और उन्होंने तैयारी व नाव निरीक्षण शुरू किया।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DgYYUV_iHs_/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-11-18",
-    "text": "Startlisten for Atlanterhavet 2026 har 40 lag: 6 solo, 7 par, 8 trioer, 18 firere og 1 femmer. Start 12. desember.",
-    "url": "https://www.worldstoughestrow.com/the-atlantic/2026-race-entrants/",
-    "source": "worldstoughestrow.com",
-    "text_en": "The Atlantic 2026 start list has 40 teams: 6 solo, 7 pairs, 8 trios, 18 fours and 1 five. Start on 12 December.",
-    "text_hi": "अटलांटिक 2026 की स्टार्ट सूची में 40 टीमें हैं: 6 सोलो, 7 जोड़ी, 8 तिकड़ी, 18 चौकड़ी और 1 पाँच सदस्यीय टीम। शुरुआत 12 दिसंबर को।"
    }
   ],
   "team": [
@@ -519,7 +519,7 @@
   "date": "2026-12-08",
   "type": "reel",
   "caption": "In this town, everybody is out partying. Expect us💪",
-  "likes": 62,
+  "likes": 65,
   "comments": 4,
   "image": "posts/Dgrz1hzI9cW.jpg"
  },
