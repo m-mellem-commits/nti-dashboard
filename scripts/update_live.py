@@ -4,12 +4,16 @@
 Kjøres av GitHub Actions hver time. Siden (index.html) slår sammen
 data.json (nyheter, skrevet av Claude) og live.json (denne filen).
 """
-import json, math, os, sys, urllib.request, datetime
+import json, math, os, re, sys, html, urllib.request, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data.json")
 LIVE = os.path.join(ROOT, "live.json")
 LA_GOMERA = (28.09, -17.11)
+TEAM_PAGE = "https://www.worldstoughestrow.com/teams/norwegian-team-india/"
+GALLERY_DIR = os.path.join(ROOT, "gallery")
+MAX_PHOTOS = 8
+UA = {"User-Agent": "Mozilla/5.0 (nti-dashboard; github.com/m-mellem-commits/nti-dashboard)"}
 
 
 def get_json(url, timeout=30):
@@ -196,12 +200,60 @@ def tracker(live, data):
     return live
 
 
+def gallery(live):
+    """Bilder og videoer av laget fra lagets side hos arrangøren (bildearkiv på SmugMug)."""
+    try:
+        req = urllib.request.Request(TEAM_PAGE, headers=UA)
+        page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+    except Exception as e:
+        print("gallery page failed:", e, file=sys.stderr); return live
+    photos, seen = [], set()
+    for m in re.finditer(r'<a[^>]*href="([^"]+)"[^>]*>\s*<img[^>]*src="(https://photos\.smugmug\.com/[^"]+)"[^>]*alt="([^"]*)"', page):
+        href, src, alt = (html.unescape(x) for x in m.groups())
+        mid = re.search(r"/i-([A-Za-z0-9]+)/", src)
+        if not mid or mid.group(1) in seen: continue
+        seen.add(mid.group(1))
+        photos.append({"id": mid.group(1), "src": src, "href": href, "alt": alt})
+    photos = photos[:MAX_PHOTOS]
+    os.makedirs(GALLERY_DIR, exist_ok=True)
+    keep = []
+    for ph in photos:
+        fn = os.path.join(GALLERY_DIR, ph["id"] + ".jpg")
+        if not os.path.exists(fn):
+            try:
+                b = urllib.request.urlopen(urllib.request.Request(ph["src"], headers=UA), timeout=30).read()
+                if len(b) < 2000 or b[:2] != b"\xff\xd8": raise ValueError("not a jpeg")
+                open(fn, "wb").write(b)
+            except Exception as e:
+                print("photo failed:", ph["id"], e, file=sys.stderr)
+        if os.path.exists(fn): ph["file"] = "gallery/" + ph["id"] + ".jpg"
+        keep.append(ph)
+    # rydd bort gamle bilder som ikke lenger vises
+    want = {p["id"] + ".jpg" for p in keep}
+    for f in os.listdir(GALLERY_DIR):
+        if f.endswith(".jpg") and f not in want: os.remove(os.path.join(GALLERY_DIR, f))
+    # videoer (f.eks. «Unfiltered»-klipp) som lenkes fra lagets side
+    videos, vseen = [], set()
+    for m in re.finditer(r"""(https://(?:www\.youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/|player\.vimeo\.com/video/|vimeo\.com/)[^"'\s<]+|https://[^"'\s<]+\.mp4)""", page):
+        u = html.unescape(m.group(1))
+        if u not in vseen: vseen.add(u); videos.append({"url": u})
+    g = {"source": TEAM_PAGE, "photos": keep, "videos": videos[:6]}
+    old = {k: v for k, v in (live.get("gallery") or {}).items() if k != "fetched"}
+    if old != g or "fetched" not in (live.get("gallery") or {}):
+        g["fetched"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    else:
+        g["fetched"] = live["gallery"]["fetched"]
+    live["gallery"] = g
+    return live
+
+
 def main():
     data = json.load(open(DATA, encoding="utf-8"))
     live = json.load(open(LIVE, encoding="utf-8")) if os.path.exists(LIVE) else {}
     old = json.dumps(live, sort_keys=True)
 
     live = tracker(live, data)
+    live = gallery(live)
 
     pos = (live.get("positions") or data.get("positions") or [])
     if pos:
