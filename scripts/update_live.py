@@ -12,7 +12,7 @@ LIVE = os.path.join(ROOT, "live.json")
 LA_GOMERA = (28.09, -17.11)
 TEAM_PAGE = "https://www.worldstoughestrow.com/teams/norwegian-team-india/"
 GALLERY_DIR = os.path.join(ROOT, "gallery")
-MAX_PHOTOS = 8
+MAX_PHOTOS = 12
 UA = {"User-Agent": "Mozilla/5.0 (nti-dashboard; github.com/m-mellem-commits/nti-dashboard)"}
 
 
@@ -214,7 +214,12 @@ def gallery(live):
         if not mid or mid.group(1) in seen: continue
         seen.add(mid.group(1))
         photos.append({"id": mid.group(1), "src": src, "href": href, "alt": alt})
-    photos = photos[:MAX_PHOTOS]
+    # Siden viser et tilfeldig utvalg hver gang: samle bildene over tid
+    known = {p["id"]: p for p in (live.get("gallery") or {}).get("photos", [])}
+    for ph in photos: known[ph["id"]] = {**known.get(ph["id"], {}), **ph}
+    def num(p):
+        m = re.search(r"photo (\d+)", p.get("alt", "")); return int(m.group(1)) if m else 999
+    photos = sorted(known.values(), key=num)[:MAX_PHOTOS]
     os.makedirs(GALLERY_DIR, exist_ok=True)
     keep = []
     for ph in photos:
