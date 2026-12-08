@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:40:22Z",
+ "updated": "2026-12-08T17:05:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -399,14 +399,6 @@
    },
    {
     "date": "2026-12-08",
-    "text": "Sponsoren Energima Gruppen heier på laget før startskuddet og er stolt sponsor av Norwegian Team India.",
-    "text_en": "Sponsor Energima Gruppen cheers the team on ahead of the start and is a proud sponsor of Norwegian Team India.",
-    "text_hi": "प्रायोजक Energima Gruppen शुरुआत से पहले टीम का हौसला बढ़ा रहा है और Norwegian Team India का गर्वित प्रायोजक है।",
-    "url": "https://www.instagram.com/energimagruppen/p/DgrsAbsjcJB/",
-    "source": "Instagram @energimagruppen (samarbeid / collab)"
-   },
-   {
-    "date": "2026-12-08",
     "text": "Hydroshades ønsker laget god tur over Atlanteren i en felles video med brillene deres.",
     "text_en": "Hydroshades wishes the team a safe row across the Atlantic in a joint video featuring their sunglasses.",
     "text_hi": "Hydroshades ने अपने चश्मों वाले साझा वीडियो में टीम को अटलांटिक पार सुरक्षित यात्रा की शुभकामनाएँ दीं।",
@@ -472,6 +464,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-08",
+    "text": "Sponsoren Energima Gruppen heier på laget før startskuddet og er stolt sponsor av Norwegian Team India.",
+    "text_en": "Sponsor Energima Gruppen cheers the team on ahead of the start and is a proud sponsor of Norwegian Team India.",
+    "text_hi": "प्रायोजक Energima Gruppen शुरुआत से पहले टीम का हौसला बढ़ा रहा है और Norwegian Team India का गर्वित प्रायोजक है।",
+    "url": "https://www.instagram.com/energimagruppen/p/DgrsAbsjcJB/",
+    "source": "Instagram @energimagruppen"
+   },
+   {
     "date": "2026-09-14",
     "text": "Video om roturen på 4 800 km over Atlanteren.",
     "url": "https://www.instagram.com/delphi_fondene/reel/DdRT0ZOtKkn/",
@@ -488,20 +488,20 @@
     "text_hi": "“Living the brand” – होल्मेन फ़्योर्डहोटल से वीडियो।"
    },
    {
-    "date": "2026-08-17",
-    "text": "Delphi går inn som partner med Norwegian Team India – målet er pallplass og norsk rekord.",
-    "url": "https://www.delphi.no/nyheter-innsikt/tema/investeringsfilosofi/fire-fedre-skal-ro-over-atlanteren--med-delphi-i-ryggen/",
-    "source": "delphi.no",
-    "text_en": "Delphi becomes a partner of Norwegian Team India – aiming for the podium and a Norwegian record.",
-    "text_hi": "Delphi, Norwegian Team India का साझेदार बना – लक्ष्य पोडियम और नॉर्वेजियन रिकॉर्ड।"
-   },
-   {
     "date": "2026-08-21",
     "text": "På havet kalles det navigasjon – i markedet kalles det momentum: Delphi sammenligner roerne med sin forvaltningsstil.",
     "url": "https://www.delphi.no/nyheter-innsikt/tema/investeringsfilosofi/pa-havet-kalles-det-navigasjon.-i-markedet-kalles-det-momentum/",
     "source": "delphi.no",
     "text_en": "At sea it's called navigation – in the market it's called momentum: Delphi compares the rowers with its investment style.",
     "text_hi": "समुद्र में इसे नेविगेशन कहते हैं – बाज़ार में मोमेंटम: Delphi नाविकों की तुलना अपनी निवेश शैली से करता है।"
+   },
+   {
+    "date": "2026-08-17",
+    "text": "Delphi går inn som partner med Norwegian Team India – målet er pallplass og norsk rekord.",
+    "url": "https://www.delphi.no/nyheter-innsikt/tema/investeringsfilosofi/fire-fedre-skal-ro-over-atlanteren--med-delphi-i-ryggen/",
+    "source": "delphi.no",
+    "text_en": "Delphi becomes a partner of Norwegian Team India – aiming for the podium and a Norwegian record.",
+    "text_hi": "Delphi, Norwegian Team India का साझेदार बना – लक्ष्य पोडियम और नॉर्वेजियन रिकॉर्ड।"
    }
   ]
  },
