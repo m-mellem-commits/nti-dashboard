@@ -236,7 +236,7 @@ def gallery(live):
     # rydd bort gamle bilder som ikke lenger vises
     want = {p["id"] + ".jpg" for p in keep}
     for f in os.listdir(GALLERY_DIR):
-        if f.endswith(".jpg") and not f.startswith("crew-") and f not in want: os.remove(os.path.join(GALLERY_DIR, f))
+        if f.endswith(".jpg") and not f.startswith(("crew-", "team-")) and f not in want: os.remove(os.path.join(GALLERY_DIR, f))
     # videoer (f.eks. «Unfiltered»-klipp) som lenkes fra lagets side
     videos, vseen = [], set()
     for m in re.finditer(r"""(https://(?:www\.youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/|player\.vimeo\.com/video/|vimeo\.com/)[^"'\s<]+|https://[^"'\s<]+\.mp4)""", page):
@@ -256,7 +256,20 @@ def gallery(live):
             except Exception as e:
                 print("crew photo failed:", name, e, file=sys.stderr)
         if os.path.exists(fn): crew.append({"name": name, "file": "gallery/crew-" + slug + ext, "src": src})
-    g = {"source": TEAM_PAGE, "photos": keep, "videos": videos[:6], "crew": crew}
+    # offisielt lagbilde (brukes til portretter i lagdrakt)
+    team_photo = None
+    m = re.search(r'<img[^>]*src="([^"]+official_team_photos[^"]+)"[^>]*alt="Norwegian Team India crew"', page)
+    if m:
+        src = html.unescape(m.group(1)); ext = os.path.splitext(src)[1] or ".jpg"
+        fn = os.path.join(GALLERY_DIR, "team-official" + ext)
+        if not os.path.exists(fn):
+            try:
+                b = urllib.request.urlopen(urllib.request.Request(src, headers=UA), timeout=30).read()
+                if len(b) > 2000: open(fn, "wb").write(b)
+            except Exception as e:
+                print("team photo failed:", e, file=sys.stderr)
+        if os.path.exists(fn): team_photo = {"file": "gallery/team-official" + ext, "src": src}
+    g = {"source": TEAM_PAGE, "photos": keep, "videos": videos[:6], "crew": crew, "teamPhoto": team_photo}
     old = {k: v for k, v in (live.get("gallery") or {}).items() if k != "fetched"}
     if old != g or "fetched" not in (live.get("gallery") or {}):
         g["fetched"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
