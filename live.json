@@ -2,12 +2,12 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T03:06:01Z",
+  "fetched": "2026-12-08T04:15:26Z",
   "current": {
-   "temp": 19.9,
-   "wind": 2.98,
-   "gust": 8.4,
-   "windDir": 346,
+   "temp": 19.7,
+   "wind": 2.33,
+   "gust": 5.1,
+   "windDir": 335,
    "code": 3,
    "cloud": 100
   },
@@ -49,14 +49,14 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-08T03:06:01Z",
+ "updated": "2026-12-08T04:15:26Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
    "lat": 28.0886,
-   "lon": -17.1093
+   "lon": -17.1094
   },
   {
    "name": "Atlantic Aardvarks",
@@ -76,8 +76,8 @@
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "lat": 28.0883,
-   "lon": -17.1085
+   "lat": 28.0885,
+   "lon": -17.1091
   },
   {
    "name": "Atlantx",
@@ -113,21 +113,21 @@
    "ybId": 25,
    "isTeam": true,
    "lat": 28.0885,
-   "lon": -17.109
+   "lon": -17.1091
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "lat": 28.0884,
-   "lon": -17.1087
+   "lat": 28.0885,
+   "lon": -17.109
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "lat": 28.0886,
-   "lon": -17.109
+   "lat": 28.0885,
+   "lon": -17.1089
   },
   {
    "name": "Remiges V",
@@ -140,8 +140,8 @@
    "name": "Rogue Wave",
    "cls": "Fours",
    "ybId": 34,
-   "lat": 28.0885,
-   "lon": -17.1091
+   "lat": 28.0886,
+   "lon": -17.1092
   },
   {
    "name": "Row for Police Veterans",
@@ -154,35 +154,35 @@
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1092
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1091
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "lat": 28.0887,
-   "lon": -17.1092
+   "lat": 28.0886,
+   "lon": -17.1091
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "lat": 28.0886,
-   "lon": -17.1093
+   "lat": 28.0883,
+   "lon": -17.1086
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.109
   },
   {
@@ -203,7 +203,7 @@
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "lat": 28.0885,
+   "lat": 28.0884,
    "lon": -17.1086
   },
   {
@@ -224,7 +224,7 @@
    "name": "The Exploring Duo",
    "cls": "Pairs",
    "ybId": 8,
-   "lat": 28.0885,
+   "lat": 28.0884,
    "lon": -17.1086
   },
   {
@@ -232,7 +232,7 @@
    "cls": "Pairs",
    "ybId": 7,
    "lat": 28.0884,
-   "lon": -17.1086
+   "lon": -17.1085
   },
   {
    "name": "C'OAR'nish Maid",
@@ -259,8 +259,8 @@
    "name": "Renate Solo",
    "cls": "Solo",
    "ybId": 1,
-   "lat": 28.0883,
-   "lon": -17.1082
+   "lat": 28.0884,
+   "lon": -17.1083
   },
   {
    "name": "Talia",
@@ -274,34 +274,34 @@
    "cls": "Solo",
    "ybId": 5,
    "lat": 28.0884,
-   "lon": -17.1084
+   "lon": -17.1085
   },
   {
    "name": "Blue Star Rowing",
    "cls": "Trios",
    "ybId": 22,
    "lat": 28.0885,
-   "lon": -17.1089
+   "lon": -17.1088
   },
   {
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "lat": 28.0885,
-   "lon": -17.1088
+   "lat": 28.0886,
+   "lon": -17.1087
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0893,
+   "lon": -17.1103
   },
   {
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
@@ -316,21 +316,21 @@
    "cls": "Trios",
    "ybId": 23,
    "lat": 28.0885,
-   "lon": -17.1089
+   "lon": -17.1088
   },
   {
    "name": "Trasna na dTonnta",
    "cls": "Trios",
    "ybId": 16,
    "lat": 28.0885,
-   "lon": -17.1089
+   "lon": -17.1088
   },
   {
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "lat": 28.0885,
-   "lon": -17.1089
+   "lat": 28.0884,
+   "lon": -17.1088
   }
  ],
  "race": {
