@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:05:00Z",
+ "updated": "2026-12-08T18:45:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -265,47 +265,47 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T16:30:00Z",
+  "fetched": "2026-12-08T18:40:00Z",
   "current": {
-   "temp": 21.9,
-   "wind": 5.21,
-   "gust": 11.3,
-   "windDir": 3,
-   "code": 2,
-   "cloud": 51
+   "temp": 20.5,
+   "wind": 4.8,
+   "gust": 10.7,
+   "windDir": 358,
+   "code": 3,
+   "cloud": 100
   },
   "daily": [
    {
     "date": "2026-12-08",
     "code": 3,
-    "tmax": 22.8,
+    "tmax": 22.6,
     "tmin": 19.5,
-    "windMax": 5.62,
-    "windDir": 351
+    "windMax": 6.11,
+    "windDir": 352
    },
    {
     "date": "2026-12-09",
     "code": 2,
     "tmax": 23.3,
-    "tmin": 17.9,
-    "windMax": 4.44,
+    "tmin": 18.4,
+    "windMax": 3.8,
     "windDir": 342
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 23.6,
-    "tmin": 18.9,
-    "windMax": 4.44,
-    "windDir": 329
+    "tmax": 23.5,
+    "tmin": 19.2,
+    "windMax": 4.63,
+    "windDir": 331
    },
    {
     "date": "2026-12-11",
     "code": 3,
-    "tmax": 25.3,
-    "tmin": 20.0,
-    "windMax": 4.31,
-    "windDir": 322
+    "tmax": 26.2,
+    "tmin": 19.8,
+    "windMax": 4.46,
+    "windDir": 321
    }
   ]
  },
@@ -519,8 +519,8 @@
   "date": "2026-12-08",
   "type": "reel",
   "caption": "In this town, everybody is out partying. Expect us💪",
-  "likes": 49,
-  "comments": 3,
+  "likes": 62,
+  "comments": 4,
   "image": "posts/Dgrz1hzI9cW.jpg"
  },
  "notes_en": [
