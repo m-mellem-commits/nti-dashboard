@@ -236,7 +236,7 @@ def gallery(live):
     # rydd bort gamle bilder som ikke lenger vises
     want = {p["id"] + ".jpg" for p in keep}
     for f in os.listdir(GALLERY_DIR):
-        if f.endswith(".jpg") and not f.startswith(("crew-", "team-")) and f not in want: os.remove(os.path.join(GALLERY_DIR, f))
+        if f.endswith(".jpg") and not f.startswith(("crew-", "team-", "kit-")) and f not in want: os.remove(os.path.join(GALLERY_DIR, f))
     # videoer (f.eks. «Unfiltered»-klipp) som lenkes fra lagets side
     videos, vseen = [], set()
     for m in re.finditer(r"""(https://(?:www\.youtube\.com/(?:watch\?v=|shorts/)|youtu\.be/|player\.vimeo\.com/video/|vimeo\.com/)[^"'\s<]+|https://[^"'\s<]+\.mp4)""", page):

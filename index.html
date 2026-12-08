@@ -45,19 +45,23 @@
    {
     "name": "Rakesh Patel",
     "age": 51,
-    "role": "captain"
+    "role": "captain",
+    "photo": "gallery/kit-rakesh-patel.jpg"
    },
    {
     "name": "Kim Gulbrandsen",
-    "age": 52
+    "age": 52,
+    "photo": "gallery/kit-kim-gulbrandsen.jpg"
    },
    {
     "name": "Dipesh Aasbø-Patel",
-    "age": 48
+    "age": 48,
+    "photo": "gallery/kit-dipesh-aasbo-patel.jpg"
    },
    {
     "name": "Oddbjørn Rundtom",
-    "age": 50
+    "age": 50,
+    "photo": "gallery/kit-oddbjorn-rundtom.jpg"
    }
   ],
   "story": "Fire venner som krysset Grønland på ski i 2022, og som nå tar fatt på havet. Budskapet deres: drømmer og eventyrlyst har ingen aldersgrense.",
@@ -653,7 +657,7 @@
   .crew-story{margin:0 0 12px;color:var(--ink);font-size:15px}
   .crew{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
   .crew li{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;overflow:hidden}
-  .crew .face{display:block;margin:-10px -12px 8px;aspect-ratio:4/5;background:var(--line) center/cover no-repeat}
+  .crew .face{display:block;margin:-10px -12px 8px;aspect-ratio:4/5;background:var(--line) center top/cover no-repeat}
   .crew b{display:block;font-size:14px}
   .crew small{color:var(--ink2);font-size:12px}
   .crew .cap{color:var(--orange);font-weight:600}
@@ -1153,7 +1157,7 @@ function renderCrew(T,G){
   const norm=x=>(x||'').toLowerCase().normalize('NFC').replace(/\s+/g,' ').trim();
   const faces=((G&&G.crew)||[]);
   T.crew.forEach(c=>{const li=document.createElement('li');
-    const f=faces.find(x=>norm(x.name)===norm(c.name));
+    const f=c.photo?{file:c.photo,src:c.photo}:faces.find(x=>norm(x.name)===norm(c.name));
     if(f){const d=document.createElement('span');d.className='face';d.setAttribute('role','img');d.setAttribute('aria-label',c.name);li.append(d);
       (async()=>{try{const r=await fetch(f.file);const ct=r.headers.get('content-type')||'';if(r.ok&&ct.startsWith('image')){d.style.backgroundImage='url('+URL.createObjectURL(await r.blob())+')';return;}}catch(e){} d.style.backgroundImage='url('+f.src+')';})();}
     li.append(txt(document.createElement('b'),c.name));

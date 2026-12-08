@@ -32,19 +32,23 @@
    {
     "name": "Rakesh Patel",
     "age": 51,
-    "role": "captain"
+    "role": "captain",
+    "photo": "gallery/kit-rakesh-patel.jpg"
    },
    {
     "name": "Kim Gulbrandsen",
-    "age": 52
+    "age": 52,
+    "photo": "gallery/kit-kim-gulbrandsen.jpg"
    },
    {
     "name": "Dipesh Aasbø-Patel",
-    "age": 48
+    "age": 48,
+    "photo": "gallery/kit-dipesh-aasbo-patel.jpg"
    },
    {
     "name": "Oddbjørn Rundtom",
-    "age": 50
+    "age": 50,
+    "photo": "gallery/kit-oddbjorn-rundtom.jpg"
    }
   ],
   "story": "Fire venner som krysset Grønland på ski i 2022, og som nå tar fatt på havet. Budskapet deres: drømmer og eventyrlyst har ingen aldersgrense.",
