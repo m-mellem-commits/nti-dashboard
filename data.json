@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:15:00Z",
+ "updated": "2026-12-08T16:35:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -86,11 +86,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-07T15:19:00Z",
+  "time": "2026-12-08T14:23:00Z",
   "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera (siste signal 07.12.2026 kl. 15.19 UTC). Båten ankom 01.12.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera (last signal 07/12/2026 at 15:19 UTC). The boat arrived on 01/12/2026. The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 07/12/2026 को 15:19 UTC)। नाव 01/12/2026 को पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
+  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) i San Sebastián de La Gomera (siste signal 08.12.2026 kl. 14.23 UTC). Båten ankom 01.12.2026. Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
+  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) in San Sebastián de La Gomera (last signal 08/12/2026 at 14:23 UTC). The boat arrived on 01/12/2026. The exact position is behind MarineTraffic's paywall.",
+  "note_hi": "AIS के अनुसार AMPHITRITE अब भी सान सेबेस्टियन डे ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 08/12/2026 को 14:23 UTC)। नाव 01/12/2026 को पहुँची थी। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -261,46 +261,46 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T05:05:00Z",
+  "fetched": "2026-12-08T16:25:00Z",
   "current": {
-   "temp": 19.2,
-   "wind": 2.25,
-   "gust": 5.1,
-   "windDir": 328,
-   "code": 3,
-   "cloud": 99
+   "temp": 22.1,
+   "wind": 5.51,
+   "gust": 11.3,
+   "windDir": 4,
+   "code": 2,
+   "cloud": 54
   },
   "daily": [
    {
     "date": "2026-12-08",
     "code": 3,
     "tmax": 22.8,
-    "tmin": 18.9,
-    "windMax": 5.51,
-    "windDir": 353
+    "tmin": 19.5,
+    "windMax": 5.62,
+    "windDir": 351
    },
    {
     "date": "2026-12-09",
     "code": 2,
-    "tmax": 23.2,
-    "tmin": 17.7,
-    "windMax": 3.61,
-    "windDir": 341
+    "tmax": 23.3,
+    "tmin": 17.9,
+    "windMax": 4.44,
+    "windDir": 342
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 23.7,
+    "tmax": 23.6,
     "tmin": 18.9,
-    "windMax": 4.52,
-    "windDir": 331
+    "windMax": 4.44,
+    "windDir": 329
    },
    {
     "date": "2026-12-11",
-    "code": 2,
-    "tmax": 26.1,
+    "code": 3,
+    "tmax": 25.3,
     "tmin": 20.0,
-    "windMax": 4.46,
+    "windMax": 4.31,
     "windDir": 322
    }
   ]
@@ -390,6 +390,38 @@
   ],
   "team": [
    {
+    "date": "2026-12-08",
+    "text": "Kort treningsvideo fra romaskinene på La Gomera: laget lover å gi alt mens andre feirer – «Expect us».",
+    "text_en": "Short training video from the rowing machines on La Gomera: the team promises to give it everything while others party – 'Expect us'.",
+    "text_hi": "ला गोमेरा में रोइंग मशीनों पर ट्रेनिंग का छोटा वीडियो: टीम कहती है कि जब बाकी लोग पार्टी कर रहे हैं, वे पूरा ज़ोर लगा रहे हैं – 'Expect us'।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgrz1hzI9cW/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "Sponsoren Energima Gruppen heier på laget før startskuddet og er stolt sponsor av Norwegian Team India.",
+    "text_en": "Sponsor Energima Gruppen cheers the team on ahead of the start and is a proud sponsor of Norwegian Team India.",
+    "text_hi": "प्रायोजक Energima Gruppen शुरुआत से पहले टीम का हौसला बढ़ा रहा है और Norwegian Team India का गर्वित प्रायोजक है।",
+    "url": "https://www.instagram.com/energimagruppen/p/DgrsAbsjcJB/",
+    "source": "Instagram @energimagruppen (samarbeid / collab)"
+   },
+   {
+    "date": "2026-12-08",
+    "text": "Hydroshades ønsker laget god tur over Atlanteren i en felles video med brillene deres.",
+    "text_en": "Hydroshades wishes the team a safe row across the Atlantic in a joint video featuring their sunglasses.",
+    "text_hi": "Hydroshades ने अपने चश्मों वाले साझा वीडियो में टीम को अटलांटिक पार सुरक्षित यात्रा की शुभकामनाएँ दीं।",
+    "url": "https://www.instagram.com/thehydroshades/reel/DgrhereNIcT/",
+    "source": "Instagram @thehydroshades (samarbeid / collab)"
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Laget delte sin egen lagside hos World's Toughest Row, der man kan følge dem under løpet.",
+    "text_en": "The team shared its own crew page on World's Toughest Row, where they can be followed during the race.",
+    "text_hi": "टीम ने World's Toughest Row पर अपना टीम पेज साझा किया, जहाँ रेस के दौरान उन्हें फ़ॉलो किया जा सकता है।",
+    "url": "https://www.facebook.com/norwegianteamindia/posts/pfbid0pTKk3qRJi6ZQkgiyfPCxPYNQrmsvxruxG9Bvyyj8D7EvtuFW8yMnzGax69CMrKWtl",
+    "source": "Facebook"
+   },
+   {
     "date": "2026-12-07",
     "text": "Ny startdato: arrangøren har fremskyndet starten på grunn av værprognosene, og laget skrur opp tempoet på de siste praktiske og mentale forberedelsene.",
     "text_en": "New start date: the organiser has brought the start forward because of the weather forecasts, and the team is speeding up its final practical and mental preparations.",
@@ -436,38 +468,6 @@
     "text_hi": "ला गोमेरा पर नया पड़ाव: और मरम्मत व पॉलिश, फ़ोटोशूट – और नाव को पानी में उतारा गया।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dgf5VO0CPj-/",
     "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-03",
-    "text": "Episode 1 av «Hva ville Chirag ha gjort?»: Chirag fra Karpe, fetter av Rakesh og Dippo, forteller hva turen betyr for familien hjemme.",
-    "text_en": "Episode 1 of “Hva ville Chirag ha gjort?”: Chirag from Karpe, cousin of Rakesh and Dippo, talks about what the crossing means to the family back home.",
-    "text_hi": "“Hva ville Chirag ha gjort?” का पहला एपिसोड: Karpe के Chirag, जो Rakesh और Dippo के चचेरे भाई हैं, बताते हैं कि यह सफ़र घर पर इंतज़ार कर रहे परिवार के लिए क्या मायने रखता है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgfU4TUoD2W/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "Dansk mot norsk stil: det danske laget Row for Police Veterans har perfekt ordnede matposer, mens NTI-bordet er «organisert kaos».",
-    "text_en": "Danish vs. Norwegian style: the Danish team Row for Police Veterans has perfectly lined-up food bags, while the NTI table is “organised chaos”.",
-    "text_hi": "डेनिश बनाम नॉर्वेजियन अंदाज़: डेनिश टीम Row for Police Veterans के खाने के थैले एकदम क़तार में हैं, जबकि NTI की मेज़ पर “व्यवस्थित अव्यवस्था” है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgdiADtoXsg/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-02",
-    "text": "Dag 3 på La Gomera: alt utstyr ble tatt ut av båten og sjekket av inspektørene – noen småting skal fikses før laget blir klarert til start.",
-    "text_en": "Day 3 in La Gomera: all gear came out of the boat and was checked by the inspectors – a few small things to fix before the team is cleared to start.",
-    "text_hi": "ला गोमेरा में तीसरा दिन: सारा सामान नाव से निकालकर निरीक्षकों ने जाँचा – शुरुआत की मंज़ूरी से पहले कुछ छोटी चीज़ें ठीक करनी हैं।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgdK9OTCGLi/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "1,2 millioner kalorier: laget la ut all maten på kaia, pakket den i ukesposer og besto inspeksjonen – ett steg nærmere start.",
-    "text_en": "1.2 million calories: the team laid out all the food on the dock, packed it into weekly bags and passed the inspection – one step closer to the start.",
-    "text_hi": "12 लाख कैलोरी: टीम ने सारा खाना घाट पर फैलाया, साप्ताहिक थैलों में पैक किया और निरीक्षण पास किया – शुरुआत की ओर एक और कदम।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgbGADCIytR/",
-    "source": "Instagram @worlds_toughest_row_nti"
    }
   ],
   "sponsor": [
@@ -511,13 +511,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgpJ92AxM9h/",
-  "date": "2026-12-07",
-  "type": "photo",
-  "caption": "NY DATO START!",
-  "likes": 77,
-  "comments": 6,
-  "image": "posts/DgpJ92AxM9h.jpg"
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgrz1hzI9cW/",
+  "date": "2026-12-08",
+  "type": "reel",
+  "caption": "In this town, everybody is out partying. Expect us💪",
+  "likes": 49,
+  "comments": 3,
+  "image": "posts/Dgrz1hzI9cW.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
