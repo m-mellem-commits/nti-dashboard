@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T18:41:00Z",
+ "updated": "2026-12-08T05:15:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-10T11:10:00Z",
-  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Nedtellingen på worldstoughestrow.com viser kl. 12:10 norsk tid (11:10 UTC); arrangøren skriver på Instagram at nøyaktig starttid ennå ikke er bekreftet.",
+  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Arrangøren har nå bekreftet starttid kl. 11:10 UTC (12:10 norsk tid) på Instagram 07.12.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The countdown on worldstoughestrow.com shows 12:10 Norwegian time (11:10 UTC); on Instagram the organiser says the exact start time is still to be confirmed.",
-  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। worldstoughestrow.com की उलटी गिनती नॉर्वे के समय अनुसार 12:10 (11:10 UTC) दिखाती है; आयोजक ने Instagram पर लिखा है कि सटीक समय की पुष्टि अभी बाक़ी है।"
+  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The organiser has now confirmed the start time as 11:10 UTC (12:10 Norwegian time) on Instagram on 7 Dec.",
+  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। आयोजक ने 7 दिसंबर को Instagram पर शुरुआत का समय 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पक्का कर दिया है।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -261,52 +261,60 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-07T18:42:00Z",
+  "fetched": "2026-12-08T05:05:00Z",
   "current": {
-   "temp": 21.2,
-   "wind": 3.71,
-   "gust": 8.8,
-   "windDir": 355,
+   "temp": 19.2,
+   "wind": 2.25,
+   "gust": 5.1,
+   "windDir": 328,
    "code": 3,
-   "cloud": 100
+   "cloud": 99
   },
   "daily": [
-   {
-    "date": "2026-12-07",
-    "code": 3,
-    "tmax": 23.2,
-    "tmin": 18.5,
-    "windMax": 4.85,
-    "windDir": 345
-   },
    {
     "date": "2026-12-08",
     "code": 3,
     "tmax": 22.8,
-    "tmin": 19.0,
-    "windMax": 4.8,
+    "tmin": 18.9,
+    "windMax": 5.51,
     "windDir": 353
    },
    {
     "date": "2026-12-09",
     "code": 2,
     "tmax": 23.2,
-    "tmin": 17.8,
-    "windMax": 3.34,
-    "windDir": 342
+    "tmin": 17.7,
+    "windMax": 3.61,
+    "windDir": 341
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 23.6,
-    "tmin": 18.7,
-    "windMax": 4.69,
-    "windDir": 334
+    "tmax": 23.7,
+    "tmin": 18.9,
+    "windMax": 4.52,
+    "windDir": 331
+   },
+   {
+    "date": "2026-12-11",
+    "code": 2,
+    "tmax": 26.1,
+    "tmin": 20.0,
+    "windMax": 4.46,
+    "windDir": 322
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-07",
+    "text": "Bekreftelsesroing del 1: halve flåten var på vannet for å teste radio og mediekommunikasjon, og starttiden er bekreftet til 10. desember kl. 11:10 UTC.",
+    "text_en": "Confirmation rows part 1: half the fleet was on the water to test radio and media communications, and the start is confirmed for 10 December at 11:10 UTC.",
+    "text_hi": "पुष्टि-रोइंग भाग 1: आधा बेड़ा रेडियो और मीडिया संचार की जाँच के लिए पानी में था, और शुरुआत 10 दिसंबर को 11:10 UTC पर पक्की हो गई है।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgqTYZiCH9B/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-07",
     "text": "Ny start: løpsleder Carsten Heron har flyttet starten to dager fram til torsdag 10. desember av sikkerhetshensyn – klokkeslett kommer senere.",
@@ -378,14 +386,6 @@
     "source": "worldstoughestrow.com",
     "text_en": "The Atlantic 2026 start list has 40 teams: 6 solo, 7 pairs, 8 trios, 18 fours and 1 five. Start on 12 December.",
     "text_hi": "अटलांटिक 2026 की स्टार्ट सूची में 40 टीमें हैं: 6 सोलो, 7 जोड़ी, 8 तिकड़ी, 18 चौकड़ी और 1 पाँच सदस्यीय टीम। शुरुआत 12 दिसंबर को।"
-   },
-   {
-    "date": "2026-11-12",
-    "text": "Én måned igjen til start – arrangøren teller ned mot løpet.",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/Dfo0-ssIuLy/",
-    "source": "Instagram @worlds.toughest.row",
-    "text_en": "One month to go – the organiser counts down to the race.",
-    "text_hi": "शुरुआत में एक महीना बाकी – आयोजक रेस की उलटी गिनती कर रहे हैं।"
    }
   ],
   "team": [
@@ -515,7 +515,7 @@
   "date": "2026-12-07",
   "type": "photo",
   "caption": "NY DATO START!",
-  "likes": 63,
+  "likes": 77,
   "comments": 6,
   "image": "posts/DgpJ92AxM9h.jpg"
  },
