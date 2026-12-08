@@ -2,12 +2,12 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T00:06:25Z",
+  "fetched": "2026-12-08T01:25:16Z",
   "current": {
-   "temp": 20.3,
-   "wind": 4.53,
-   "gust": 11.2,
-   "windDir": 354,
+   "temp": 20.0,
+   "wind": 4.26,
+   "gust": 9.8,
+   "windDir": 351,
    "code": 3,
    "cloud": 100
   },
@@ -16,9 +16,9 @@
     "date": "2026-12-08",
     "code": 3,
     "tmax": 22.8,
-    "tmin": 19.3,
-    "windMax": 5.46,
-    "windDir": 354
+    "tmin": 18.9,
+    "windMax": 5.51,
+    "windDir": 353
    },
    {
     "date": "2026-12-09",
@@ -49,7 +49,7 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-08T00:06:25Z",
+ "updated": "2026-12-08T01:25:16Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -63,27 +63,27 @@
    "cls": "Fours",
    "ybId": 36,
    "lat": 28.0886,
-   "lon": -17.1093
+   "lon": -17.1092
   },
   {
    "name": "Atlantic Rowmance",
    "cls": "Fours",
    "ybId": 21,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0886,
+   "lon": -17.1089
   },
   {
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1091
   },
   {
    "name": "Atlantx",
    "cls": "Fours",
    "ybId": 30,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1091
   },
   {
@@ -112,21 +112,21 @@
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "lat": 28.0886,
+   "lat": 28.0887,
    "lon": -17.109
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0884,
+   "lon": -17.1091
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "lat": 28.0886,
+   "lat": 28.0884,
    "lon": -17.1089
   },
   {
@@ -154,36 +154,36 @@
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1092
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "lat": 28.0886,
-   "lon": -17.1091
+   "lat": 28.0881,
+   "lon": -17.1096
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "lat": 28.0886,
+   "lat": 28.0884,
    "lon": -17.1091
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "lat": 28.0886,
-   "lon": -17.1093
+   "lat": 28.0881,
+   "lon": -17.1092
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "lat": 28.0886,
-   "lon": -17.1091
+   "lat": 28.0885,
+   "lon": -17.109
   },
   {
    "name": "Beyond the Blue",
@@ -197,14 +197,14 @@
    "cls": "Pairs",
    "ybId": 11,
    "lat": 28.0884,
-   "lon": -17.1087
+   "lon": -17.1086
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
    "lat": 28.0884,
-   "lon": -17.1087
+   "lon": -17.1086
   },
   {
    "name": "The Daisy Voyage",
@@ -246,13 +246,13 @@
    "cls": "Solo",
    "ybId": 2,
    "lat": 28.0884,
-   "lon": -17.1085
+   "lon": -17.1084
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "lat": 28.0883,
+   "lat": 28.0884,
    "lon": -17.1084
   },
   {
@@ -273,35 +273,35 @@
    "name": "The Jolly Roger",
    "cls": "Solo",
    "ybId": 5,
-   "lat": 28.0884,
+   "lat": 28.0883,
    "lon": -17.1085
   },
   {
    "name": "Blue Star Rowing",
    "cls": "Trios",
    "ybId": 22,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1089
   },
   {
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "lat": 28.0884,
-   "lon": -17.1087
+   "lat": 28.0883,
+   "lon": -17.1088
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "lat": 28.0885,
-   "lon": -17.1088
+   "lat": 28.0884,
+   "lon": -17.1089
   },
   {
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
@@ -315,7 +315,7 @@
    "name": "Team Spirit",
    "cls": "Trios",
    "ybId": 23,
-   "lat": 28.0886,
+   "lat": 28.0885,
    "lon": -17.1089
   },
   {
