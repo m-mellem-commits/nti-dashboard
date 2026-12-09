@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:45:00Z",
+ "updated": "2026-12-09T13:55:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -265,52 +265,60 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-08T20:30:00Z",
+  "fetched": "2026-12-09T13:45:00Z",
   "current": {
-   "temp": 20.0,
-   "wind": 4.84,
-   "gust": 11.0,
-   "windDir": 353,
+   "temp": 23.3,
+   "wind": 1.87,
+   "gust": 4.3,
+   "windDir": 16,
    "code": 1,
-   "cloud": 66
+   "cloud": 50
   },
   "daily": [
-   {
-    "date": "2026-12-08",
-    "code": 3,
-    "tmax": 22.6,
-    "tmin": 19.5,
-    "windMax": 6.11,
-    "windDir": 352
-   },
    {
     "date": "2026-12-09",
     "code": 2,
     "tmax": 23.3,
-    "tmin": 18.4,
-    "windMax": 3.8,
+    "tmin": 17.9,
+    "windMax": 4.12,
     "windDir": 342
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 23.5,
-    "tmin": 19.2,
-    "windMax": 4.63,
-    "windDir": 331
+    "tmax": 24.2,
+    "tmin": 19.1,
+    "windMax": 4.11,
+    "windDir": 328
    },
    {
     "date": "2026-12-11",
     "code": 3,
-    "tmax": 26.2,
-    "tmin": 19.8,
-    "windMax": 4.46,
-    "windDir": 321
+    "tmax": 26.7,
+    "tmin": 20.3,
+    "windMax": 3.83,
+    "windDir": 280
+   },
+   {
+    "date": "2026-12-12",
+    "code": 2,
+    "tmax": 25.2,
+    "tmin": 20.7,
+    "windMax": 4.43,
+    "windDir": 195
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-08",
+    "text": "Arrangøren forklarer i en kort video hvordan man følger lagene på trackeren gjennom de 3000 milene fra Kanariøyene til Karibia.",
+    "text_en": "The organiser explains in a short video how to follow the crews on the tracker across the 3,000 miles from the Canaries to the Caribbean.",
+    "text_hi": "आयोजक एक छोटे वीडियो में समझाते हैं कि कैनरी द्वीपों से कैरिबियन तक 3000 मील के सफ़र में ट्रैकर पर टीमों को कैसे फ़ॉलो करें।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/DgtO7IBtKXt/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-08",
     "text": "Bekreftelsesroing del 2: resten av flåten testet utstyret på vannet, og arrangøren gjentar at starten går 10. desember kl. 11:10 UTC.",
@@ -381,14 +389,6 @@
     "text_en": "Excitement is building in La Gomera: 121 rowers in 40 teams from 18 nations are getting ready for the 12 December start – daily updates in the organiser's stories.",
     "text_hi": "ला गोमेरा में उत्साह बढ़ रहा है: 18 देशों की 40 टीमों के 121 नाविक 12 दिसंबर की शुरुआत की तैयारी कर रहे हैं – आयोजक की स्टोरीज़ में रोज़ अपडेट।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/Dgau_LRNWIT/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Hele flåten er ankommet La Gomera: 121 roere, 40 lag fra 18 nasjoner har fått velkomstbrief og startet forberedelser og båtinspeksjoner.",
-    "text_en": "The whole fleet has arrived in La Gomera: 121 rowers in 40 teams from 18 nations got the welcome brief and started preparations and boat inspections.",
-    "text_hi": "पूरा बेड़ा ला गोमेरा पहुँच गया है: 18 देशों की 40 टीमों के 121 नाविकों को स्वागत ब्रीफ़िंग मिली और उन्होंने तैयारी व नाव निरीक्षण शुरू किया।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/DgYYUV_iHs_/",
     "source": "Instagram @worlds.toughest.row"
    }
   ],
@@ -519,7 +519,7 @@
   "date": "2026-12-08",
   "type": "reel",
   "caption": "In this town, everybody is out partying. Expect us💪",
-  "likes": 65,
+  "likes": 78,
   "comments": 4,
   "image": "posts/Dgrz1hzI9cW.jpg"
  },
