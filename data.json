@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:55:00Z",
+ "updated": "2026-12-09T14:41:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -265,14 +265,14 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-09T13:45:00Z",
+  "fetched": "2026-12-09T14:41:00Z",
   "current": {
    "temp": 23.3,
-   "wind": 1.87,
-   "gust": 4.3,
-   "windDir": 16,
-   "code": 1,
-   "cloud": 50
+   "wind": 2.62,
+   "gust": 5.8,
+   "windDir": 7,
+   "code": 2,
+   "cloud": 53
   },
   "daily": [
    {
@@ -467,6 +467,14 @@
    }
   ],
   "sponsor": [
+   {
+    "date": "2026-12-09",
+    "text": "Annonsørinnhold fra Finansavisen og Delphi: en titt om bord i robåten som NTI-roerne skal bo i i over en måned, og et forsøk ved årene.",
+    "text_en": "Sponsored content from Finansavisen and Delphi: a look on board the rowing boat the NTI crew will live in for over a month, plus a go at the oars.",
+    "text_hi": "Finansavisen और Delphi की प्रायोजित सामग्री: उस नाव के अंदर की एक झलक जिसमें NTI के नाविक एक महीने से ज़्यादा रहेंगे, और चप्पू चलाने की एक कोशिश।",
+    "url": "https://www.instagram.com/finansavisen/reel/DguxGpgFqIE/",
+    "source": "Instagram @finansavisen (samarbeid med @delphi_fondene)"
+   },
    {
     "date": "2026-12-08",
     "text": "Sponsoren Energima Gruppen heier på laget før startskuddet og er stolt sponsor av Norwegian Team India.",
