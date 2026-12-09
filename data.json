@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:19:00Z",
+ "updated": "2026-12-09T20:40:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -265,14 +265,14 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-09T19:19:00Z",
+  "fetched": "2026-12-09T20:40:00Z",
   "current": {
-   "temp": 20.7,
-   "wind": 4,
-   "gust": 8.7,
-   "windDir": 1,
+   "temp": 20.3,
+   "wind": 4.3,
+   "gust": 9.1,
+   "windDir": 357,
    "code": 1,
-   "cloud": 15
+   "cloud": 18
   },
   "daily": [
    {
@@ -286,24 +286,24 @@
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 24.3,
-    "tmin": 19.1,
+    "tmax": 24.1,
+    "tmin": 18.9,
     "windMax": 4.11,
     "windDir": 329
    },
    {
     "date": "2026-12-11",
     "code": 3,
-    "tmax": 26.7,
-    "tmin": 20.3,
+    "tmax": 26.5,
+    "tmin": 20.2,
     "windMax": 3.82,
     "windDir": 317
    },
    {
     "date": "2026-12-12",
-    "code": 3,
-    "tmax": 25.2,
-    "tmin": 20.7,
+    "code": 2,
+    "tmax": 26.0,
+    "tmin": 20.3,
     "windMax": 3.71,
     "windDir": 208
    }
@@ -527,7 +527,7 @@
   "date": "2026-12-08",
   "type": "reel",
   "caption": "In this town, everybody is out partying. Expect us💪",
-  "likes": 84,
+  "likes": 86,
   "comments": 4,
   "image": "posts/Dgrz1hzI9cW.jpg"
  },
