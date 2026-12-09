@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T20:40:00Z",
+ "updated": "2026-12-09T21:20:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-10T11:10:00Z",
-  "startNote": "Starten ble flyttet fram til torsdag 10.12.2026 (kunngjort av arrangøren 07.12.), med planlagt start kl. 11:10 UTC (12:10 norsk tid). 09.12. kveld meldte arrangøren på Instagram at starten 10.12. er satt på vent på grunn av værvarselet for de første dagene på havet; start 10.12. er fortsatt mulig hvis forholdene bedrer seg. Ny tid er ikke kunngjort ennå.",
+  "start": "2026-12-10T11:40:00Z",
+  "startNote": "Start torsdag 10.12.2026 kl. 12:40 norsk tid (11:40 UTC), ifølge beskjed laget fikk kvelden 09.12. Arrangøren satte starten på vent 09.12. på grunn av værvarselet, og nettsiden deres viser fortsatt 12:10 – tiden kan derfor justeres.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start was brought forward to Thursday 10 December 2026 (announced by the organiser on 7 Dec), with a planned start at 11:10 UTC (12:10 Norwegian time). On the evening of 9 Dec the organiser said on Instagram that the 10 Dec start is on hold because of the forecast for the first days at sea; a start on 10 Dec is still possible if conditions improve. No new time has been announced yet.",
-  "startNote_hi": "शुरुआत को गुरुवार 10 दिसंबर 2026 तक आगे लाया गया था (आयोजक ने 7 दिसंबर को घोषणा की), और योजना 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पर शुरू करने की थी। 9 दिसंबर की शाम आयोजक ने Instagram पर बताया कि समुद्र में पहले कुछ दिनों के मौसम पूर्वानुमान के कारण 10 दिसंबर की शुरुआत रोक दी गई है; हालात सुधरे तो 10 दिसंबर को शुरुआत अब भी संभव है। नया समय अभी घोषित नहीं हुआ है।"
+  "startNote_en": "Start on Thursday 10 December 2026 at 12:40 Norwegian time (11:40 UTC), according to word the team received on the evening of 9 Dec. The organiser put the start on hold on 9 Dec because of the weather forecast, and its website still shows 12:10 – so the time may still change.",
+  "startNote_hi": "शुरुआत गुरुवार 10 दिसंबर 2026 को नॉर्वे के समय अनुसार 12:40 (11:40 UTC) पर, 9 दिसंबर की शाम टीम को मिली सूचना के अनुसार। आयोजक ने 9 दिसंबर को मौसम पूर्वानुमान के कारण शुरुआत रोक दी थी और उनकी वेबसाइट अभी भी 12:10 दिखाती है – इसलिए समय बदल सकता है।"
  },
  "team": {
   "name": "Norwegian Team India",
