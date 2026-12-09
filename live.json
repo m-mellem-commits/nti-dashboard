@@ -2,7 +2,7 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-09T19:07:48Z",
+  "fetched": "2026-12-09T19:11:49Z",
   "current": {
    "temp": 20.8,
    "wind": 4.2,
@@ -49,7 +49,7 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-09T19:07:48Z",
+ "updated": "2026-12-09T19:11:49Z",
  "fleet": [
   {
    "name": "Force Atlantic",
