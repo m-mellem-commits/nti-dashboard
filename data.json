@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T14:41:00Z",
+ "updated": "2026-12-09T19:25:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-10T11:10:00Z",
-  "startNote": "Starten er flyttet fram to dager til torsdag 10.12.2026 på grunn av værvarselet (kunngjort av arrangøren 07.12.). Arrangøren har bekreftet starttid kl. 11:10 UTC (12:10 norsk tid) på Instagram 07.12. og igjen 08.12.",
+  "startNote": "Starten ble flyttet fram til torsdag 10.12.2026 (kunngjort av arrangøren 07.12.), med planlagt start kl. 11:10 UTC (12:10 norsk tid). 09.12. kveld meldte arrangøren på Instagram at starten 10.12. er satt på vent på grunn av værvarselet for de første dagene på havet; start 10.12. er fortsatt mulig hvis forholdene bedrer seg. Ny tid er ikke kunngjort ennå.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start has been brought forward two days to Thursday 10 December 2026 because of the weather forecast (announced by the organiser on 7 Dec). The organiser confirmed the start time as 11:10 UTC (12:10 Norwegian time) on Instagram on 7 Dec and again on 8 Dec.",
-  "startNote_hi": "मौसम पूर्वानुमान के कारण शुरुआत दो दिन पहले, गुरुवार 10 दिसंबर 2026 कर दी गई है (आयोजक ने 7 दिसंबर को घोषणा की)। आयोजक ने 7 और फिर 8 दिसंबर को Instagram पर शुरुआत का समय 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पक्का किया।"
+  "startNote_en": "The start was brought forward to Thursday 10 December 2026 (announced by the organiser on 7 Dec), with a planned start at 11:10 UTC (12:10 Norwegian time). On the evening of 9 Dec the organiser said on Instagram that the 10 Dec start is on hold because of the forecast for the first days at sea; a start on 10 Dec is still possible if conditions improve. No new time has been announced yet.",
+  "startNote_hi": "शुरुआत को गुरुवार 10 दिसंबर 2026 तक आगे लाया गया था (आयोजक ने 7 दिसंबर को घोषणा की), और योजना 11:10 UTC (नॉर्वे के समय अनुसार 12:10) पर शुरू करने की थी। 9 दिसंबर की शाम आयोजक ने Instagram पर बताया कि समुद्र में पहले कुछ दिनों के मौसम पूर्वानुमान के कारण 10 दिसंबर की शुरुआत रोक दी गई है; हालात सुधरे तो 10 दिसंबर को शुरुआत अब भी संभव है। नया समय अभी घोषित नहीं हुआ है।"
  },
  "team": {
   "name": "Norwegian Team India",
@@ -265,14 +265,14 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-09T14:41:00Z",
+  "fetched": "2026-12-09T19:25:00Z",
   "current": {
-   "temp": 23.3,
-   "wind": 2.62,
-   "gust": 5.8,
-   "windDir": 7,
-   "code": 2,
-   "cloud": 53
+   "temp": 20.7,
+   "wind": 4.1,
+   "gust": 8.7,
+   "windDir": 360,
+   "code": 1,
+   "cloud": 26
   },
   "daily": [
    {
@@ -280,16 +280,16 @@
     "code": 2,
     "tmax": 23.3,
     "tmin": 17.9,
-    "windMax": 4.12,
-    "windDir": 342
+    "windMax": 5.16,
+    "windDir": 346
    },
    {
     "date": "2026-12-10",
     "code": 3,
-    "tmax": 24.2,
+    "tmax": 24.3,
     "tmin": 19.1,
-    "windMax": 4.11,
-    "windDir": 328
+    "windMax": 4.38,
+    "windDir": 329
    },
    {
     "date": "2026-12-11",
@@ -301,7 +301,7 @@
    },
    {
     "date": "2026-12-12",
-    "code": 2,
+    "code": 3,
     "tmax": 25.2,
     "tmin": 20.7,
     "windMax": 4.43,
@@ -311,6 +311,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-09",
+    "text": "Arrangøren setter starten torsdag 10.12. på vent på grunn av værvarselet for de første dagene på havet, men start i morgen er fortsatt mulig om forholdene bedrer seg.",
+    "text_en": "The organiser has put Thursday's (10 Dec) start on hold because of the forecast for the first days at sea, though a start tomorrow is still possible if conditions improve.",
+    "text_hi": "समुद्र में पहले कुछ दिनों के मौसम पूर्वानुमान के कारण आयोजक ने गुरुवार (10 दिसंबर) की शुरुआत रोक दी है, हालांकि हालात सुधरे तो कल शुरुआत अब भी संभव है।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DgvHRGmI9qS/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-08",
     "text": "Arrangøren forklarer i en kort video hvordan man følger lagene på trackeren gjennom de 3000 milene fra Kanariøyene til Karibia.",
@@ -381,14 +389,6 @@
     "text_en": "Day 3 for the fleet: daily briefing, ongoing boat inspections and shooting of official team photos, to be launched with a new website on Saturday 5 December.",
     "text_hi": "बेड़े का तीसरा दिन: रोज़ की ब्रीफ़िंग, नावों का निरीक्षण जारी और आधिकारिक टीम फ़ोटो की शूटिंग, जो शनिवार 5 दिसंबर को नई वेबसाइट के साथ जारी होंगी।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DgdMrFkiO-k/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "Stemningen stiger på La Gomera: 121 roere i 40 lag fra 18 nasjoner gjør seg klare til start 12. desember – daglige oppdateringer i arrangørens stories.",
-    "text_en": "Excitement is building in La Gomera: 121 rowers in 40 teams from 18 nations are getting ready for the 12 December start – daily updates in the organiser's stories.",
-    "text_hi": "ला गोमेरा में उत्साह बढ़ रहा है: 18 देशों की 40 टीमों के 121 नाविक 12 दिसंबर की शुरुआत की तैयारी कर रहे हैं – आयोजक की स्टोरीज़ में रोज़ अपडेट।",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/Dgau_LRNWIT/",
     "source": "Instagram @worlds.toughest.row"
    }
   ],
@@ -527,7 +527,7 @@
   "date": "2026-12-08",
   "type": "reel",
   "caption": "In this town, everybody is out partying. Expect us💪",
-  "likes": 78,
+  "likes": 84,
   "comments": 4,
   "image": "posts/Dgrz1hzI9cW.jpg"
  },
