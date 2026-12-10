@@ -160,6 +160,13 @@ def tracker(live, data):
         st = t.get("start")
         return bool(st) and st <= now_s + 600
     course_m = max((r.get("dtf") or 0) for r in rows.values()) if rows else 0
+    # Flåten regnes som ute bare når minst én båt har kommet over 3 nm fra start
+    # (ved utsettelse ligger alle i havna selv om planlagt starttid er passert)
+    dtfs = [r.get("dtf") for r in rows.values() if r.get("dtf") is not None]
+    fleet_moved = bool(dtfs) and (max(dtfs) - min(dtfs)) > 3 * 1852
+    _begun_time = begun
+    def begun(t):
+        return _begun_time(t) and fleet_moved
     fleet = []
     for tid, t in teams.items():
         r = rows.get(tid, {})
