@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T21:20:00Z",
+ "updated": "2026-12-10T07:20:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-10T11:40:00Z",
-  "startNote": "Båtene starter én og én torsdag 10.12.2026. Norwegian Team India ror ut kl. 12:40 norsk tid (11:40 lokal tid på La Gomera), ifølge laget. Arrangøren sender starten direkte på YouTube fra ca. kl. 12:05 norsk tid.",
+  "startNote": "Starten som var planlagt torsdag 10.12. er utsatt på ubestemt tid på grunn av været, ifølge beskjed laget fikk morgenen 10.12. Ny starttid er ikke kunngjort ennå – nedtellingen kommer tilbake når den er klar.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,9 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The boats start one by one on Thursday 10 December 2026. Norwegian Team India row out at 12:40 Norwegian time (11:40 local time on La Gomera), according to the team. The organiser streams the start live on YouTube from about 12:05 Norwegian time.",
-  "startNote_hi": "गुरुवार 10 दिसंबर 2026 को नावें एक-एक करके रवाना होंगी। टीम के अनुसार Norwegian Team India नॉर्वे के समय अनुसार 12:40 (ला गोमेरा के स्थानीय समय 11:40) पर रवाना होगी। आयोजक शुरुआत को YouTube पर नॉर्वे के समय अनुसार लगभग 12:05 से लाइव दिखाएगा।"
+  "startNote_en": "The start planned for Thursday 10 December has been postponed indefinitely because of the weather, according to word the team received on the morning of 10 Dec. No new start time has been announced yet – the countdown will return once it is set.",
+  "startNote_hi": "गुरुवार 10 दिसंबर को होने वाली शुरुआत मौसम के कारण अनिश्चित समय के लिए स्थगित कर दी गई है, 10 दिसंबर की सुबह टीम को मिली सूचना के अनुसार। नया समय अभी घोषित नहीं हुआ है – समय तय होते ही उलटी गिनती फिर दिखेगी।",
+  "postponed": true
  },
  "team": {
   "name": "Norwegian Team India",
