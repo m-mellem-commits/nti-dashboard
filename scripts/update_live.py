@@ -196,12 +196,12 @@ def tracker(live, data):
             live["status"] = "finished" if (r.get("status") or "").upper() == "FINISHED" else "racing"
         else:
             live["status"] = "pre-race"
-            race.pop("actualStart", None); live.pop("team", None)
+            race.pop("actualStart", None); live.pop("team", None); live.pop("positions", None)
         if r and started:
             live["team"] = {"dtf_nm": round(r["dtf"] / 1852, 1), "km24": round((r.get("d24") or 0) / 1000, 1),
                             "rank": r.get("rankR"),
                             "fetched": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
-        pts = (tracks.get(me["id"]) or []) if started else []
+        pts = [p for p in (tracks.get(me["id"]) or []) if p["at"] >= (me.get("start") or 0) - 3600] if started else []
         if pts:
             live["positions"] = [{"t": iso(p["at"]), "lat": round(p["lat"], 4), "lon": round(p["lon"], 4), "source": "YB Tracking"} for p in pts][-2000:]
     return live
