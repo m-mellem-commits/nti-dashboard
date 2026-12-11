@@ -2,12 +2,12 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-11T17:40:49Z",
+  "fetched": "2026-12-11T19:31:01Z",
   "current": {
-   "temp": 24.7,
-   "wind": 3.06,
-   "gust": 7.1,
-   "windDir": 169,
+   "temp": 23.0,
+   "wind": 2.19,
+   "gust": 6.0,
+   "windDir": 204,
    "code": 0,
    "cloud": 0
   },
@@ -18,15 +18,15 @@
     "tmax": 26.8,
     "tmin": 20.6,
     "windMax": 4.31,
-    "windDir": 231
+    "windDir": 233
    },
    {
     "date": "2026-12-12",
-    "code": 3,
-    "tmax": 25.2,
+    "code": 2,
+    "tmax": 24.8,
     "tmin": 19.5,
-    "windMax": 4.7,
-    "windDir": 191
+    "windMax": 5.91,
+    "windDir": 185
    },
    {
     "date": "2026-12-13",
@@ -49,7 +49,7 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-11T17:40:49Z",
+ "updated": "2026-12-11T19:31:01Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -349,13 +349,6 @@
     "file": "gallery/ksgKVRg.jpg"
    },
    {
-    "id": "HjvBk2c",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/KXTcDStBwdXmNgNCf3c5xPBrMfPHSttgTpdsNJdjF/XL/_DSC8420-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/MvHqqLnZk2XBRM9wffmdS6V8f5nKFVgxNHCqV8SgL/X3/_DSC8420-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 1",
-    "file": "gallery/HjvBk2c.jpg"
-   },
-   {
     "id": "33GdWCQ",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-33GdWCQ/0/NVvVqG3djncCGxS5Q8pL4sT7Dx9bbgZsV7BjhNnKD/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A2284-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-33GdWCQ/0/Mstw9WwLcMFjzphWnvDT6CxC4DJfKx2R4k275jr7b/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A2284-X3.jpg",
@@ -370,18 +363,25 @@
     "file": "gallery/t8Kd5qK.jpg"
    },
    {
+    "id": "gxjWtLV",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-gxjWtLV/0/LH85hK5MXTqZSw5bPFKGsTpHpTmDQC6LPkQwhWVJx/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A0568-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-gxjWtLV/0/LhckDjDRh3mpKgsJvGmH9hZJ3ZjqzTJ3J7p9kR5Rx/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A0568-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 1",
+    "file": "gallery/gxjWtLV.jpg"
+   },
+   {
+    "id": "HjvBk2c",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/KXTcDStBwdXmNgNCf3c5xPBrMfPHSttgTpdsNJdjF/XL/_DSC8420-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/MvHqqLnZk2XBRM9wffmdS6V8f5nKFVgxNHCqV8SgL/X3/_DSC8420-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 2",
+    "file": "gallery/HjvBk2c.jpg"
+   },
+   {
     "id": "4sDf5pp",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-4sDf5pp/0/Kbt3n9WZCmXGB5FJ7KpvGXtdPWd8Vvqb7kxBT3qVf/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A2297-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-4sDf5pp/0/K8nfpQm3b8BzwGB56bV6W5thmhRpdzB7crKSpzQSk/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A2297-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 2",
     "file": "gallery/4sDf5pp.jpg"
-   },
-   {
-    "id": "VqmRWKf",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LS9xjT9kgtPk9NjrHTvwmFxPV5dmj8XK525crDRXM/XL/Worlds_Toughest_Row_Atlantic_20264E3A9365-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LnzH8Vrwsn6f9zBkBPBVb4VFTFq8jf3R27HWJSRXD/X3/Worlds_Toughest_Row_Atlantic_20264E3A9365-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 2",
-    "file": "gallery/VqmRWKf.jpg"
    },
    {
     "id": "Pf3zkqV",
@@ -419,11 +419,11 @@
     "file": "gallery/tRnfgCz.jpg"
    },
    {
-    "id": "gxjWtLV",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-gxjWtLV/0/LH85hK5MXTqZSw5bPFKGsTpHpTmDQC6LPkQwhWVJx/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A0568-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-gxjWtLV/0/LhckDjDRh3mpKgsJvGmH9hZJ3ZjqzTJ3J7p9kR5Rx/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A0568-X3.jpg",
+    "id": "VqmRWKf",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LS9xjT9kgtPk9NjrHTvwmFxPV5dmj8XK525crDRXM/XL/Worlds_Toughest_Row_Atlantic_20264E3A9365-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LnzH8Vrwsn6f9zBkBPBVb4VFTFq8jf3R27HWJSRXD/X3/Worlds_Toughest_Row_Atlantic_20264E3A9365-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 3",
-    "file": "gallery/gxjWtLV.jpg"
+    "file": "gallery/VqmRWKf.jpg"
    }
   ],
   "videos": [],
@@ -453,6 +453,6 @@
    "file": "gallery/team-official.webp",
    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-worlds_toughest_row_atlantic_2026_official_team_photos4e3a9793.webp"
   },
-  "fetched": "2026-12-11T17:40:49Z"
+  "fetched": "2026-12-11T19:31:01Z"
  }
 }
