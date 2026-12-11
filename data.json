@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:40:54Z",
+ "updated": "2026-12-11T12:41:27Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -266,12 +266,12 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-11T10:30:00Z",
+  "fetched": "2026-12-11T12:30:00Z",
   "current": {
-   "temp": 25.7,
-   "wind": 0.3,
-   "gust": 5.7,
-   "windDir": 90,
+   "temp": 26.8,
+   "wind": 3.49,
+   "gust": 9.0,
+   "windDir": 156,
    "code": 0,
    "cloud": 0
   },
@@ -279,18 +279,18 @@
    {
     "date": "2026-12-11",
     "code": 3,
-    "tmax": 26.7,
+    "tmax": 27.0,
     "tmin": 20.6,
     "windMax": 4.31,
-    "windDir": 238
+    "windDir": 226
    },
    {
     "date": "2026-12-12",
     "code": 3,
-    "tmax": 25.7,
+    "tmax": 25.3,
     "tmin": 19.5,
-    "windMax": 4.34,
-    "windDir": 191
+    "windMax": 4.52,
+    "windDir": 189
    },
    {
     "date": "2026-12-13",
@@ -303,7 +303,7 @@
    {
     "date": "2026-12-14",
     "code": 80,
-    "tmax": 22,
+    "tmax": 22.0,
     "tmin": 19.1,
     "windMax": 2.86,
     "windDir": 171
@@ -536,7 +536,7 @@
   "date": "2026-12-10",
   "type": "reel",
   "caption": "This is where they’ll sleep for 3,000 miles 🛶",
-  "likes": 100,
+  "likes": 109,
   "comments": 1,
   "image": "posts/Dgx0eYuIM01.jpg"
  },
