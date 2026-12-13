@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T12:41:27Z",
+ "updated": "2026-12-13T09:35:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-10T11:40:00Z",
-  "startNote": "Starten som var planlagt torsdag 10.12. kl. 11.10 UTC er utsatt på grunn av vind- og sjøvarselet lenger ute på havet. Arrangøren har ennå ikke kunngjort ny starttid (per 11.12.) – nedtellingen kommer tilbake når den er klar.",
+  "startNote": "Starten som var planlagt torsdag 10.12. kl. 11.10 UTC er utsatt på grunn av vind- og sjøvarselet lenger ute på havet. Arrangøren har fortsatt ikke kunngjort ny startdato og -tid (per sen kveld 12.12.) – nedtellingen kommer tilbake når den er klar.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "The start planned for Thursday 10 December at 11:10 UTC has been postponed because of the wind and sea forecast further offshore. The organiser has not yet announced a new start time (as of 11 Dec) – the countdown will return once it is set.",
-  "startNote_hi": "गुरुवार 10 दिसंबर 11:10 UTC को होने वाली शुरुआत समुद्र में आगे हवा और लहरों के पूर्वानुमान के कारण टाल दी गई है। आयोजक ने अभी तक (11 दिसंबर तक) नया समय घोषित नहीं किया है – समय तय होते ही उलटी गिनती फिर दिखेगी।",
+  "startNote_en": "The start planned for Thursday 10 December at 11:10 UTC has been postponed because of the wind and sea forecast further offshore. The organiser has still not announced a new start date and time (as of late evening 12 Dec) – the countdown will return once it is set.",
+  "startNote_hi": "गुरुवार 10 दिसंबर 11:10 UTC को होने वाली शुरुआत समुद्र में आगे हवा और लहरों के पूर्वानुमान के कारण टाल दी गई है। आयोजक ने अभी तक (12 दिसंबर देर शाम तक) नई तारीख़ और समय घोषित नहीं किया है – समय तय होते ही उलटी गिनती फिर दिखेगी।",
   "postponed": true
  },
  "team": {
@@ -91,11 +91,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-10T10:54:00Z",
-  "speedKn": 0,
-  "note": "AIS viser at AMPHITRITE fortsatt ligger stille (0 knop) ved La Gomera etter at starten ble utsatt (siste signal 10.12.2026 kl. 10.54 UTC). Nøyaktig posisjon er låst bak betalingsmur hos MarineTraffic.",
-  "note_en": "AIS shows AMPHITRITE still stationary (0 knots) at La Gomera after the start was postponed (last signal 10/12/2026 at 10:54 UTC). The exact position is behind MarineTraffic's paywall.",
-  "note_hi": "स्टार्ट टलने के बाद AIS के अनुसार AMPHITRITE अब भी ला गोमेरा में खड़ी है (0 नॉट) (आख़िरी सिग्नल 10/12/2026 को 10:54 UTC)। सटीक स्थिति MarineTraffic के पेवॉल के पीछे है।"
+  "time": "2026-12-12T10:38:00Z",
+  "speedKn": 0.1,
+  "note": "Starten er fortsatt utsatt. MarineTraffic viser at AMPHITRITE sist sendte AIS-signal ved La Gomera 12.12.2026 kl. 10.38 UTC, med fart 0,1 knop (ligger i havn). Nøyaktig posisjon er låst bak betalingsmur.",
+  "note_en": "The start is still postponed. MarineTraffic shows AMPHITRITE's last AIS signal at La Gomera on 12/12/2026 at 10:38 UTC, speed 0.1 knots (in port). The exact position is behind the paywall.",
+  "note_hi": "शुरुआत अब भी टली हुई है। MarineTraffic के अनुसार AMPHITRITE का आख़िरी AIS सिग्नल 12/12/2026 को 10:38 UTC पर ला गोमेरा से आया, गति 0.1 नॉट (बंदरगाह में)। सटीक स्थिति पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -266,52 +266,60 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-11T12:30:00Z",
+  "fetched": "2026-12-12T20:40:58Z",
   "current": {
-   "temp": 26.8,
-   "wind": 3.49,
-   "gust": 9.0,
-   "windDir": 156,
-   "code": 0,
-   "cloud": 0
+   "temp": 21.5,
+   "wind": 1.3,
+   "gust": 2.4,
+   "windDir": 157,
+   "code": 2,
+   "cloud": 62
   },
   "daily": [
    {
-    "date": "2026-12-11",
-    "code": 3,
-    "tmax": 27.0,
-    "tmin": 20.6,
-    "windMax": 4.31,
-    "windDir": 226
-   },
-   {
     "date": "2026-12-12",
-    "code": 3,
-    "tmax": 25.3,
-    "tmin": 19.5,
-    "windMax": 4.52,
-    "windDir": 189
-   },
-   {
-    "date": "2026-12-13",
-    "code": 80,
-    "tmax": 22.8,
-    "tmin": 19.5,
-    "windMax": 3.76,
+    "code": 2,
+    "tmax": 24.7,
+    "tmin": 20.5,
+    "windMax": 4.0,
     "windDir": 181
    },
    {
+    "date": "2026-12-13",
+    "code": 61,
+    "tmax": 22.5,
+    "tmin": 18.6,
+    "windMax": 3.18,
+    "windDir": 166
+   },
+   {
     "date": "2026-12-14",
-    "code": 80,
-    "tmax": 22.0,
-    "tmin": 19.1,
-    "windMax": 2.86,
-    "windDir": 171
+    "code": 3,
+    "tmax": 22.7,
+    "tmin": 18.0,
+    "windMax": 3.4,
+    "windDir": 178
+   },
+   {
+    "date": "2026-12-15",
+    "code": 2,
+    "tmax": 23.9,
+    "tmin": 18.1,
+    "windMax": 3.44,
+    "windDir": 199
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-11",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/Dg0h3IHiO8a/",
+    "source": "Instagram @worlds.toughest.row",
+    "text": "Mens alle venter på ny startdato og -tid, deler arrangøren stemningsbilder fra La Gomera og minner om daglige oppdateringer i stories.",
+    "text_en": "While everyone waits for the new start date and time, the organiser shares atmosphere shots from La Gomera and points to daily updates in its stories.",
+    "text_hi": "नई शुरुआती तारीख़ और समय के इंतज़ार में आयोजक ला गोमेरा के माहौल की तस्वीरें साझा करते हैं और स्टोरीज़ में रोज़ाना अपडेट की याद दिलाते हैं।"
+   },
    {
     "date": "2026-12-10",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/DgxufrYIEhC/",
@@ -383,17 +391,17 @@
     "text_hi": "आयोजक ने नई वेबसाइट लॉन्च की है, जिसके लाइव पेज पर Atlantic 2026 के आधिकारिक YB ट्रैकर का लिंक है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
-   },
-   {
-    "date": "2026-12-04",
-    "text": "«Endelig skjer det – ingen vei tilbake nå»: kort video fra La Gomera før start 12. desember.",
-    "text_en": "“It’s finally happening – no turning back now”: short video from La Gomera ahead of the 12 December start.",
-    "text_hi": "“आख़िरकार यह हो रहा है – अब पीछे मुड़ना नहीं”: 12 दिसंबर की शुरुआत से पहले ला गोमेरा से छोटा वीडियो।",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/DgiIjviowkj/",
-    "source": "Instagram @worlds.toughest.row"
    }
   ],
   "team": [
+   {
+    "date": "2026-12-12",
+    "text": "Laget forteller at sikkerheten har høyeste prioritet under kryssingen, og takker Jotron for sikkerhetsutstyret om bord.",
+    "text_en": "The team says safety is the top priority for the crossing and thanks Jotron for the safety equipment on board.",
+    "text_hi": "टीम बताती है कि अटलांटिक पार करते समय सुरक्षा सबसे बड़ी प्राथमिकता है, और नाव पर सुरक्षा उपकरणों के लिए Jotron का धन्यवाद करती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg2BwoQIKSr/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
    {
     "date": "2026-12-10",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgx0eYuIM01/",
@@ -465,17 +473,49 @@
     "text_hi": "नई शुरुआती तारीख़: मौसम पूर्वानुमान के कारण आयोजक ने शुरुआत पहले कर दी है, और टीम अपनी आख़िरी व्यावहारिक और मानसिक तैयारियाँ तेज़ कर रही है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgpJ92AxM9h/",
     "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Starlink er montert på båten, så laget kan holde kontakten hjemme og dele turen over Atlanteren – men Netflix hver kveld blir det neppe.",
-    "text_en": "Starlink has been installed on the boat so the team can stay in touch with home and share the Atlantic crossing – though Netflix every night is unlikely.",
-    "text_hi": "नाव पर Starlink लगा दिया गया है ताकि टीम घर से जुड़ी रहे और अटलांटिक पार करने का सफ़र साझा कर सके – हालाँकि हर रात Netflix शायद नहीं होगा।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgnhyAAInem/",
-    "source": "Instagram @worlds_toughest_row_nti"
    }
   ],
   "sponsor": [
+   {
+    "date": "2026-12-11",
+    "url": "https://www.instagram.com/delphi_fondene/reel/Dg0UPbDtraQ/",
+    "source": "Instagram @delphi_fondene (samarbeid / collab)",
+    "text": "Delphi viser fram «Delphi-båten» som er klar for seks uker på havet med neste stopp Antigua – «lang tidshorisont, bokstavelig talt».",
+    "text_en": "Delphi shows off the \"Delphi boat\", ready for six weeks at sea with Antigua as the next stop – \"a long time horizon, literally\".",
+    "text_hi": "Delphi अपनी \"Delphi नाव\" दिखाता है, जो समुद्र में छह हफ़्तों के लिए तैयार है और अगला पड़ाव Antigua है – \"सचमुच लंबी समय-सीमा\"।"
+   },
+   {
+    "date": "2026-12-11",
+    "text": "MSO Studio forteller at de som stolt sponsor har levert profilbekledningen til Norwegian Team India, og gleder seg til å følge gutta over Atlanteren.",
+    "text_en": "MSO Studio says that, as a proud sponsor, it supplied Norwegian Team India's branded clothing and looks forward to following the crew across the Atlantic.",
+    "text_hi": "MSO Studio बताता है कि गर्वित प्रायोजक के रूप में उसने Norwegian Team India के ब्रांडेड कपड़े दिए हैं और वह टीम को अटलांटिक पार करते देखने के लिए उत्सुक है।",
+    "url": "https://www.instagram.com/mso_studio_as/p/Dgz9-lNCejd/",
+    "source": "Instagram @mso_studio_as"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "Jotron er stolt av å støtte laget med nødpeilesender (EPIRB), AIS-SART og personlig nødsender (PLB) som ekstra sikkerhet langt fra land.",
+    "text_en": "Jotron is proud to support the team with an EPIRB, an AIS-SART and a personal locator beacon (PLB) as an extra layer of safety far from shore.",
+    "text_hi": "Jotron गर्व से टीम को EPIRB, AIS-SART और पर्सनल लोकेटर बीकन (PLB) देकर किनारे से दूर अतिरिक्त सुरक्षा प्रदान कर रहा है।",
+    "url": "https://www.instagram.com/jotron1967/p/Dgxl4ceCBPX/",
+    "source": "Instagram @jotron1967"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "MSO Studio er på plass på La Gomera for å heie fram laget som sponsor – dag 2 på øya.",
+    "text_en": "MSO Studio is on La Gomera to cheer the team on as a sponsor – day 2 on the island.",
+    "text_hi": "MSO Studio प्रायोजक के रूप में टीम का उत्साह बढ़ाने के लिए ला गोमेरा में मौजूद है – द्वीप पर दूसरा दिन।",
+    "url": "https://www.instagram.com/mso_studio_as/p/Dgx1XxDjndr/",
+    "source": "Instagram @mso_studio_as"
+   },
+   {
+    "date": "2026-12-10",
+    "text": "MSO Studio har reist fra Norge til La Gomera for å støtte Norwegian Team India før starten.",
+    "text_en": "MSO Studio has travelled from Norway to La Gomera to support Norwegian Team India ahead of the start.",
+    "text_hi": "MSO Studio शुरुआत से पहले Norwegian Team India का समर्थन करने के लिए नॉर्वे से ला गोमेरा पहुँचा है।",
+    "url": "https://www.instagram.com/mso_studio_as/reel/DgxBN7joYxN/",
+    "source": "Instagram @mso_studio_as"
+   },
    {
     "date": "2026-12-09",
     "text": "Annonsørinnhold fra Finansavisen og Delphi: en titt om bord i robåten som NTI-roerne skal bo i i over en måned, og et forsøk ved årene.",
@@ -493,6 +533,14 @@
     "source": "Instagram @energimagruppen"
    },
    {
+    "date": "2026-10-01",
+    "text": "MSO Studio sponser laget med spesialtilpassede ull-zips fra Devold med lagets egen logo.",
+    "text_en": "MSO Studio sponsors the team with custom Devold wool zip tops bearing the team's own logo.",
+    "text_hi": "MSO Studio टीम को उसके अपने लोगो वाले Devold के ख़ास ऊनी ज़िप टॉप देकर प्रायोजित कर रहा है।",
+    "url": "https://www.instagram.com/mso_studio_as/p/Dd8nsuaDtlx/",
+    "source": "Instagram @mso_studio_as"
+   },
+   {
     "date": "2026-09-14",
     "text": "Video om roturen på 4 800 km over Atlanteren.",
     "url": "https://www.instagram.com/delphi_fondene/reel/DdRT0ZOtKkn/",
@@ -507,22 +555,6 @@
     "source": "Instagram @delphi_fondene",
     "text_en": "“Living the brand” – video from Holmen Fjordhotell.",
     "text_hi": "“Living the brand” – होल्मेन फ़्योर्डहोटल से वीडियो।"
-   },
-   {
-    "date": "2026-08-21",
-    "text": "På havet kalles det navigasjon – i markedet kalles det momentum: Delphi sammenligner roerne med sin forvaltningsstil.",
-    "url": "https://www.delphi.no/nyheter-innsikt/tema/investeringsfilosofi/pa-havet-kalles-det-navigasjon.-i-markedet-kalles-det-momentum/",
-    "source": "delphi.no",
-    "text_en": "At sea it's called navigation – in the market it's called momentum: Delphi compares the rowers with its investment style.",
-    "text_hi": "समुद्र में इसे नेविगेशन कहते हैं – बाज़ार में मोमेंटम: Delphi नाविकों की तुलना अपनी निवेश शैली से करता है।"
-   },
-   {
-    "date": "2026-08-17",
-    "text": "Delphi går inn som partner med Norwegian Team India – målet er pallplass og norsk rekord.",
-    "url": "https://www.delphi.no/nyheter-innsikt/tema/investeringsfilosofi/fire-fedre-skal-ro-over-atlanteren--med-delphi-i-ryggen/",
-    "source": "delphi.no",
-    "text_en": "Delphi becomes a partner of Norwegian Team India – aiming for the podium and a Norwegian record.",
-    "text_hi": "Delphi, Norwegian Team India का साझेदार बना – लक्ष्य पोडियम और नॉर्वेजियन रिकॉर्ड।"
    }
   ]
  },
@@ -532,13 +564,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgx0eYuIM01/",
-  "date": "2026-12-10",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg2BwoQIKSr/",
+  "date": "2026-12-12",
   "type": "reel",
-  "caption": "This is where they’ll sleep for 3,000 miles 🛶",
-  "likes": 109,
-  "comments": 1,
-  "image": "posts/Dgx0eYuIM01.jpg"
+  "caption": "Sikkerhet under kryssingen av Atlanterhavet har PRI 1!",
+  "likes": 48,
+  "comments": 0,
+  "image": "posts/Dg2BwoQIKSr.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
