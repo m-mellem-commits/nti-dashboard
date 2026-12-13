@@ -2,31 +2,31 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-13T11:29:27Z",
+  "fetched": "2026-12-13T13:31:48Z",
   "current": {
    "temp": 22.5,
-   "wind": 1.3,
-   "gust": 4.5,
-   "windDir": 94,
+   "wind": 2.97,
+   "gust": 5.6,
+   "windDir": 138,
    "code": 3,
-   "cloud": 60
+   "cloud": 100
   },
   "daily": [
    {
     "date": "2026-12-13",
-    "code": 3,
-    "tmax": 22.7,
+    "code": 61,
+    "tmax": 22.6,
     "tmin": 17.6,
-    "windMax": 2.76,
-    "windDir": 197
+    "windMax": 2.97,
+    "windDir": 202
    },
    {
     "date": "2026-12-14",
     "code": 3,
-    "tmax": 22.6,
-    "tmin": 18.0,
-    "windMax": 3.56,
-    "windDir": 169
+    "tmax": 22.4,
+    "tmin": 18.6,
+    "windMax": 2.91,
+    "windDir": 178
    },
    {
     "date": "2026-12-15",
@@ -49,21 +49,21 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-13T11:29:27Z",
+ "updated": "2026-12-13T13:31:48Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
-   "lat": 28.0886,
+   "lat": 28.0887,
    "lon": -17.1094
   },
   {
    "name": "Atlantic Aardvarks",
    "cls": "Fours",
    "ybId": 36,
-   "lat": 28.0886,
-   "lon": -17.1093
+   "lat": 28.0887,
+   "lon": -17.1092
   },
   {
    "name": "Atlantic Rowmance",
@@ -77,34 +77,34 @@
    "cls": "Fours",
    "ybId": 28,
    "lat": 28.0885,
-   "lon": -17.109
+   "lon": -17.1091
   },
   {
    "name": "Atlantx",
    "cls": "Fours",
    "ybId": 30,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1091
   },
   {
    "name": "Blades of Oary",
    "cls": "Fours",
    "ybId": 32,
-   "lat": 28.0885,
-   "lon": -17.1091
+   "lat": 28.0886,
+   "lon": -17.1092
   },
   {
    "name": "Gurkha Salty Sappers",
    "cls": "Fours",
    "ybId": 37,
-   "lat": 28.0886,
+   "lat": 28.0887,
    "lon": -17.1093
   },
   {
    "name": "HMS Oardacious",
    "cls": "Fours",
    "ybId": 27,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.109
   },
   {
@@ -112,15 +112,15 @@
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0709,
+   "lon": -17.114
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
    "lat": 28.0885,
-   "lon": -17.1087
+   "lon": -17.1089
   },
   {
    "name": "Oxford Data Plan Through The Blue",
@@ -147,21 +147,21 @@
    "name": "Row for Police Veterans",
    "cls": "Fours",
    "ybId": 26,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.109
   },
   {
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "lat": 28.0886,
-   "lon": -17.1092
+   "lat": 28.0446,
+   "lon": -17.121
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1092
   },
   {
@@ -176,48 +176,48 @@
    "cls": "Fours",
    "ybId": 40,
    "lat": 28.0886,
-   "lon": -17.1092
+   "lon": -17.1093
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1091
   },
   {
    "name": "Beyond the Blue",
    "cls": "Pairs",
    "ybId": 9,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1086
   },
   {
    "name": "Claverdon Lions",
    "cls": "Pairs",
    "ybId": 11,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1086
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
    "name": "The Daisy Voyage",
    "cls": "Pairs",
    "ybId": 13,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
    "name": "The Entrepreneur Ship",
    "cls": "Pairs",
    "ybId": 10,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1086
   },
   {
@@ -246,14 +246,14 @@
    "cls": "Solo",
    "ybId": 2,
    "lat": 28.0884,
-   "lon": -17.1082
+   "lon": -17.1084
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "lat": 28.0883,
-   "lon": -17.1088
+   "lat": 28.0884,
+   "lon": -17.1084
   },
   {
    "name": "Renate Solo",
@@ -274,7 +274,7 @@
    "cls": "Solo",
    "ybId": 5,
    "lat": 28.0884,
-   "lon": -17.1084
+   "lon": -17.1085
   },
   {
    "name": "Blue Star Rowing",
@@ -287,42 +287,42 @@
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1088
   },
   {
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
    "name": "Saltire Tides",
    "cls": "Trios",
    "ybId": 17,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1088
   },
   {
    "name": "Team Spirit",
    "cls": "Trios",
    "ybId": 23,
-   "lat": 28.0886,
+   "lat": 28.0884,
    "lon": -17.1088
   },
   {
    "name": "Trasna na dTonnta",
    "cls": "Trios",
    "ybId": 16,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1088
   },
   {
@@ -377,6 +377,13 @@
     "file": "gallery/mXn9VHp.jpg"
    },
    {
+    "id": "jXDDxzR",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-jXDDxzR/0/Nhdsp3B8fccCSTvcNND7jXc3897SqhdPcr9hmz25t/XL/Worlds_Toughest_Row_11204-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-jXDDxzR/0/NgBmCSMCwG8v6tpmHFsFS8KR2SFG53ww9QnZNKngv/X3/Worlds_Toughest_Row_11204-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 1",
+    "file": "gallery/jXDDxzR.jpg"
+   },
+   {
     "id": "VzwBCqX",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VzwBCqX/0/LmTkqkfqnQM7qSsBTHfdbQ3GwN42Vk3WrrhSgbPGc/XL/Worlds_Toughest_Row_Atlantic_20264E3A9556-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VzwBCqX/0/NfW9tnNf4qJVVZTM55V5FWHCdvWPWsPxbMVWN48Hs/X3/Worlds_Toughest_Row_Atlantic_20264E3A9556-X3.jpg",
@@ -405,30 +412,47 @@
     "file": "gallery/kc7BVB2.jpg"
    },
    {
+    "id": "N6ZFfvr",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/K7Bcrs4V2F32BGmD52k2J8GHf7MkgNvjgWjVVhGDw/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/KvKZBDjnkn6kchJqGGFRxKMcdTvDBbRntqKzLksHq/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 2",
+    "file": "gallery/N6ZFfvr.jpg"
+   },
+   {
     "id": "Pf3zkqV",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-Pf3zkqV/0/M2qgpPNbVwLJ2gWr34rT2v5RPbksLGZFFXdt4F8qF/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A0984-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-Pf3zkqV/0/MkDTg29jdCSfQrzZTw4VnNd29fzJMzxkgJshR5zqf/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A0984-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 3",
     "file": "gallery/Pf3zkqV.jpg"
-   },
-   {
-    "id": "N6ZFfvr",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/K7Bcrs4V2F32BGmD52k2J8GHf7MkgNvjgWjVVhGDw/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/KvKZBDjnkn6kchJqGGFRxKMcdTvDBbRntqKzLksHq/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 3",
-    "file": "gallery/N6ZFfvr.jpg"
-   },
-   {
-    "id": "ksgKVRg",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-ksgKVRg/0/Kd4bfrGjqmQZvssKqSCQ6TLZz3GbPMKxD6tN4xs4K/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A0057-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-ksgKVRg/0/LwtZg9qdVGbnzW5vgXgCcfK5GzJtDWgvH3GbRNLtk/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A0057-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 4",
-    "file": "gallery/ksgKVRg.jpg"
    }
   ],
   "videos": [],
-  "crew": [],
-  "teamPhoto": null,
-  "fetched": "2026-12-13T11:29:27Z"
+  "crew": [
+   {
+    "name": "Rakesh Patel",
+    "file": "gallery/crew-rakesh-patel.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9434-819x1024.webp"
+   },
+   {
+    "name": "Kim Gulbrandsen",
+    "file": "gallery/crew-kim-gulbrandsen.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9437-819x1024.webp"
+   },
+   {
+    "name": "Dipesh Aasbø-Patel",
+    "file": "gallery/crew-dipesh-aasbo-patel.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9445-819x1024.webp"
+   },
+   {
+    "name": "OddBjørn Rundtom",
+    "file": "gallery/crew-oddbjorn-rundtom.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9442-819x1024.webp"
+   }
+  ],
+  "teamPhoto": {
+   "file": "gallery/team-official.webp",
+   "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-worlds_toughest_row_atlantic_2026_official_team_photos4e3a9793.webp"
+  },
+  "fetched": "2026-12-13T13:31:48Z"
  }
 }
