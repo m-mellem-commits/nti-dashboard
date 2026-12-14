@@ -2,12 +2,12 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-14T03:46:12Z",
+  "fetched": "2026-12-14T05:58:14Z",
   "current": {
    "temp": 19.3,
-   "wind": 1.21,
-   "gust": 2.3,
-   "windDir": 204,
+   "wind": 0.82,
+   "gust": 1.5,
+   "windDir": 194,
    "code": 3,
    "cloud": 100
   },
@@ -15,41 +15,41 @@
    {
     "date": "2026-12-14",
     "code": 3,
-    "tmax": 22.4,
-    "tmin": 18.1,
-    "windMax": 3.72,
-    "windDir": 165
+    "tmax": 22.8,
+    "tmin": 17.8,
+    "windMax": 4.22,
+    "windDir": 161
    },
    {
     "date": "2026-12-15",
     "code": 1,
-    "tmax": 23.6,
+    "tmax": 23.8,
     "tmin": 17.6,
-    "windMax": 2.77,
-    "windDir": 237
+    "windMax": 2.7,
+    "windDir": 253
    },
    {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 24.0,
-    "tmin": 18.0,
-    "windMax": 4.7,
-    "windDir": 328
+    "tmax": 24.2,
+    "tmin": 18.3,
+    "windMax": 5.64,
+    "windDir": 325
    },
    {
     "date": "2026-12-17",
-    "code": 2,
+    "code": 3,
     "tmax": 21.4,
-    "tmin": 18.9,
-    "windMax": 9.14,
-    "windDir": 347
+    "tmin": 19.5,
+    "windMax": 8.51,
+    "windDir": 346
    }
   ],
   "location": "San Sebastián de La Gomera (startstedet)",
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-14T03:46:12Z",
+ "updated": "2026-12-14T05:58:14Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -77,7 +77,7 @@
    "cls": "Fours",
    "ybId": 28,
    "lat": 28.0885,
-   "lon": -17.1091
+   "lon": -17.109
   },
   {
    "name": "Atlantx",
@@ -90,7 +90,7 @@
    "name": "Blades of Oary",
    "cls": "Fours",
    "ybId": 32,
-   "lat": 28.0886,
+   "lat": 28.0885,
    "lon": -17.1091
   },
   {
@@ -98,22 +98,22 @@
    "cls": "Fours",
    "ybId": 37,
    "lat": 28.0886,
-   "lon": -17.1092
+   "lon": -17.1095
   },
   {
    "name": "HMS Oardacious",
    "cls": "Fours",
    "ybId": 27,
    "lat": 28.0885,
-   "lon": -17.109
+   "lon": -17.1091
   },
   {
    "name": "Norwegian Team India",
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "lat": 28.0885,
-   "lon": -17.109
+   "lat": 28.0886,
+   "lon": -17.1091
   },
   {
    "name": "Oardinary Crew",
@@ -168,14 +168,14 @@
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "lat": 28.0886,
-   "lon": -17.1091
+   "lat": 28.0884,
+   "lon": -17.1099
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "lat": 28.0885,
+   "lat": 28.0886,
    "lon": -17.1093
   },
   {
@@ -183,7 +183,7 @@
    "cls": "Fours",
    "ybId": 29,
    "lat": 28.0885,
-   "lon": -17.109
+   "lon": -17.1091
   },
   {
    "name": "Beyond the Blue",
@@ -218,34 +218,34 @@
    "cls": "Pairs",
    "ybId": 10,
    "lat": 28.0884,
-   "lon": -17.1086
+   "lon": -17.1087
   },
   {
    "name": "The Exploring Duo",
    "cls": "Pairs",
    "ybId": 8,
    "lat": 28.0884,
-   "lon": -17.1085
+   "lon": -17.1086
   },
   {
    "name": "gROW",
    "cls": "Pairs",
    "ybId": 7,
    "lat": 28.0884,
-   "lon": -17.1086
+   "lon": -17.1085
   },
   {
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
    "lat": 28.0884,
-   "lon": -17.1085
+   "lon": -17.1084
   },
   {
    "name": "Firefly",
    "cls": "Solo",
    "ybId": 2,
-   "lat": 28.0883,
+   "lat": 28.0884,
    "lon": -17.1084
   },
   {
@@ -253,7 +253,7 @@
    "cls": "Solo",
    "ybId": 3,
    "lat": 28.0884,
-   "lon": -17.1084
+   "lon": -17.1085
   },
   {
    "name": "Renate Solo",
@@ -287,7 +287,7 @@
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
@@ -316,14 +316,14 @@
    "cls": "Trios",
    "ybId": 23,
    "lat": 28.0885,
-   "lon": -17.1089
+   "lon": -17.1093
   },
   {
    "name": "Trasna na dTonnta",
    "cls": "Trios",
    "ybId": 16,
    "lat": 28.0885,
-   "lon": -17.1087
+   "lon": -17.1088
   },
   {
    "name": "Wrekin OARsome",
