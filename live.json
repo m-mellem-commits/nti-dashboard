@@ -2,14 +2,14 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-15T21:20:50Z",
+  "fetched": "2026-12-15T23:26:54Z",
   "current": {
-   "temp": 18.8,
-   "wind": 1.94,
-   "gust": 3.5,
-   "windDir": 282,
-   "code": 0,
-   "cloud": 0
+   "temp": 18.5,
+   "wind": 2.1,
+   "gust": 5.2,
+   "windDir": 267,
+   "code": 1,
+   "cloud": 34
   },
   "daily": [
    {
@@ -18,38 +18,38 @@
     "tmax": 23.8,
     "tmin": 17.5,
     "windMax": 2.34,
-    "windDir": 262
+    "windDir": 247
    },
    {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 23.7,
-    "tmin": 18.5,
-    "windMax": 5.2,
+    "tmax": 23.9,
+    "tmin": 18.3,
+    "windMax": 5.22,
     "windDir": 326
    },
    {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 21.9,
-    "tmin": 19.2,
-    "windMax": 8.4,
-    "windDir": 343
+    "tmax": 22.1,
+    "tmin": 18.8,
+    "windMax": 7.02,
+    "windDir": 341
    },
    {
     "date": "2026-12-18",
     "code": 2,
-    "tmax": 21.7,
-    "tmin": 18.6,
-    "windMax": 7.02,
-    "windDir": 347
+    "tmax": 21.9,
+    "tmin": 18.4,
+    "windMax": 6.81,
+    "windDir": 342
    }
   ],
   "location": "San Sebastián de La Gomera (startstedet)",
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-15T21:20:50Z",
+ "updated": "2026-12-15T23:26:54Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -335,7 +335,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4745.2
+  "courseKm": 4737.5
  },
  "status": "pre-race",
  "gallery": {
