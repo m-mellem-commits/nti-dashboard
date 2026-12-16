@@ -1412,6 +1412,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
+const APP_BUILD = '20261216201441';
 let DATA=null;
 async function load(){
   try{
@@ -1428,6 +1429,14 @@ async function load(){
 load();
 let rw; window.addEventListener('resize',()=>{clearTimeout(rw);rw=setTimeout(()=>DATA&&render(DATA),200);});
 setInterval(load, 10*60e3);
+// Last siden på nytt av seg selv når en ny versjon er lagt ut
+(()=>{ let base=null;
+  const sig=async()=>{ try{ const r=await fetch('index.html?v='+Date.now(),{cache:'no-store'}); if(!r.ok) return null; const t=await r.text();
+    const m=t.match(/APP_BUILD\s*=\s*'([^']+)'/); return m?m[1]:null; }catch(e){ return null; } };
+  const check=async()=>{ const s=await sig(); if(!s) return; if(base===null){ base=s; return; } if(s!==base) location.reload(); };
+  if(typeof APP_BUILD!=='undefined') base=APP_BUILD;
+  setInterval(check, 5*60e3); document.addEventListener('visibilitychange',()=>{ if(!document.hidden) check(); });
+})();
 </script>
 </body>
 </html>
