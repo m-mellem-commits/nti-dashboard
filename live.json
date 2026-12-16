@@ -2,7 +2,7 @@
  "weather": {
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-16T07:01:54Z",
+  "fetched": "2026-12-16T07:07:42Z",
   "current": {
    "temp": 19.0,
    "wind": 3.22,
@@ -49,7 +49,7 @@
   "location_en": "San Sebastián de La Gomera (start location)",
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)"
  },
- "updated": "2026-12-16T07:01:54Z",
+ "updated": "2026-12-16T07:07:42Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -63,7 +63,7 @@
    "cls": "Fours",
    "ybId": 36,
    "lat": 28.0886,
-   "lon": -17.1093
+   "lon": -17.1092
   },
   {
    "name": "Atlantic Rowmance",
@@ -162,7 +162,7 @@
    "cls": "Fours",
    "ybId": 33,
    "lat": 28.0886,
-   "lon": -17.1091
+   "lon": -17.1092
   },
   {
    "name": "The Seabirds",
@@ -204,7 +204,7 @@
    "cls": "Pairs",
    "ybId": 12,
    "lat": 28.0884,
-   "lon": -17.1087
+   "lon": -17.1086
   },
   {
    "name": "The Daisy Voyage",
@@ -252,7 +252,7 @@
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "lat": 28.0883,
+   "lat": 28.0884,
    "lon": -17.1084
   },
   {
@@ -288,7 +288,7 @@
    "cls": "Trios",
    "ybId": 15,
    "lat": 28.0884,
-   "lon": -17.1087
+   "lon": -17.1088
   },
   {
    "name": "Grannies on Waves",
@@ -301,7 +301,7 @@
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "lat": 28.0884,
+   "lat": 28.0885,
    "lon": -17.1087
   },
   {
