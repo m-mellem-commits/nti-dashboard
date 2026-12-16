@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:16:00Z",
+ "updated": "2026-12-16T19:35:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -72,6 +72,12 @@
     "url": "https://norwegianteamindia.com/"
    },
    {
+    "label": "Om båten",
+    "label_en": "About the boat",
+    "label_hi": "नाव के बारे में",
+    "url": "https://norwegian-team-india.vercel.app/"
+   },
+   {
     "label": "Facebook",
     "url": "https://www.facebook.com/norwegianteamindia"
    },
@@ -87,7 +93,8 @@
     "label": "Tracker (YB)",
     "url": "https://pro.yb.tl/wtrotlprhu26/"
    }
-  ]
+  ],
+  "boatUrl": "https://norwegian-team-india.vercel.app/"
  },
  "positions": [
   {
@@ -100,6 +107,13 @@
    "t": "2026-12-16T14:00:00Z",
    "lat": 27.906,
    "lon": -17.2523,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-16T19:15:00Z",
+   "lat": 27.7372,
+   "lon": -17.4223,
+   "sog": 2.3,
    "source": "YB Tracking"
   }
  ],
@@ -276,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Sørvest for La Gomera, 27,9°N 17,3°V",
-  "location_en": "Southwest of La Gomera, 27.9°N 17.3°W",
-  "location_hi": "ला गोमेरा के दक्षिण-पश्चिम में, 27.9°N 17.3°W",
-  "lat": 27.91,
-  "lon": -17.25,
-  "fetched": "2026-12-16T15:15:00Z",
+  "location": "Sørvest for La Gomera, 27,7°N 17,4°V",
+  "location_en": "Southwest of La Gomera, 27.7°N 17.4°W",
+  "location_hi": "ला गोमेरा के दक्षिण-पश्चिम में, 27.7°N 17.4°W",
+  "lat": 27.74,
+  "lon": -17.42,
+  "fetched": "2026-12-16T19:15:00Z",
   "current": {
-   "temp": 22.6,
-   "wind": 0.0,
-   "gust": 0.2,
-   "windDir": 270,
+   "temp": 22.0,
+   "wind": 4.31,
+   "gust": 6.2,
+   "windDir": 22,
    "code": 2,
-   "cloud": 66,
-   "wave": 1.58,
-   "swell": 1.52
+   "cloud": 59,
+   "wave": 1.52,
+   "swell": 1.38
   },
   "daily": [
    {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 23.2,
+    "tmax": 22.7,
     "tmin": 21.3,
-    "windMax": 2.36,
-    "windDir": 352,
-    "waveMax": 1.64
+    "windMax": 5.5,
+    "windDir": 16,
+    "waveMax": 1.56
    },
    {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 22.3,
-    "tmin": 20.6,
-    "windMax": 2.18,
-    "windDir": 347,
-    "waveMax": 1.94
+    "tmax": 22.1,
+    "tmin": 20.5,
+    "windMax": 8.3,
+    "windDir": 2,
+    "waveMax": 2.02
    },
    {
     "date": "2026-12-18",
-    "code": 3,
-    "tmax": 21.0,
-    "tmin": 20.1,
-    "windMax": 1.64,
-    "windDir": 165,
-    "waveMax": 1.94
+    "code": 2,
+    "tmax": 20.9,
+    "tmin": 19.9,
+    "windMax": 5.91,
+    "windDir": 16,
+    "waveMax": 2.02
    },
    {
     "date": "2026-12-19",
     "code": 2,
-    "tmax": 21.6,
-    "tmin": 20.6,
-    "windMax": 1.41,
-    "windDir": 166,
-    "waveMax": 1.78
+    "tmax": 21.8,
+    "tmin": 20.7,
+    "windMax": 2.9,
+    "windDir": 93,
+    "waveMax": 1.84
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-16",
+    "text": "Arrangøren melder at løpet er i gang: 40 lag rodde ut fra La Gomera, og alle kan følges på live-siden og i YB Races-appen.",
+    "text_en": "The organiser reports the race is on: 40 teams rowed out of La Gomera, and all can be followed on the live page and in the YB Races app.",
+    "text_hi": "आयोजक ने बताया कि रेस शुरू हो गई है: 40 टीमें ला गोमेरा से रवाना हुईं, और सभी को लाइव पेज तथा YB Races ऐप पर फ़ॉलो किया जा सकता है।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DhBPb2PCPdP/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-16",
     "text": "Arrangøren har lagt ut opptaket av starten for Atlantic 2026 fra La Gomera på YouTube.",
@@ -404,17 +426,25 @@
     "text_hi": "समुद्र में पहले कुछ दिनों के मौसम पूर्वानुमान के कारण आयोजक ने गुरुवार (10 दिसंबर) की शुरुआत रोक दी है, हालांकि हालात सुधरे तो कल शुरुआत अब भी संभव है।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DgvHRGmI9qS/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Arrangøren forklarer i en kort video hvordan man følger lagene på trackeren gjennom de 3000 milene fra Kanariøyene til Karibia.",
-    "text_en": "The organiser explains in a short video how to follow the crews on the tracker across the 3,000 miles from the Canaries to the Caribbean.",
-    "text_hi": "आयोजक एक छोटे वीडियो में समझाते हैं कि कैनरी द्वीपों से कैरिबियन तक 3000 मील के सफ़र में ट्रैकर पर टीमों को कैसे फ़ॉलो करें।",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/DgtO7IBtKXt/",
-    "source": "Instagram @worlds.toughest.row"
    }
   ],
   "team": [
+   {
+    "date": "2026-12-16",
+    "text": "Dag 1 på Atlanteren: soloppgang og siste sjekk i havna før 4800 km til Antigua – laget ber følgerne gjette hvor mange dager det tar.",
+    "text_en": "Day 1 on the Atlantic: sunrise and final checks in the harbour before 4,800 km to Antigua – the team asks followers to guess how many days it will take.",
+    "text_hi": "अटलांटिक पर पहला दिन: एंटीगुआ तक 4,800 किमी से पहले सूर्योदय और बंदरगाह में आख़िरी जाँच – टीम ने फ़ॉलोअर्स से पूछा कि इसमें कितने दिन लगेंगे।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhBBjsCoucy/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-16",
+    "text": "Laget melder at de er i gang: i dag rodde de ut fra La Gomera mot Antigua, og takker alle som har støttet dem.",
+    "text_en": "The team reports they are underway: today they rowed out of La Gomera towards Antigua and thank everyone who has supported them.",
+    "text_hi": "टीम ने बताया कि सफ़र शुरू हो गया है: आज वे ला गोमेरा से एंटीगुआ की ओर रवाना हुए और सभी समर्थकों का धन्यवाद किया।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhA6m7YiFPh/",
+    "source": "Instagram"
+   },
    {
     "date": "2026-12-15",
     "text": "Kvelden før start spør laget med et glimt i øyet hvem som kommer til å vinne løpet.",
@@ -478,25 +508,17 @@
     "text": "Laget selger plasser til navn på båten (3000 kr) for å støtte prosjektet – fristen er tirsdag kl. 12 før de går i «race mode».",
     "text_en": "The team is selling spots for supporters' names on the boat (NOK 3,000) to back the project – the deadline is Tuesday at noon before they switch to race mode.",
     "text_hi": "टीम प्रोजेक्ट के समर्थन के लिए नाव पर नाम लिखवाने की जगह (3000 क्रोनर) बेच रही है – रेस मोड से पहले अंतिम तिथि मंगलवार दोपहर 12 बजे है।"
-   },
-   {
-    "date": "2026-12-13",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg5BrTMIv00/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Laget forklarer hva som skjer i storm: normalt ror to mens to hviler, men i store bølger settes drivanker ut og alle fire kryper inn i lugarene.",
-    "text_en": "The team explains what happens in a storm: normally two row while two rest, but in big waves a sea anchor goes out and all four squeeze into the cabins.",
-    "text_hi": "टीम बताती है कि तूफ़ान में क्या होता है: आम तौर पर दो चप्पू चलाते हैं और दो आराम करते हैं, पर ऊँची लहरों में पैराशूट एंकर डाला जाता है और चारों केबिन में सिमट जाते हैं।"
-   },
-   {
-    "date": "2026-12-13",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg49lpjoore/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Fire voksne menn, én liten båt: laget tester lugaren og konkluderer med at den er trang, men smart bygget.",
-    "text_en": "Four grown men, one tiny boat: the team tries out the cabin and concludes it is cramped but cleverly built.",
-    "text_hi": "चार बड़े आदमी, एक छोटी नाव: टीम केबिन को आज़माती है और पाती है कि वह तंग है पर समझदारी से बना है।"
    }
   ],
   "sponsor": [
+   {
+    "date": "2026-12-16",
+    "text": "MSO Studio ønsker laget god tur etter at de rodde ut fra La Gomera i morges, og er stolte av å sponse dem.",
+    "text_en": "MSO Studio wishes the team a good trip after they rowed out of La Gomera this morning, and says it is proud to sponsor them.",
+    "text_hi": "MSO Studio ने आज सुबह ला गोमेरा से रवाना हुई टीम को शुभ यात्रा की कामना की और कहा कि उन्हें टीम को स्पॉन्सर करने पर गर्व है।",
+    "url": "https://www.instagram.com/mso_studio_as/p/DhA81gyglZm/",
+    "source": "Instagram @mso_studio_as"
+   },
    {
     "date": "2026-12-15",
     "text": "Delphi markerer startskuddet med en video og oppfordrer følgerne til å følge lagets reise på Instagram og i Finansavisen.",
@@ -568,14 +590,6 @@
     "text_hi": "एक संयुक्त पोस्ट में टीम और Delphi अपनी साझेदारी के बारे में बताते हैं: अनुशासन, टीमवर्क और दबाव में सही फ़ैसले समुद्र पर भी उतने ही ज़रूरी हैं जितने सक्रिय फ़ंड प्रबंधन में।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgkcKfEIiZr/",
     "source": "Instagram @worlds_toughest_row_nti (samarbeid med @delphi_fondene)"
-   },
-   {
-    "date": "2026-10-01",
-    "text": "MSO Studio sponser laget med spesialtilpassede ull-zips fra Devold med lagets egen logo.",
-    "text_en": "MSO Studio sponsors the team with custom Devold wool zip tops bearing the team's own logo.",
-    "text_hi": "MSO Studio टीम को उसके अपने लोगो वाले Devold के ख़ास ऊनी ज़िप टॉप देकर प्रायोजित कर रहा है।",
-    "url": "https://www.instagram.com/mso_studio_as/p/Dd8nsuaDtlx/",
-    "source": "Instagram @mso_studio_as"
    }
   ]
  },
@@ -585,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9zJmRIwtg/",
-  "date": "2026-12-15",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhBBjsCoucy/",
+  "date": "2026-12-16",
   "type": "reel",
-  "caption": "Who’s going to win? 👀",
-  "likes": 20,
-  "comments": 2,
-  "image": "posts/Dg9zJmRIwtg.jpg"
+  "caption": "DAY 1 – ON THE ATLANTIC 🌊",
+  "likes": 87,
+  "comments": 3,
+  "image": "posts/DhBBjsCoucy.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
