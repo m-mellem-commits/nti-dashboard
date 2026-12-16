@@ -1167,7 +1167,7 @@ function render(D){
 
   el('goal').textContent = tr(D.team,'goal') || '';
   const recDays = 36;
-  el('goalNote').textContent = M.totalDays ? L.goalPace(nf(M.totalDays,1),recDays,M.totalDays<recDays) : L.goalRec(nf(M.total/recDays),nf(M.total/recDays/24/KN,1));
+  el('goalNote').textContent = L.goalRec(nf(M.total/recDays),nf(M.total/recDays/24/KN,1));
 
   // Fleet ranking
   const fleet = (D.fleet||[]).map(f=>{const g={...f}; if(g.dtf_nm!=null) g.dtf=g.dtf_nm*KN; else if(g.lat!=null) g.dtf=hav(g,D.race.finishPoint); return g;});
