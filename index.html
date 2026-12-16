@@ -755,6 +755,8 @@
   .crew-charity a:hover{text-decoration:underline}
   .crew-charity p{margin:4px 0 10px;color:var(--ink2);font-size:13px}
   .crew-boat{font-size:13px;color:var(--ink2);margin-bottom:10px}
+  .boatbtn{display:inline-block;margin-top:8px;padding:7px 14px;border-radius:99px;background:var(--orange);color:#1b0c05;font-weight:600;font-size:13px;text-decoration:none}
+  .boatbtn:hover{filter:brightness(1.08)}
   .crew-links{display:flex;flex-wrap:wrap;gap:6px}
   .crew-links a{font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--bg2);border-radius:99px;padding:4px 10px}
   .crew-links a:hover{border-color:var(--accent)}
@@ -1285,7 +1287,7 @@ function renderCrew(T,G){
     if(c.role==='captain'){const cp=document.createElement('small');cp.className='cap';cp.textContent=' · '+L.captain;li.append(cp);} ul.append(li);});
   const ch=T.charity||{}; const a=el('charityLink'); a.textContent=ch.name||''; if(ch.url) a.href=ch.url; el('charityText').textContent=tr(ch,'text')||'';
   { const cb=el('crewBoat'); cb.textContent = T.boatLengthM ? L.boat(nf(T.boatLengthM,1),T.ybId||'') : '';
-    if(T.boatUrl){ cb.append(' · '); const a=document.createElement('a'); a.href=T.boatUrl; a.target='_blank'; a.rel='noopener'; a.textContent=L.readBoat; a.style.color='var(--orange)'; cb.append(a); } }
+    if(T.boatUrl){ cb.append(document.createElement('br')); const a=document.createElement('a'); a.className='boatbtn'; a.href=T.boatUrl; a.target='_blank'; a.rel='noopener'; a.textContent='🚣 '+L.readBoat; cb.append(a); } }
   const ln=el('crewLinks'); ln.innerHTML=''; (T.links||[]).forEach(l=>{const x=document.createElement('a');x.href=l.url;x.target='_blank';x.rel='noopener';x.textContent=tr(l,'label');ln.append(x);});
 }
 function renderGallery(G){
