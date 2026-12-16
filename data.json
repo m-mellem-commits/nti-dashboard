@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T19:00:00Z",
+ "updated": "2026-12-15T20:41:38Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
-  "start": "2026-12-16T08:00:00Z",
-  "startNote": "Ny start bekreftet av arrangøren 13.12.: onsdag 16.12.2026 kl. 09:00 norsk tid (08:00 UTC). Båtene ror ut én og én, så Norwegian Team India kan gå litt senere. Starten sendes direkte på arrangørens YouTube-kanal.",
+  "start": "2026-12-16T08:30:00Z",
+  "startNote": "Ny start bekreftet av arrangøren 13.12.: onsdag 16.12.2026. Direktesendingen på YouTube starter kl. 09:00 norsk tid (08:00 UTC), og Norwegian Team India ror ut kl. 09:30 norsk tid (08:30 UTC), ifølge laget selv.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,8 +16,8 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "New start confirmed by the organiser on 13 Dec: Wednesday 16 December 2026 at 09:00 Norwegian time (08:00 UTC). Boats leave one by one, so Norwegian Team India may set off a little later. The start is streamed live on the organiser's YouTube channel.",
-  "startNote_hi": "आयोजक ने 13 दिसंबर को नई शुरुआत की पुष्टि की: बुधवार 16 दिसंबर 2026, नॉर्वे के समय अनुसार 09:00 (08:00 UTC)। नावें एक-एक करके रवाना होती हैं, इसलिए Norwegian Team India थोड़ी देर बाद निकल सकती है। शुरुआत आयोजक के YouTube चैनल पर लाइव दिखाई जाएगी।",
+  "startNote_en": "New start confirmed by the organiser on 13 Dec: Wednesday 16 December 2026. The live YouTube coverage begins at 09:00 Norwegian time (08:00 UTC), and Norwegian Team India sets off at 09:30 Norwegian time (08:30 UTC), according to the team.",
+  "startNote_hi": "आयोजक ने 13 दिसंबर को नई शुरुआत की पुष्टि की: बुधवार 16 दिसंबर 2026। YouTube पर लाइव प्रसारण नॉर्वे के समय अनुसार 09:00 (08:00 UTC) पर शुरू होगा, और टीम के अनुसार Norwegian Team India नॉर्वे के समय अनुसार 09:30 (08:30 UTC) पर रवाना होगी।",
   "postponed": false
  },
  "team": {
@@ -91,11 +91,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-13T12:57:00Z",
+  "time": "2026-12-15T14:59:00Z",
   "speedKn": 0,
-  "note": "Ny start er satt til onsdag 16.12. kl. 08.00 UTC. MarineTraffic viser at AMPHITRITE sist sendte AIS-signal ved La Gomera 13.12.2026 kl. 12.57 UTC, med fart 0 knop (ligger i havn). Nøyaktig posisjon er låst bak betalingsmur.",
-  "note_en": "The new start is set for Wednesday 16 December at 08:00 UTC. MarineTraffic shows AMPHITRITE's last AIS signal at La Gomera on 13/12/2026 at 12:57 UTC, speed 0 knots (in port). The exact position is behind the paywall.",
-  "note_hi": "नई शुरुआत बुधवार 16 दिसंबर 08:00 UTC पर तय है। MarineTraffic के अनुसार AMPHITRITE का आख़िरी AIS सिग्नल 13/12/2026 को 12:57 UTC पर ला गोमेरा से आया, गति 0 नॉट (बंदरगाह में)। सटीक स्थिति पेवॉल के पीछे है।"
+  "note": "Laget ror ut onsdag 16.12. kl. 08.30 UTC (09.30 norsk tid). MarineTraffic viser at AMPHITRITE sist sendte AIS-signal ved La Gomera 15.12.2026 kl. 14.59 UTC, med fart 0 knop (ligger i havn). Nøyaktig posisjon er låst bak betalingsmur.",
+  "note_en": "The team sets off on Wednesday 16 December at 08:30 UTC (09:30 Norwegian time). MarineTraffic shows AMPHITRITE's last AIS signal at La Gomera on 15/12/2026 at 14:59 UTC, speed 0 knots (in port). The exact position is behind the paywall.",
+  "note_hi": "टीम बुधवार 16 दिसंबर को 08:30 UTC (नॉर्वे के समय अनुसार 09:30) पर रवाना होगी। MarineTraffic के अनुसार AMPHITRITE का आख़िरी AIS सिग्नल 15/12/2026 को 14:59 UTC पर ला गोमेरा से आया, गति 0 नॉट (बंदरगाह में)। सटीक स्थिति पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -266,52 +266,68 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-13T18:42:41Z",
+  "fetched": "2026-12-15T20:41:38Z",
   "current": {
-   "temp": 20.9,
-   "wind": 2.69,
-   "gust": 5.3,
-   "windDir": 149,
-   "code": 3,
-   "cloud": 100
+   "temp": 19.1,
+   "wind": 1.93,
+   "gust": 3.7,
+   "windDir": 291,
+   "code": 0,
+   "cloud": 0
   },
   "daily": [
    {
-    "date": "2026-12-13",
-    "code": 3,
-    "tmax": 22.5,
-    "tmin": 17.6,
-    "windMax": 3.4,
-    "windDir": 178
-   },
-   {
-    "date": "2026-12-14",
-    "code": 61,
-    "tmax": 23.1,
-    "tmin": 19.3,
-    "windMax": 3.72,
-    "windDir": 161
-   },
-   {
     "date": "2026-12-15",
-    "code": 2,
-    "tmax": 23.9,
-    "tmin": 18.0,
-    "windMax": 3.3,
-    "windDir": 197
+    "code": 3,
+    "tmax": 23.8,
+    "tmin": 17.5,
+    "windMax": 2.34,
+    "windDir": 262
    },
    {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 24.3,
-    "tmin": 18.3,
-    "windMax": 4.88,
-    "windDir": 325
+    "tmax": 23.7,
+    "tmin": 18.5,
+    "windMax": 5.2,
+    "windDir": 326
+   },
+   {
+    "date": "2026-12-17",
+    "code": 3,
+    "tmax": 21.9,
+    "tmin": 19.2,
+    "windMax": 8.4,
+    "windDir": 343
+   },
+   {
+    "date": "2026-12-18",
+    "code": 2,
+    "tmax": 21.7,
+    "tmin": 18.6,
+    "windMax": 7.02,
+    "windDir": 347
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-15",
+    "text": "Siste kveld på land: arrangøren minner om at starten for 121 roere, 40 lag og 18 nasjoner sendes direkte på YouTube onsdag 16.12. kl. 08.00 UTC.",
+    "text_en": "Last night on dry land: the organiser reminds everyone that the start for 121 rowers, 40 teams and 18 nations is streamed live on YouTube on Wednesday 16 December at 08:00 UTC.",
+    "text_hi": "ज़मीन पर आख़िरी रात: आयोजक याद दिलाते हैं कि 121 रोअर, 40 टीमों और 18 देशों की शुरुआत बुधवार 16 दिसंबर को 08:00 UTC पर YouTube पर लाइव दिखाई जाएगी।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/Dg-tFA0IO4V/",
+    "source": "Instagram @worlds.toughest.row"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Mange familier og venner har måttet reise hjem etter utsettelsen og tok farvel på fergeterminalen – starten sendes direkte på YouTube onsdag 16.12. kl. 08.00 UTC.",
+    "text_en": "With the start postponed, many families and friends have had to leave La Gomera and said goodbye at the ferry terminal – the start is streamed live on YouTube on Wednesday 16 December at 08:00 UTC.",
+    "text_hi": "शुरुआत टलने के कारण कई परिवारों और दोस्तों को ला गोमेरा छोड़ना पड़ा और उन्होंने फ़ेरी टर्मिनल पर विदा ली – शुरुआत बुधवार 16 दिसंबर को 08:00 UTC पर YouTube पर लाइव दिखाई जाएगी।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/Dg7c-svCM-_/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-13",
     "url": "https://www.instagram.com/worlds.toughest.row/p/Dg5iOESoxNl/",
@@ -375,25 +391,57 @@
     "text_hi": "पुष्टि-रोइंग भाग 1: आधा बेड़ा रेडियो और मीडिया संचार की जाँच के लिए पानी में था, और शुरुआत 10 दिसंबर को 11:10 UTC पर पक्की हो गई है।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DgqTYZiCH9B/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Ny start: løpsleder Carsten Heron har flyttet starten to dager fram til torsdag 10. desember av sikkerhetshensyn – klokkeslett kommer senere.",
-    "text_en": "New start: race director Carsten Heron has moved the start forward two days to Thursday 10 December for safety reasons – the time will follow.",
-    "text_hi": "नई शुरुआत: रेस डायरेक्टर Carsten Heron ने सुरक्षा कारणों से शुरुआत दो दिन पहले गुरुवार 10 दिसंबर कर दी है – समय बाद में बताया जाएगा।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/DgpHisQtsVx/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Båtene er på vannet og nervene blir til fokus: de neste dagene gjennomfører lagene bekreftelsesroing for å sjekke at alle systemer virker.",
-    "text_en": "The boats are in the water and nerves are turning into focus: in the coming days the teams do their confirmatory rows to check that all systems work.",
-    "text_hi": "नावें पानी में हैं और घबराहट अब एकाग्रता में बदल रही है: अगले दिनों में टीमें पुष्टि-रोइंग करेंगी ताकि सभी सिस्टम ठीक काम करें।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/DgkwPNKCFtu/",
-    "source": "Instagram @worlds.toughest.row"
    }
   ],
   "team": [
+   {
+    "date": "2026-12-15",
+    "text": "Kvelden før start spør laget med et glimt i øyet hvem som kommer til å vinne løpet.",
+    "text_en": "On the eve of the start, the team asks with a wink who is going to win the race.",
+    "text_hi": "शुरुआत से एक दिन पहले टीम मज़ाकिया अंदाज़ में पूछती है कि रेस कौन जीतेगा।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9zJmRIwtg/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Laget forklarer at båten er selvrettende med to luftkamre og ruller opp igjen av seg selv om den kantrer.",
+    "text_en": "The team explains that the boat is self-righting with two air chambers and rolls back upright by itself if it capsizes.",
+    "text_hi": "टीम बताती है कि नाव में दो हवा के कक्ष हैं और पलटने पर वह अपने आप सीधी हो जाती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9ycUsIWSO/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Været er utfordring nummer én, men søvn er det laget snakker mest om før kryssingen.",
+    "text_en": "Weather is challenge number one, but sleep is what the team talks about most before the crossing.",
+    "text_hi": "मौसम सबसे बड़ी चुनौती है, लेकिन पार करने से पहले टीम सबसे ज़्यादा नींद की बात करती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8jva_Ihcn/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Laget svarer på spørsmålet alle lurer på: toalett, spypose og dusj er én og samme bøtte om bord.",
+    "text_en": "The team answers the question everyone wonders about: toilet, sick bag and shower are one and the same bucket on board.",
+    "text_hi": "टीम वह सवाल का जवाब देती है जो सब पूछना चाहते हैं: नाव पर शौचालय, उल्टी की थैली और शॉवर – सब एक ही बाल्टी है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8jBHbIKtP/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-14",
+    "text": "Klare til å ro, men vinden sa nei: laget hviler og lader opp på La Gomera mens de venter på start.",
+    "text_en": "Ready to row, but the wind said no: the team is resting and recharging on La Gomera while waiting for the start.",
+    "text_hi": "रोइंग के लिए तैयार, पर हवा ने मना कर दिया: शुरुआत के इंतज़ार में टीम ला गोमेरा पर आराम कर रही है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8fHEiIDBb/",
+    "source": "Instagram @worlds_toughest_row_nti"
+   },
+   {
+    "date": "2026-12-14",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/Dg8cmv7CCr7/",
+    "source": "Instagram @worlds_toughest_row_nti",
+    "text": "Etter værutsettelsen melder laget at de ror ut fra La Gomera onsdag 16.12. kl. 09:30 norsk tid (08:30 UTC), med direktesending på YouTube fra kl. 09:00.",
+    "text_en": "After the weather delay, the team says it sets off from La Gomera on Wednesday 16 December at 09:30 Norwegian time (08:30 UTC), with live YouTube coverage from 09:00.",
+    "text_hi": "मौसम के कारण देरी के बाद टीम बताती है कि वह बुधवार 16 दिसंबर को नॉर्वे के समय अनुसार 09:30 (08:30 UTC) पर ला गोमेरा से रवाना होगी, और YouTube पर लाइव प्रसारण 09:00 से होगा।"
+   },
    {
     "date": "2026-12-13",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg5UlZdIZs1/",
@@ -425,54 +473,6 @@
     "text": "Fire voksne menn, én liten båt: laget tester lugaren og konkluderer med at den er trang, men smart bygget.",
     "text_en": "Four grown men, one tiny boat: the team tries out the cabin and concludes it is cramped but cleverly built.",
     "text_hi": "चार बड़े आदमी, एक छोटी नाव: टीम केबिन को आज़माती है और पाती है कि वह तंग है पर समझदारी से बना है।"
-   },
-   {
-    "date": "2026-12-12",
-    "text": "Laget forteller at sikkerheten har høyeste prioritet under kryssingen, og takker Jotron for sikkerhetsutstyret om bord.",
-    "text_en": "The team says safety is the top priority for the crossing and thanks Jotron for the safety equipment on board.",
-    "text_hi": "टीम बताती है कि अटलांटिक पार करते समय सुरक्षा सबसे बड़ी प्राथमिकता है, और नाव पर सुरक्षा उपकरणों के लिए Jotron का धन्यवाद करती है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg2BwoQIKSr/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-10",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgx0eYuIM01/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Laget viser fram lugaren der de skal sove gjennom 3000 nautiske mil – med medisinlister, en mental skala fra 1 til 5 og en oppmuntrende beskjed på veggen.",
-    "text_en": "The team shows the cabin where they will sleep for 3,000 miles – with medicine lists, a 1-to-5 mental scale and an encouraging message on the wall.",
-    "text_hi": "टीम वह केबिन दिखाती है जहाँ वे 3000 मील तक सोएँगे – दवाओं की सूची, 1 से 5 तक का मानसिक पैमाना और दीवार पर एक हौसला देने वाला संदेश।"
-   },
-   {
-    "date": "2026-12-10",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgxnvY6o4kO/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Tilbakeblikk på den tøffeste treningsøkta: fire meter høye bølger om natta i Skagerrak endte i en nødhavn i Sverige, og gjorde laget enda mer klart for Atlanteren.",
-    "text_en": "Looking back at their toughest training session: four-metre waves at night in the Skagerrak ended in an emergency harbour in Sweden and made the team even readier for the Atlantic.",
-    "text_hi": "सबसे कठिन ट्रेनिंग की याद: स्केगरैक में रात को चार मीटर ऊँची लहरों के बाद स्वीडन के एक आपात बंदरगाह में रुकना पड़ा, और इससे टीम अटलांटिक के लिए और तैयार हो गई।"
-   },
-   {
-    "date": "2026-12-10",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgxHMj3I1kE/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Et døgn før Atlanteren forteller Dippo at han er spent, litt nervøs og klar – fire karer i én ni meter lang båt.",
-    "text_en": "A day before the Atlantic, Dippo says he is excited, a little nervous and ready – four guys in one 30-foot boat.",
-    "text_hi": "अटलांटिक से एक दिन पहले डिप्पो कहते हैं कि वे उत्साहित, थोड़े घबराए हुए और तैयार हैं – एक 30 फ़ुट की नाव में चार साथी।"
-   },
-   {
-    "date": "2026-12-10",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dgw1PAro4_4/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Kort video av hele mannskapet – «Team fantastic» – laget sammen med Wise Marketing.",
-    "text_en": "A short video of the whole crew – \"Team fantastic\" – made with Wise Marketing.",
-    "text_hi": "पूरी टीम का एक छोटा वीडियो – \"Team fantastic\" – Wise Marketing के साथ बनाया गया।"
-   },
-   {
-    "date": "2026-12-09",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DgwnTvrIQeh/",
-    "source": "Instagram @worlds_toughest_row_nti",
-    "text": "Laget melder at arrangøren har utsatt starten på grunn av værsystemene i området – sikkerheten går først, og mer informasjon ventes fra arrangøren.",
-    "text_en": "The team reports that the organiser has postponed the start because of the weather systems in the area – safety comes first, and more information is expected from the organiser.",
-    "text_hi": "टीम बताती है कि इलाके के मौसम के कारण आयोजक ने शुरुआत टाल दी है – सुरक्षा सबसे पहले है, और आयोजक से और जानकारी का इंतज़ार है।"
    }
   ],
   "sponsor": [
@@ -564,13 +564,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg5UlZdIZs1/",
-  "date": "2026-12-13",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9zJmRIwtg/",
+  "date": "2026-12-15",
   "type": "reel",
-  "caption": "His biggest fear on the ocean? Blame it on Jaws 🦈",
+  "caption": "Who’s going to win? 👀",
   "likes": 18,
-  "comments": 0,
-  "image": "posts/Dg5UlZdIZs1.jpg"
+  "comments": 2,
+  "image": "posts/Dg9zJmRIwtg.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
