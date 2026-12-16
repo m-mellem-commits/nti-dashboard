@@ -757,6 +757,8 @@
   .crew-boat{font-size:13px;color:var(--ink2);margin-bottom:10px}
   .boatbtn{display:inline-block;margin-top:8px;padding:7px 14px;border-radius:99px;background:var(--orange);color:#1b0c05;font-weight:600;font-size:13px;text-decoration:none}
   .boatbtn:hover{filter:brightness(1.08)}
+  .boatname{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px;font-weight:600}
+  .boatname:hover{color:var(--orange)}
   .crew-links{display:flex;flex-wrap:wrap;gap:6px}
   .crew-links a{font-size:12px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--bg2);border-radius:99px;padding:4px 10px}
   .crew-links a:hover{border-color:var(--accent)}
@@ -1118,7 +1120,13 @@ function applyOfficial(m,T,total){
   if(sp>0 && m.dtf!=null){ const t0 = m.last ? m.last.ts : new Date(T.fetched||Date.now()).getTime(); m.etaMs = t0 + m.dtf/(sp*KN)*3600e3; }
 }
 
+function linkBoatName(url){
+  const e=document.querySelector('[data-i18n="sub"]'); if(!e||!url) return;
+  const t=L.sub||''; const i=t.indexOf('AMPHITRITE'); if(i<0) return;
+  e.textContent=t.slice(0,i); const a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener'; a.className='boatname'; a.textContent='AMPHITRITE'; a.title=L.readBoat; e.append(a, t.slice(i+10));
+}
 function render(D){
+  linkBoatName(D.team && D.team.boatUrl);
   const now = Date.now();
   const start = new Date(D.race.actualStart || D.race.start).getTime();
   const live = !D.race.postponed && now>=start && (D.status==='racing' || D.status==='finished' || (D.positions||[]).length>0);
