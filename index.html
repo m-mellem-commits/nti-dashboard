@@ -759,7 +759,14 @@
   .kpi.accent{border-color:rgba(234,98,74,.6);background:linear-gradient(180deg,#3a3f62,#1d3f5f)}
   .grid2{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-bottom:16px}
   .grid2b{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-  #map{width:100%;height:auto;display:block;border-radius:10px;background:var(--sea)}
+  #map{width:100%;height:auto;display:block;border-radius:10px;background:var(--sea);cursor:grab}
+  #map:active{cursor:grabbing}
+  .mapwrap{position:relative}
+  .mapctl{position:absolute;top:8px;right:8px;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  .mapctl button{min-width:32px;height:32px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(8,28,45,.85);color:var(--ink);font:inherit;font-size:18px;line-height:1;cursor:pointer;padding:0 8px}
+  .mapctl button.txt{font-size:12px;font-weight:600}
+  .mapctl button:hover{border-color:var(--orange)}
+  .maphint{position:absolute;left:10px;bottom:8px;font-size:11px;opacity:.7;pointer-events:none;background:rgba(8,28,45,.6);padding:2px 6px;border-radius:6px}
   .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin-top:10px}
   .legend span{display:inline-flex;align-items:center;gap:6px}
   .sw{width:14px;height:3px;border-radius:2px;display:inline-block}
@@ -859,7 +866,16 @@
   <section class="grid2">
     <div class="card">
       <h2 data-i18n="mapTitle"></h2>
-      <svg id="map" role="img" data-i18n-aria="mapAria"></svg>
+      <div class="mapwrap">
+        <svg id="map" role="img" data-i18n-aria="mapAria"></svg>
+        <div class="mapctl">
+          <button type="button" id="zIn" aria-label="+">+</button>
+          <button type="button" id="zOut" aria-label="−">−</button>
+          <button type="button" id="zTeam" class="txt"></button>
+          <button type="button" id="zAll" class="txt"></button>
+        </div>
+        <div class="maphint" id="mapHint"></div>
+      </div>
       <div class="legend">
         <span><i class="sw" style="background:var(--route);opacity:.7"></i><span data-i18n="lgRoute"></span></span>
         <span><i class="sw" style="background:var(--accent)"></i><span data-i18n="lgTrack"></span></span>
@@ -952,7 +968,7 @@ const I18N = {
   waves:w=>`Bølger ${w} m`, swell:w=>` · dønning ${w} m`, fetched:'Hentet ',
   likes:(l,c)=>`♥ ${l} liker${c!=null?' · '+c+' kommentarer':''}`, noNews:'Ingen nyheter ennå.',
   dtfTip:n=>`${n} km til mål`, mStart:'Start: La Gomera', mFinish:'Mål: Antigua',
-  mapTitle:'Posisjon og flåten', mapAria:'Kart over Atlanterhavet med rute og båtposisjoner', lgRoute:'Rett linje start–mål', lgTrack:'NTI sitt spor', lgNow:'NTI nå', lgOthers:'Andre båter',
+  mapTitle:'Posisjon og flåten', zAll:'Hele ruten', zTeam:'NTI', zHint:'Dra for å flytte · Ctrl + rulle for å zoome', zHintTouch:'To fingre for å zoome og flytte', mapAria:'Kart over Atlanterhavet med rute og båtposisjoner', lgRoute:'Rett linje start–mål', lgTrack:'NTI sitt spor', lgNow:'NTI nå', lgOthers:'Andre båter',
   standTitle:'Stilling', thTeam:'Lag', thClass:'Klasse', thDtf:'Til mål', th24:'24 t',
   wxTitle:'Vær der de er', teamTitle:'Siste fra Norwegian Team India', igAlt:'Siste Instagram-innlegg', orgTitle:'Nyheter fra arrangøren', sponsorTitle:'Fra sponsorene', crewTitle:'Om laget', galTitle:'Bilder og video fra arrangøren', galCredit:'Foto: World’s Toughest Row', galMore:'Alle bilder av laget →', galVideo:n=>`▶ Video ${n}`, rowingFor:'Ror for', captain:'kaptein', age:a=>`${a} år`, boat:(m,n)=>`Båt: AMPHITRITE · ${m} m · nr. ${n} i trackeren` },
  en:{ locale:'en-GB', title:"Norwegian Team India – World's Toughest Row 2026",
@@ -974,7 +990,7 @@ const I18N = {
   waves:w=>`Waves ${w} m`, swell:w=>` · swell ${w} m`, fetched:'Fetched ',
   likes:(l,c)=>`♥ ${l} likes${c!=null?' · '+c+' comments':''}`, noNews:'No news yet.',
   dtfTip:n=>`${n} km to finish`, mStart:'Start: La Gomera', mFinish:'Finish: Antigua',
-  mapTitle:'Position and fleet', mapAria:'Map of the Atlantic with route and boat positions', lgRoute:'Straight line start–finish', lgTrack:'NTI track', lgNow:'NTI now', lgOthers:'Other boats',
+  mapTitle:'Position and fleet', zAll:'Whole route', zTeam:'NTI', zHint:'Drag to move · Ctrl + scroll to zoom', zHintTouch:'Two fingers to zoom and move', mapAria:'Map of the Atlantic with route and boat positions', lgRoute:'Straight line start–finish', lgTrack:'NTI track', lgNow:'NTI now', lgOthers:'Other boats',
   standTitle:'Standings', thTeam:'Team', thClass:'Class', thDtf:'To finish', th24:'24 h',
   wxTitle:'Weather where they are', teamTitle:'Latest from Norwegian Team India', igAlt:'Latest Instagram post', orgTitle:'News from the organiser', sponsorTitle:'From the sponsors', crewTitle:'About the team', galTitle:'Photos and video from the organiser', galCredit:'Photos: World’s Toughest Row', galMore:'All photos of the team →', galVideo:n=>`▶ Video ${n}`, rowingFor:'Rowing for', captain:'captain', age:a=>`age ${a}`, boat:(m,n)=>`Boat: AMPHITRITE · ${m} m · no. ${n} on the tracker` },
  hi:{ locale:'hi-IN', title:"Norwegian Team India – World's Toughest Row 2026",
@@ -996,7 +1012,7 @@ const I18N = {
   waves:w=>`लहरें ${w} मी`, swell:w=>` · स्वेल ${w} मी`, fetched:'प्राप्त: ',
   likes:(l,c)=>`♥ ${l} लाइक${c!=null?' · '+c+' कमेंट':''}`, noNews:'अभी कोई समाचार नहीं।',
   dtfTip:n=>`फिनिश तक ${n} किमी`, mStart:'शुरुआत: ला गोमेरा', mFinish:'फिनिश: एंटीगुआ',
-  mapTitle:'स्थिति और बेड़ा', mapAria:'अटलांटिक का नक्शा, मार्ग और नावों की स्थिति के साथ', lgRoute:'शुरुआत–फिनिश सीधी रेखा', lgTrack:'NTI का मार्ग', lgNow:'NTI अभी', lgOthers:'अन्य नावें',
+  mapTitle:'स्थिति और बेड़ा', zAll:'पूरा मार्ग', zTeam:'NTI', zHint:'खिसकाने के लिए खींचें · ज़ूम के लिए Ctrl + स्क्रॉल', zHintTouch:'ज़ूम और खिसकाने के लिए दो उँगलियाँ', mapAria:'अटलांटिक का नक्शा, मार्ग और नावों की स्थिति के साथ', lgRoute:'शुरुआत–फिनिश सीधी रेखा', lgTrack:'NTI का मार्ग', lgNow:'NTI अभी', lgOthers:'अन्य नावें',
   standTitle:'स्थिति तालिका', thTeam:'टीम', thClass:'वर्ग', thDtf:'फिनिश तक', th24:'24 घं',
   wxTitle:'जहाँ वे हैं, वहाँ का मौसम', teamTitle:'Norwegian Team India से ताज़ा', igAlt:'नवीनतम Instagram पोस्ट', orgTitle:'आयोजक से समाचार', sponsorTitle:'प्रायोजकों से', crewTitle:'टीम के बारे में', galTitle:'आयोजक की तस्वीरें और वीडियो', galCredit:'फ़ोटो: World’s Toughest Row', galMore:'टीम की सभी तस्वीरें →', galVideo:n=>`▶ वीडियो ${n}`, rowingFor:'किसके लिए रो रहे हैं', captain:'कप्तान', age:a=>`उम्र ${a}`, boat:(m,n)=>`नाव: AMPHITRITE · ${m} मी · ट्रैकर पर नंबर ${n}` }
 };
@@ -1275,6 +1291,7 @@ let LAND=null;
 async function drawMap(D,M,fleet){
   const svg=d3.select('#map'); const W=svg.node().clientWidth||700, H=Math.round(W*0.55);
   svg.attr('viewBox',`0 0 ${W} ${H}`).attr('height',H); svg.selectAll('*').remove();
+  const root=svg.append('g');
   if(!LAND){ try{ LAND = await (await fetch('land.json')).json(); }catch(e){ LAND={type:'FeatureCollection',features:[]}; } }
   const S=D.race.startPoint, F=D.race.finishPoint;
   const pts=[S,F,...(M.P||[]),...fleet.filter(f=>f.lat!=null)];
@@ -1282,36 +1299,52 @@ async function drawMap(D,M,fleet){
   const pad=Math.max(40,W*0.09);
   const proj=d3.geoMercator().fitExtent([[pad,pad*0.8],[W-pad,H-pad*0.8]],ext);
   const path=d3.geoPath(proj);
-  svg.append('path').datum(d3.geoGraticule().step([10,10])()).attr('d',path).attr('fill','none').attr('stroke','#235a80').attr('stroke-width',1);
-  svg.append('path').datum(LAND).attr('d',path).attr('fill','var(--land)').attr('stroke','#b9bdb5').attr('stroke-width',.6);
-  svg.append('path').datum({type:'LineString',coordinates:[[S.lon,S.lat],[F.lon,F.lat]]}).attr('d',path).attr('fill','none').attr('stroke','var(--route)').attr('stroke-width',2).attr('stroke-dasharray','6 6').attr('opacity',.8);
+  root.append('path').datum(d3.geoGraticule().step([10,10])()).attr('d',path).attr('fill','none').attr('stroke','#235a80').attr('stroke-width',1);
+  root.append('path').datum(LAND).attr('d',path).attr('fill','var(--land)').attr('stroke','#b9bdb5').attr('stroke-width',.6);
+  root.append('path').datum({type:'LineString',coordinates:[[S.lon,S.lat],[F.lon,F.lat]]}).attr('d',path).attr('fill','none').attr('stroke','var(--route)').attr('stroke-width',2).attr('stroke-dasharray','6 6').attr('opacity',.8);
   const tip=el('tip');
   const show=(e,html)=>{tip.innerHTML='';html.forEach((l,i)=>{const d=document.createElement('div');d.textContent=l;if(i===0)d.style.fontWeight='600';tip.append(d);});tip.style.opacity=1;tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY+12)+'px';};
   const hide=()=>tip.style.opacity=0;
   // others
   fleet.filter(f=>f.lat!=null && !f.isTeam).forEach(f=>{const [x,y]=proj([f.lon,f.lat]);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',4.5).attr('fill','var(--orange)').attr('stroke','var(--sea)').attr('stroke-width',2);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',11).attr('fill','transparent').style('cursor','pointer')
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',4.5).attr('data-r',4.5).attr('fill','var(--orange)').attr('stroke','var(--sea)').attr('stroke-width',2);
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',11).attr('data-r',11).attr('fill','transparent').style('cursor','pointer')
       .on('mousemove',e=>show(e,[f.name,`${f.cls} · #${f.rank??'–'}`,f.dtf!=null?L.dtfTip(nf(f.dtf)):''])).on('mouseleave',hide);});
   // NTI track
   if(M.P && M.P.length){
-    svg.append('path').datum({type:'LineString',coordinates:M.P.map(p=>[p.lon,p.lat])}).attr('d',path).attr('fill','none').attr('stroke','var(--accent)').attr('stroke-width',2.5).attr('stroke-linecap','round');
+    root.append('path').datum({type:'LineString',coordinates:M.P.map(p=>[p.lon,p.lat])}).attr('d',path).attr('fill','none').attr('stroke','var(--accent)').attr('stroke-width',2.5).attr('stroke-linecap','round');
     const [x,y]=proj([M.last.lon,M.last.lat]);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',14).attr('fill','var(--accent)').attr('opacity',.18);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',7).attr('fill','var(--accent)').attr('stroke','#fff').attr('stroke-width',2);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',16).attr('fill','transparent').style('cursor','pointer')
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',14).attr('data-r',14).attr('fill','var(--accent)').attr('opacity',.18);
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',7).attr('data-r',7).attr('fill','var(--accent)').attr('stroke','#fff').attr('stroke-width',2);
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',16).attr('data-r',16).attr('fill','transparent').style('cursor','pointer')
       .on('mousemove',e=>show(e,['Norwegian Team India',fdt(M.last.t),L.dtfTip(nf(M.dtf))])).on('mouseleave',hide);
   }
   // start/finish markers
   [[S,L.mStart],[F,L.mFinish]].forEach(([p,l],i)=>{const [x,y]=proj([p.lon,p.lat]);
-    const g=svg.append('g').attr('transform',`translate(${x},${y})`);
+    const g=root.append('g').attr('class','pin').attr('data-x',x).attr('data-y',y).attr('transform',`translate(${x},${y})`);
     g.append('rect').attr('x',-5).attr('y',-5).attr('width',10).attr('height',10).attr('rx',2).attr('fill','var(--green)').attr('stroke','#fff').attr('stroke-width',1.5).attr('transform','rotate(45)');
     g.append('text').attr('x',i?12:-12).attr('y',-10).attr('text-anchor',i?'start':'end').attr('fill','var(--ink)').attr('font-size',12).attr('font-weight',600).attr('paint-order','stroke').attr('stroke','#0c2a42').attr('stroke-width',3).text(l);
   });
   if(!M.P || !M.P.length){
     const [x,y]=proj([S.lon,S.lat]);
-    svg.append('circle').attr('cx',x).attr('cy',y).attr('r',14).attr('fill','none').attr('stroke','var(--accent)').attr('stroke-width',2).attr('opacity',.8);
+    root.append('circle').attr('cx',x).attr('cy',y).attr('r',14).attr('data-r',14).attr('fill','none').attr('stroke','var(--accent)').attr('stroke-width',2).attr('opacity',.8);
   }
+
+  root.selectAll('path,circle').attr('vector-effect','non-scaling-stroke');
+  const apply=t=>{ root.attr('transform',t); root.selectAll('[data-r]').attr('r',function(){return +this.dataset.r/Math.sqrt(t.k);});
+    root.selectAll('g.pin').attr('transform',function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/t.k})`;}); };
+  const zoom=d3.zoom().scaleExtent([1,60]).translateExtent([[-W,-H],[2*W,2*H]])
+    .filter(e=> e.type==='wheel' ? (e.ctrlKey||e.metaKey) : (e.type.startsWith('touch') ? (e.touches&&e.touches.length>1) : !e.button))
+    .on('zoom',e=>{ window.__mapT=e.transform; apply(e.transform); });
+  svg.call(zoom).on('dblclick.zoom',null).style('touch-action','pan-y');
+  if(window.__mapT) svg.call(zoom.transform, window.__mapT);
+  const focus=(lon,lat,k)=>{ const [x,y]=proj([lon,lat]); svg.transition().duration(600).call(zoom.transform, d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-x,-y)); };
+  el('zIn').onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1.8);
+  el('zOut').onclick=()=>svg.transition().duration(300).call(zoom.scaleBy,1/1.8);
+  el('zAll').onclick=()=>svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity);
+  el('zAll').textContent=L.zAll; el('zTeam').textContent=L.zTeam;
+  el('zTeam').onclick=()=>{ const me=(M.last)||fleet.find(f=>f.isTeam&&f.lat!=null)||S; focus(me.lon,me.lat,12); };
+  el('mapHint').textContent = matchMedia('(pointer:coarse)').matches ? L.zHintTouch : L.zHint;
 }
 
 (async()=>{try{const b=await (await fetch('team.jpg?t='+Date.now())).blob();el('bannerImg').style.backgroundImage='url('+URL.createObjectURL(b)+')';}catch(e){}})();
