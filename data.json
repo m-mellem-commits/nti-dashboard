@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T07:12:51Z",
+ "updated": "2026-12-16T07:20:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
   "start": "2026-12-16T08:30:00Z",
-  "startNote": "Ny start bekreftet av arrangøren 13.12.: onsdag 16.12.2026. Direktesendingen på YouTube starter kl. 09:00 norsk tid (08:00 UTC), og Norwegian Team India ror ut kl. 09:30 norsk tid (08:30 UTC), ifølge laget selv.",
+  "startNote": "Starten for hele feltet går kl. 09:00 norsk tid (08:00 UTC), og båtene ror ut én og én. Norwegian Team India starter kl. 09:30 norsk tid. Arrangøren sender starten direkte på YouTube.",
   "startPoint": {
    "name": "San Sebastián de La Gomera",
    "lat": 28.088,
@@ -16,9 +16,10 @@
    "lon": -61.762
   },
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "startNote_en": "New start confirmed by the organiser on 13 Dec: Wednesday 16 December 2026. The live YouTube coverage begins at 09:00 Norwegian time (08:00 UTC), and Norwegian Team India sets off at 09:30 Norwegian time (08:30 UTC), according to the team.",
-  "startNote_hi": "आयोजक ने 13 दिसंबर को नई शुरुआत की पुष्टि की: बुधवार 16 दिसंबर 2026। YouTube पर लाइव प्रसारण नॉर्वे के समय अनुसार 09:00 (08:00 UTC) पर शुरू होगा, और टीम के अनुसार Norwegian Team India नॉर्वे के समय अनुसार 09:30 (08:30 UTC) पर रवाना होगी।",
-  "postponed": false
+  "startNote_en": "The race start for the whole fleet is at 09:00 Norwegian time (08:00 UTC), with boats leaving one by one. Norwegian Team India starts at 09:30 Norwegian time. The organiser streams the start live on YouTube.",
+  "startNote_hi": "पूरे बेड़े की रेस शुरुआत नॉर्वे के समय अनुसार 09:00 (08:00 UTC) पर है, और नावें एक-एक करके रवाना होती हैं। Norwegian Team India नॉर्वे के समय अनुसार 09:30 पर शुरू करेगी। आयोजक शुरुआत को YouTube पर लाइव दिखा रहा है।",
+  "postponed": false,
+  "liveUrl": "https://www.youtube.com/@worldstoughestrow/live"
  },
  "team": {
   "name": "Norwegian Team India",
