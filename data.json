@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:41:38Z",
+ "updated": "2026-12-16T07:15:00Z",
  "status": "pre-race",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -91,11 +91,11 @@
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
-  "time": "2026-12-15T14:59:00Z",
+  "time": "2026-12-16T07:04:00Z",
   "speedKn": 0,
-  "note": "Laget ror ut onsdag 16.12. kl. 08.30 UTC (09.30 norsk tid). MarineTraffic viser at AMPHITRITE sist sendte AIS-signal ved La Gomera 15.12.2026 kl. 14.59 UTC, med fart 0 knop (ligger i havn). Nøyaktig posisjon er låst bak betalingsmur.",
-  "note_en": "The team sets off on Wednesday 16 December at 08:30 UTC (09:30 Norwegian time). MarineTraffic shows AMPHITRITE's last AIS signal at La Gomera on 15/12/2026 at 14:59 UTC, speed 0 knots (in port). The exact position is behind the paywall.",
-  "note_hi": "टीम बुधवार 16 दिसंबर को 08:30 UTC (नॉर्वे के समय अनुसार 09:30) पर रवाना होगी। MarineTraffic के अनुसार AMPHITRITE का आख़िरी AIS सिग्नल 15/12/2026 को 14:59 UTC पर ला गोमेरा से आया, गति 0 नॉट (बंदरगाह में)। सटीक स्थिति पेवॉल के पीछे है।"
+  "note": "Laget ror ut i dag, onsdag 16.12., kl. 08.30 UTC (09.30 norsk tid). MarineTraffic viser at AMPHITRITE sist sendte AIS-signal ved La Gomera 16.12.2026 kl. 07.04 UTC, med fart 0 knop (ligger fortsatt i havn). Nøyaktig posisjon er låst bak betalingsmur.",
+  "note_en": "The team sets off today, Wednesday 16 December, at 08:30 UTC (09:30 Norwegian time). MarineTraffic shows AMPHITRITE's last AIS signal at La Gomera on 16/12/2026 at 07:04 UTC, speed 0 knots (still in port). The exact position is behind the paywall.",
+  "note_hi": "टीम आज, बुधवार 16 दिसंबर को 08:30 UTC (नॉर्वे के समय अनुसार 09:30) पर रवाना होगी। MarineTraffic के अनुसार AMPHITRITE का आख़िरी AIS सिग्नल 16/12/2026 को 07:04 UTC पर ला गोमेरा से आया, गति 0 नॉट (अभी भी बंदरगाह में)। सटीक स्थिति पेवॉल के पीछे है।"
  },
  "fleet": [
   {
@@ -266,47 +266,47 @@
   "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
   "lat": 28.09,
   "lon": -17.11,
-  "fetched": "2026-12-15T20:41:38Z",
+  "fetched": "2026-12-16T07:11:19Z",
   "current": {
-   "temp": 19.1,
-   "wind": 1.93,
-   "gust": 3.7,
-   "windDir": 291,
-   "code": 0,
-   "cloud": 0
+   "temp": 19.0,
+   "wind": 3.22,
+   "gust": 5.5,
+   "windDir": 300,
+   "code": 2,
+   "cloud": 58
   },
   "daily": [
    {
-    "date": "2026-12-15",
-    "code": 3,
-    "tmax": 23.8,
-    "tmin": 17.5,
-    "windMax": 2.34,
-    "windDir": 262
-   },
-   {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 23.7,
-    "tmin": 18.5,
-    "windMax": 5.2,
-    "windDir": 326
+    "tmax": 24.8,
+    "tmin": 18.8,
+    "windMax": 4.79,
+    "windDir": 324
    },
    {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 21.9,
-    "tmin": 19.2,
-    "windMax": 8.4,
-    "windDir": 343
+    "tmax": 22.2,
+    "tmin": 19.1,
+    "windMax": 8.5,
+    "windDir": 341
    },
    {
     "date": "2026-12-18",
     "code": 2,
-    "tmax": 21.7,
-    "tmin": 18.6,
-    "windMax": 7.02,
-    "windDir": 347
+    "tmax": 21.6,
+    "tmin": 18.9,
+    "windMax": 7.07,
+    "windDir": 344
+   },
+   {
+    "date": "2026-12-19",
+    "code": 3,
+    "tmax": 23.5,
+    "tmin": 19.1,
+    "windMax": 4.61,
+    "windDir": 333
    }
   ]
  },
@@ -477,6 +477,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-15",
+    "text": "Delphi markerer startskuddet med en video og oppfordrer følgerne til å følge lagets reise på Instagram og i Finansavisen.",
+    "text_en": "Delphi marks the start with a video and invites followers to follow the team's journey on Instagram and in Finansavisen.",
+    "text_hi": "Delphi ने एक वीडियो के साथ रेस की शुरुआत का जश्न मनाया और फ़ॉलोअर्स से Instagram और Finansavisen पर टीम की यात्रा को फ़ॉलो करने को कहा।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/Dg_3gSXt_BT/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-11",
     "url": "https://www.instagram.com/delphi_fondene/reel/Dg0UPbDtraQ/",
     "source": "Instagram @delphi_fondene (samarbeid / collab)",
@@ -533,28 +541,20 @@
     "source": "Instagram @energimagruppen"
    },
    {
+    "date": "2026-12-05",
+    "text": "Laget og Delphi forteller i et felles innlegg om partnerskapet: disiplin, lagarbeid og gode beslutninger under press er like viktig på havet som i aktiv forvaltning.",
+    "text_en": "In a joint post the team and Delphi describe their partnership: discipline, teamwork and good decisions under pressure matter as much at sea as in active fund management.",
+    "text_hi": "एक संयुक्त पोस्ट में टीम और Delphi अपनी साझेदारी के बारे में बताते हैं: अनुशासन, टीमवर्क और दबाव में सही फ़ैसले समुद्र पर भी उतने ही ज़रूरी हैं जितने सक्रिय फ़ंड प्रबंधन में।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DgkcKfEIiZr/",
+    "source": "Instagram @worlds_toughest_row_nti (samarbeid med @delphi_fondene)"
+   },
+   {
     "date": "2026-10-01",
     "text": "MSO Studio sponser laget med spesialtilpassede ull-zips fra Devold med lagets egen logo.",
     "text_en": "MSO Studio sponsors the team with custom Devold wool zip tops bearing the team's own logo.",
     "text_hi": "MSO Studio टीम को उसके अपने लोगो वाले Devold के ख़ास ऊनी ज़िप टॉप देकर प्रायोजित कर रहा है।",
     "url": "https://www.instagram.com/mso_studio_as/p/Dd8nsuaDtlx/",
     "source": "Instagram @mso_studio_as"
-   },
-   {
-    "date": "2026-09-14",
-    "text": "Video om roturen på 4 800 km over Atlanteren.",
-    "url": "https://www.instagram.com/delphi_fondene/reel/DdRT0ZOtKkn/",
-    "source": "Instagram @delphi_fondene",
-    "text_en": "Video about the 4,800 km row across the Atlantic.",
-    "text_hi": "अटलांटिक के पार 4,800 किमी की रोइंग यात्रा पर वीडियो।"
-   },
-   {
-    "date": "2026-09-13",
-    "text": "«Living the brand» – video fra Holmen Fjordhotell.",
-    "url": "https://www.instagram.com/delphi_fondene/reel/DdOpBQ_t5re/",
-    "source": "Instagram @delphi_fondene",
-    "text_en": "“Living the brand” – video from Holmen Fjordhotell.",
-    "text_hi": "“Living the brand” – होल्मेन फ़्योर्डहोटल से वीडियो।"
    }
   ]
  },
@@ -568,7 +568,7 @@
   "date": "2026-12-15",
   "type": "reel",
   "caption": "Who’s going to win? 👀",
-  "likes": 18,
+  "likes": 19,
   "comments": 2,
   "image": "posts/Dg9zJmRIwtg.jpg"
  },
