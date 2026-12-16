@@ -1331,7 +1331,7 @@ async function drawMap(D,M,fleet){
   }
 
   root.selectAll('path,circle').attr('vector-effect','non-scaling-stroke');
-  const apply=t=>{ root.attr('transform',t); root.selectAll('[data-r]').attr('r',function(){return +this.dataset.r/Math.sqrt(t.k);});
+  const apply=t=>{ root.attr('transform',t); root.selectAll('[data-r]').attr('r',function(){return +this.dataset.r/t.k;});
     root.selectAll('g.pin').attr('transform',function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/t.k})`;}); };
   const zoom=d3.zoom().scaleExtent([1,60]).translateExtent([[-W,-H],[2*W,2*H]])
     .filter(e=> e.type==='wheel' ? (e.ctrlKey||e.metaKey) : (e.type.startsWith('touch') ? (e.touches&&e.touches.length>1) : !e.button))
