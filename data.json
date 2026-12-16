@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:35:00Z",
+ "updated": "2026-12-16T15:16:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -89,7 +89,20 @@
    }
   ]
  },
- "positions": [],
+ "positions": [
+  {
+   "t": "2026-12-16T12:45:00Z",
+   "lat": 27.9426,
+   "lon": -17.2221,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-16T14:00:00Z",
+   "lat": 27.906,
+   "lon": -17.2523,
+   "source": "YB Tracking"
+  }
+ ],
  "lastKnown": {
   "source": "MarineTraffic (AIS)",
   "area": "San Sebastián de La Gomera",
@@ -263,57 +276,79 @@
   }
  ],
  "weather": {
-  "location": "San Sebastián de La Gomera (startstedet)",
-  "location_en": "San Sebastián de La Gomera (start location)",
-  "location_hi": "सान सेबेस्टियन डे ला गोमेरा (शुरुआती स्थान)",
-  "lat": 28.09,
-  "lon": -17.11,
-  "fetched": "2026-12-16T07:11:19Z",
+  "location": "Sørvest for La Gomera, 27,9°N 17,3°V",
+  "location_en": "Southwest of La Gomera, 27.9°N 17.3°W",
+  "location_hi": "ला गोमेरा के दक्षिण-पश्चिम में, 27.9°N 17.3°W",
+  "lat": 27.91,
+  "lon": -17.25,
+  "fetched": "2026-12-16T15:15:00Z",
   "current": {
-   "temp": 19.0,
-   "wind": 3.22,
-   "gust": 5.5,
-   "windDir": 300,
+   "temp": 22.6,
+   "wind": 0.0,
+   "gust": 0.2,
+   "windDir": 270,
    "code": 2,
-   "cloud": 58
+   "cloud": 66,
+   "wave": 1.58,
+   "swell": 1.52
   },
   "daily": [
    {
     "date": "2026-12-16",
     "code": 3,
-    "tmax": 24.8,
-    "tmin": 18.8,
-    "windMax": 4.79,
-    "windDir": 324
+    "tmax": 23.2,
+    "tmin": 21.3,
+    "windMax": 2.36,
+    "windDir": 352,
+    "waveMax": 1.64
    },
    {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 22.2,
-    "tmin": 19.1,
-    "windMax": 8.5,
-    "windDir": 341
+    "tmax": 22.3,
+    "tmin": 20.6,
+    "windMax": 2.18,
+    "windDir": 347,
+    "waveMax": 1.94
    },
    {
     "date": "2026-12-18",
-    "code": 2,
-    "tmax": 21.6,
-    "tmin": 18.9,
-    "windMax": 7.07,
-    "windDir": 344
+    "code": 3,
+    "tmax": 21.0,
+    "tmin": 20.1,
+    "windMax": 1.64,
+    "windDir": 165,
+    "waveMax": 1.94
    },
    {
     "date": "2026-12-19",
-    "code": 3,
-    "tmax": 23.5,
-    "tmin": 19.1,
-    "windMax": 4.61,
-    "windDir": 333
+    "code": 2,
+    "tmax": 21.6,
+    "tmin": 20.6,
+    "windMax": 1.41,
+    "windDir": 166,
+    "waveMax": 1.78
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-16",
+    "text": "Arrangøren har lagt ut opptaket av starten for Atlantic 2026 fra La Gomera på YouTube.",
+    "text_en": "The organiser has posted the recording of the Atlantic 2026 race start from La Gomera on YouTube.",
+    "text_hi": "आयोजक ने ला गोमेरा से Atlantic 2026 रेस की शुरुआत की रिकॉर्डिंग YouTube पर डाली है।",
+    "url": "https://www.youtube.com/watch?v=yQj_ozSpwXA",
+    "source": "YouTube @worldstoughestrow"
+   },
+   {
+    "date": "2026-12-15",
+    "text": "Arrangøren lanserer ny nettside med live-kart over alle lagene, lagpresentasjoner og bilder fra havet, og minner om direktesendt start onsdag 16.12. kl. 08.00 UTC.",
+    "text_en": "The organiser launches a new website with a live map of all crews, team profiles and photos from the ocean, and reminds everyone of the live-streamed start on Wednesday 16 December at 08:00 UTC.",
+    "text_hi": "आयोजक ने नई वेबसाइट शुरू की है जिसमें सभी टीमों का लाइव नक्शा, टीम परिचय और समुद्र से तस्वीरें हैं, और बुधवार 16 दिसंबर को 08:00 UTC पर लाइव प्रसारित शुरुआत की याद दिलाई है।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/DhAF-EOIWKI/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-15",
     "text": "Siste kveld på land: arrangøren minner om at starten for 121 roere, 40 lag og 18 nasjoner sendes direkte på YouTube onsdag 16.12. kl. 08.00 UTC.",
@@ -376,22 +411,6 @@
     "text_en": "The organiser explains in a short video how to follow the crews on the tracker across the 3,000 miles from the Canaries to the Caribbean.",
     "text_hi": "आयोजक एक छोटे वीडियो में समझाते हैं कि कैनरी द्वीपों से कैरिबियन तक 3000 मील के सफ़र में ट्रैकर पर टीमों को कैसे फ़ॉलो करें।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/DgtO7IBtKXt/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Bekreftelsesroing del 2: resten av flåten testet utstyret på vannet, og arrangøren gjentar at starten går 10. desember kl. 11:10 UTC.",
-    "text_en": "Confirmation rows part 2: the rest of the fleet tested their kit on the water, and the organiser repeats that the start is 10 December at 11:10 UTC.",
-    "text_hi": "पुष्टि-रोइंग भाग 2: बाक़ी बेड़े ने पानी में अपने उपकरण जाँचे, और आयोजक ने दोहराया कि शुरुआत 10 दिसंबर को 11:10 UTC पर होगी।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/Dgsyf55iD2Y/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Bekreftelsesroing del 1: halve flåten var på vannet for å teste radio og mediekommunikasjon, og starttiden er bekreftet til 10. desember kl. 11:10 UTC.",
-    "text_en": "Confirmation rows part 1: half the fleet was on the water to test radio and media communications, and the start is confirmed for 10 December at 11:10 UTC.",
-    "text_hi": "पुष्टि-रोइंग भाग 1: आधा बेड़ा रेडियो और मीडिया संचार की जाँच के लिए पानी में था, और शुरुआत 10 दिसंबर को 11:10 UTC पर पक्की हो गई है।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/DgqTYZiCH9B/",
     "source": "Instagram @worlds.toughest.row"
    }
   ],
@@ -562,7 +581,7 @@
  },
  "notes": [
   "Instagram-innlegg hentes uten innlogging fra profilsidene.",
-  "Posisjon, fart og plassering fylles inn når løpet starter og arrangørens tracker (YB Tracking) er åpen."
+  "Posisjon, fart og plassering hentes fra arrangørens offisielle YB-tracker, som oppdateres omtrent hver fjerde time."
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
@@ -570,16 +589,16 @@
   "date": "2026-12-15",
   "type": "reel",
   "caption": "Who’s going to win? 👀",
-  "likes": 19,
+  "likes": 20,
   "comments": 2,
   "image": "posts/Dg9zJmRIwtg.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
-  "Position, speed and ranking will appear when the race starts and the organiser's tracker (YB Tracking) is open."
+  "Position, speed and ranking come from the organiser's official YB tracker, which updates about every four hours."
  ],
  "notes_hi": [
   "Instagram पोस्ट बिना लॉग-इन किए प्रोफ़ाइल पेजों से ली जाती हैं।",
-  "रेस शुरू होने और आयोजक का ट्रैकर (YB Tracking) खुलने पर स्थिति, गति और रैंकिंग दिखेगी।"
+  "स्थिति, गति और रैंकिंग आयोजक के आधिकारिक YB ट्रैकर से आती हैं, जो लगभग हर चार घंटे में अपडेट होता है।"
  ]
 }
