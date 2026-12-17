@@ -1,467 +1,467 @@
 {
  "weather": {
-  "lat": 27.662,
-  "lon": -17.598,
-  "fetched": "2026-12-16T23:40:38Z",
+  "lat": 27.646,
+  "lon": -17.634,
+  "fetched": "2026-12-17T01:03:24Z",
   "current": {
-   "temp": 22.2,
-   "wind": 2.75,
-   "gust": 4.7,
-   "windDir": 33,
+   "temp": 21.3,
+   "wind": 6.94,
+   "gust": 9.1,
+   "windDir": 15,
    "code": 0,
-   "cloud": 2,
-   "wave": 1.56,
-   "swell": 1.1
+   "cloud": 5,
+   "wave": 1.64,
+   "swell": 1.38
   },
   "daily": [
    {
-    "date": "2026-12-16",
-    "code": 3,
-    "tmax": 22.3,
-    "tmin": 21.4,
-    "windMax": 8.67,
-    "windDir": 22,
-    "waveMax": 1.54
-   },
-   {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 22.1,
-    "tmin": 20.3,
-    "windMax": 12.1,
-    "windDir": 10,
-    "waveMax": 2.02
+    "tmax": 21.5,
+    "tmin": 20.1,
+    "windMax": 11.79,
+    "windDir": 9,
+    "waveMax": 2.08
    },
    {
     "date": "2026-12-18",
     "code": 3,
     "tmax": 21.1,
-    "tmin": 19.9,
-    "windMax": 10.96,
+    "tmin": 19.8,
+    "windMax": 10.6,
     "windDir": 15,
-    "waveMax": 2.02
+    "waveMax": 2.04
    },
    {
     "date": "2026-12-19",
-    "code": 2,
+    "code": 3,
     "tmax": 21.8,
-    "tmin": 20.5,
-    "windMax": 5.3,
+    "tmin": 20.4,
+    "windMax": 5.93,
     "windDir": 22,
     "waveMax": 1.68
+   },
+   {
+    "date": "2026-12-20",
+    "code": 3,
+    "tmax": 21.7,
+    "tmin": 21.1,
+    "windMax": 5.69,
+    "windDir": 45,
+    "waveMax": 2.92
    }
   ],
-  "location": "Midt i Atlanterhavet, 27,7°N 17,6°V",
-  "location_en": "Mid-Atlantic, 27.7°N 17.6°W",
-  "location_hi": "अटलांटिक के बीच, 27.7°N 17.6°W"
+  "location": "Midt i Atlanterhavet, 27,6°N 17,6°V",
+  "location_en": "Mid-Atlantic, 27.6°N 17.6°W",
+  "location_hi": "अटलांटिक के बीच, 27.6°N 17.6°W"
  },
- "updated": "2026-12-16T23:40:38Z",
+ "updated": "2026-12-17T01:03:25Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
-   "dtf_nm": 2523.5,
-   "km24": 64.0,
-   "rankYB": 14,
-   "lat": 27.6859,
-   "lon": -17.5144
+   "dtf_nm": 2520.6,
+   "km24": 69.4,
+   "rankYB": 16,
+   "lat": 27.6746,
+   "lon": -17.5685
   },
   {
    "name": "Atlantic Aardvarks",
    "cls": "Fours",
    "ybId": 36,
-   "dtf_nm": 2522.4,
-   "km24": 66.0,
-   "rankYB": 13,
-   "lat": 27.4553,
-   "lon": -17.5125
+   "dtf_nm": 2516.4,
+   "km24": 77.2,
+   "rankYB": 8,
+   "lat": 27.4272,
+   "lon": -17.6234
   },
   {
    "name": "Atlantic Rowmance",
    "cls": "Fours",
    "ybId": 21,
-   "dtf_nm": 2510.7,
-   "km24": 87.8,
+   "dtf_nm": 2505.7,
+   "km24": 97.0,
    "rankYB": 1,
-   "lat": 27.4243,
-   "lon": -17.7311
+   "lat": 27.3603,
+   "lon": -17.8184
   },
   {
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "dtf_nm": 2520.2,
-   "km24": 70.1,
-   "rankYB": 10,
-   "lat": 27.6322,
-   "lon": -17.5711
+   "dtf_nm": 2518.0,
+   "km24": 74.2,
+   "rankYB": 13,
+   "lat": 27.6027,
+   "lon": -17.6105
   },
   {
    "name": "Atlantx",
    "cls": "Fours",
    "ybId": 30,
-   "dtf_nm": 2518.3,
-   "km24": 73.6,
+   "dtf_nm": 2513.4,
+   "km24": 82.8,
    "rankYB": 5,
-   "lat": 27.2893,
-   "lon": -17.574
+   "lat": 27.2452,
+   "lon": -17.6633
   },
   {
    "name": "Blades of Oary",
    "cls": "Fours",
    "ybId": 32,
-   "dtf_nm": 2515.8,
-   "km24": 78.2,
+   "dtf_nm": 2512.8,
+   "km24": 83.9,
    "rankYB": 4,
-   "lat": 27.5753,
-   "lon": -17.6487
+   "lat": 27.5348,
+   "lon": -17.702
   },
   {
    "name": "Gurkha Salty Sappers",
    "cls": "Fours",
    "ybId": 37,
-   "dtf_nm": 2519.3,
-   "km24": 71.8,
-   "rankYB": 8,
-   "lat": 27.6166,
-   "lon": -17.5871
+   "dtf_nm": 2517.1,
+   "km24": 75.8,
+   "rankYB": 12,
+   "lat": 27.5873,
+   "lon": -17.6247
   },
   {
    "name": "HMS Oardacious",
    "cls": "Fours",
    "ybId": 27,
-   "dtf_nm": 2528.4,
-   "km24": 55.0,
-   "rankYB": 25,
-   "lat": 27.4675,
-   "lon": -17.4015
+   "dtf_nm": 2524.6,
+   "km24": 62.0,
+   "rankYB": 22,
+   "lat": 27.425,
+   "lon": -17.4686
   },
   {
    "name": "Norwegian Team India",
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "dtf_nm": 2518.9,
-   "km24": 72.5,
-   "rankYB": 6,
-   "lat": 27.6617,
-   "lon": -17.5984
+   "dtf_nm": 2517.0,
+   "km24": 76.1,
+   "rankYB": 11,
+   "lat": 27.6465,
+   "lon": -17.6335
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "dtf_nm": 2521.5,
-   "km24": 67.7,
-   "rankYB": 12,
-   "lat": 27.3924,
-   "lon": -17.5235
+   "dtf_nm": 2516.4,
+   "km24": 77.1,
+   "rankYB": 9,
+   "lat": 27.321,
+   "lon": -17.6127
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "dtf_nm": 2527.7,
-   "km24": 56.2,
-   "rankYB": 22,
-   "lat": 27.3133,
-   "lon": -17.3996
+   "dtf_nm": 2523.9,
+   "km24": 63.2,
+   "rankYB": 21,
+   "lat": 27.2392,
+   "lon": -17.4643
   },
   {
    "name": "Remiges V",
    "cls": "Fours",
    "ybId": 38,
-   "dtf_nm": 2519.2,
-   "km24": 71.9,
-   "rankYB": 7,
-   "lat": 27.6776,
-   "lon": -17.5946
+   "dtf_nm": 2516.8,
+   "km24": 76.5,
+   "rankYB": 10,
+   "lat": 27.6493,
+   "lon": -17.6383
   },
   {
    "name": "Rogue Wave",
    "cls": "Fours",
    "ybId": 34,
-   "dtf_nm": 2515.5,
-   "km24": 78.9,
-   "rankYB": 3,
-   "lat": 27.5328,
-   "lon": -17.6507
+   "dtf_nm": 2511.7,
+   "km24": 85.8,
+   "rankYB": 2,
+   "lat": 27.4937,
+   "lon": -17.7177
   },
   {
    "name": "Row for Police Veterans",
    "cls": "Fours",
    "ybId": 26,
-   "dtf_nm": 2525.7,
-   "km24": 60.0,
+   "dtf_nm": 2523.1,
+   "km24": 64.8,
    "rankYB": 17,
-   "lat": 27.6697,
-   "lon": -17.4722
+   "lat": 27.6473,
+   "lon": -17.5191
   },
   {
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "dtf_nm": 2519.8,
-   "km24": 70.8,
-   "rankYB": 9,
-   "lat": 27.5263,
-   "lon": -17.5684
+   "dtf_nm": 2515.7,
+   "km24": 78.5,
+   "rankYB": 6,
+   "lat": 27.5127,
+   "lon": -17.6449
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "dtf_nm": 2523.8,
-   "km24": 63.5,
-   "rankYB": 15,
-   "lat": 27.4514,
-   "lon": -17.486
+   "dtf_nm": 2518.3,
+   "km24": 73.7,
+   "rankYB": 14,
+   "lat": 27.3944,
+   "lon": -17.5848
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "dtf_nm": 2526.9,
-   "km24": 57.7,
-   "rankYB": 21,
-   "lat": 27.5367,
-   "lon": -17.4359
+   "dtf_nm": 2523.3,
+   "km24": 64.4,
+   "rankYB": 18,
+   "lat": 27.489,
+   "lon": -17.4991
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "dtf_nm": 2529.6,
-   "km24": 52.8,
-   "rankYB": 30,
-   "lat": 27.701,
-   "lon": -17.4013
+   "dtf_nm": 2526.7,
+   "km24": 58.0,
+   "rankYB": 29,
+   "lat": 27.6712,
+   "lon": -17.4522
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "dtf_nm": 2531.5,
-   "km24": 49.2,
-   "rankYB": 32,
-   "lat": 27.683,
-   "lon": -17.3636
+   "dtf_nm": 2528.0,
+   "km24": 55.7,
+   "rankYB": 31,
+   "lat": 27.6553,
+   "lon": -17.4269
   },
   {
    "name": "Beyond the Blue",
    "cls": "Pairs",
    "ybId": 9,
-   "dtf_nm": 2531.5,
-   "km24": 49.3,
-   "rankYB": 31,
-   "lat": 27.6108,
-   "lon": -17.3568
+   "dtf_nm": 2529.0,
+   "km24": 53.8,
+   "rankYB": 32,
+   "lat": 27.5663,
+   "lon": -17.3991
   },
   {
    "name": "Claverdon Lions",
    "cls": "Pairs",
    "ybId": 11,
-   "dtf_nm": 2526.3,
-   "km24": 58.8,
-   "rankYB": 18,
-   "lat": 27.5673,
-   "lon": -17.4495
+   "dtf_nm": 2523.6,
+   "km24": 63.8,
+   "rankYB": 20,
+   "lat": 27.5309,
+   "lon": -17.4976
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "dtf_nm": 2528.8,
-   "km24": 54.2,
-   "rankYB": 26,
-   "lat": 27.7322,
-   "lon": -17.4193
+   "dtf_nm": 2527.5,
+   "km24": 56.6,
+   "rankYB": 30,
+   "lat": 27.7147,
+   "lon": -17.4419
   },
   {
    "name": "The Daisy Voyage",
    "cls": "Pairs",
    "ybId": 13,
-   "dtf_nm": 2520.3,
-   "km24": 69.8,
-   "rankYB": 11,
-   "lat": 27.5271,
-   "lon": -17.5584
+   "dtf_nm": 2516.2,
+   "km24": 77.6,
+   "rankYB": 7,
+   "lat": 27.4964,
+   "lon": -17.6342
   },
   {
    "name": "The Entrepreneur Ship",
    "cls": "Pairs",
    "ybId": 10,
-   "dtf_nm": 2526.5,
-   "km24": 58.5,
-   "rankYB": 19,
-   "lat": 27.6981,
-   "lon": -17.4596
+   "dtf_nm": 2524.6,
+   "km24": 61.9,
+   "rankYB": 23,
+   "lat": 27.6684,
+   "lon": -17.4911
   },
   {
    "name": "The Exploring Duo",
    "cls": "Pairs",
    "ybId": 8,
-   "dtf_nm": 2536.0,
-   "km24": 40.9,
-   "rankYB": 37,
-   "lat": 27.7291,
-   "lon": -17.3392
+   "dtf_nm": 2530.9,
+   "km24": 50.3,
+   "rankYB": 34,
+   "lat": 27.7093,
+   "lon": -17.3773
   },
   {
    "name": "gROW",
    "cls": "Pairs",
    "ybId": 7,
-   "dtf_nm": 2528.2,
-   "km24": 55.4,
-   "rankYB": 24,
-   "lat": 27.6089,
-   "lon": -17.4191
+   "dtf_nm": 2524.9,
+   "km24": 61.4,
+   "rankYB": 25,
+   "lat": 27.5698,
+   "lon": -17.4767
   },
   {
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2540.9,
-   "km24": 31.7,
+   "dtf_nm": 2541.0,
+   "km24": 31.6,
    "rankYB": 40,
-   "lat": 27.8166,
-   "lon": -17.2611
+   "lat": 27.8176,
+   "lon": -17.2607
   },
   {
    "name": "Firefly",
    "cls": "Solo",
    "ybId": 2,
-   "dtf_nm": 2539.3,
-   "km24": 34.8,
-   "rankYB": 39,
-   "lat": 27.7096,
-   "lon": -17.282
+   "dtf_nm": 2534.4,
+   "km24": 43.9,
+   "rankYB": 38,
+   "lat": 27.6767,
+   "lon": -17.3085
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "dtf_nm": 2534.8,
-   "km24": 43.0,
-   "rankYB": 34,
-   "lat": 27.6969,
-   "lon": -17.3017
+   "dtf_nm": 2532.4,
+   "km24": 47.5,
+   "rankYB": 36,
+   "lat": 27.6574,
+   "lon": -17.3437
   },
   {
    "name": "Renate Solo",
    "cls": "Solo",
    "ybId": 1,
-   "dtf_nm": 2535.2,
-   "km24": 42.4,
-   "rankYB": 35,
-   "lat": 27.6629,
-   "lon": -17.2914
+   "dtf_nm": 2532.6,
+   "km24": 47.1,
+   "rankYB": 37,
+   "lat": 27.6347,
+   "lon": -17.3368
   },
   {
    "name": "Talia",
    "cls": "Solo",
    "ybId": 6,
-   "dtf_nm": 2535.9,
-   "km24": 41.0,
-   "rankYB": 36,
-   "lat": 27.7915,
-   "lon": -17.3566
+   "dtf_nm": 2535.3,
+   "km24": 42.1,
+   "rankYB": 39,
+   "lat": 27.7824,
+   "lon": -17.362
   },
   {
    "name": "The Jolly Roger",
    "cls": "Solo",
    "ybId": 5,
-   "dtf_nm": 2531.5,
-   "km24": 49.2,
+   "dtf_nm": 2529.3,
+   "km24": 53.3,
    "rankYB": 33,
-   "lat": 27.7131,
-   "lon": -17.3665
+   "lat": 27.6853,
+   "lon": -17.405
   },
   {
    "name": "Blue Star Rowing",
    "cls": "Trios",
    "ybId": 22,
-   "dtf_nm": 2524.6,
-   "km24": 62.0,
-   "rankYB": 16,
-   "lat": 27.3903,
-   "lon": -17.4652
+   "dtf_nm": 2519.4,
+   "km24": 71.7,
+   "rankYB": 15,
+   "lat": 27.3492,
+   "lon": -17.5598
   },
   {
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "dtf_nm": 2526.6,
-   "km24": 58.2,
-   "rankYB": 20,
-   "lat": 27.4795,
-   "lon": -17.4357
+   "dtf_nm": 2523.5,
+   "km24": 64.1,
+   "rankYB": 19,
+   "lat": 27.4394,
+   "lon": -17.4911
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "dtf_nm": 2536.6,
-   "km24": 39.8,
-   "rankYB": 38,
-   "lat": 27.7305,
-   "lon": -17.3275
+   "dtf_nm": 2531.4,
+   "km24": 49.4,
+   "rankYB": 35,
+   "lat": 27.7044,
+   "lon": -17.3672
   },
   {
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "dtf_nm": 2529.1,
-   "km24": 53.7,
-   "rankYB": 28,
-   "lat": 27.6705,
-   "lon": -17.4079
+   "dtf_nm": 2525.7,
+   "km24": 60.0,
+   "rankYB": 26,
+   "lat": 27.6513,
+   "lon": -17.4703
   },
   {
    "name": "Saltire Tides",
    "cls": "Trios",
    "ybId": 17,
-   "dtf_nm": 2528.9,
-   "km24": 53.9,
+   "dtf_nm": 2526.1,
+   "km24": 59.1,
    "rankYB": 27,
-   "lat": 27.685,
-   "lon": -17.4115
+   "lat": 27.6583,
+   "lon": -17.4622
   },
   {
    "name": "Team Spirit",
    "cls": "Trios",
    "ybId": 23,
-   "dtf_nm": 2529.2,
-   "km24": 53.4,
-   "rankYB": 29,
-   "lat": 27.5778,
-   "lon": -17.3958
+   "dtf_nm": 2526.3,
+   "km24": 58.8,
+   "rankYB": 28,
+   "lat": 27.5348,
+   "lon": -17.4463
   },
   {
    "name": "Trasna na dTonnta",
    "cls": "Trios",
    "ybId": 16,
-   "dtf_nm": 2515.4,
-   "km24": 79.0,
-   "rankYB": 2,
-   "lat": 27.5726,
-   "lon": -17.6562
+   "dtf_nm": 2512.3,
+   "km24": 84.7,
+   "rankYB": 3,
+   "lat": 27.5391,
+   "lon": -17.7106
   },
   {
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "dtf_nm": 2527.9,
-   "km24": 55.8,
-   "rankYB": 23,
-   "lat": 27.5775,
-   "lon": -17.4201
+   "dtf_nm": 2524.7,
+   "km24": 61.7,
+   "rankYB": 24,
+   "lat": 27.5426,
+   "lon": -17.4772
   }
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4705.8,
+  "courseKm": 4705.9,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -490,13 +490,6 @@
     "file": "gallery/xkZnFd9.jpg"
    },
    {
-    "id": "HjvBk2c",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/KXTcDStBwdXmNgNCf3c5xPBrMfPHSttgTpdsNJdjF/XL/_DSC8420-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/MvHqqLnZk2XBRM9wffmdS6V8f5nKFVgxNHCqV8SgL/X3/_DSC8420-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 1",
-    "file": "gallery/HjvBk2c.jpg"
-   },
-   {
     "id": "hsqfDCw",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-hsqfDCw/0/MqsX2D8PSFLVQcrVB99pgnSHrrMVknsDFVQV3kZtc/XL/Worlds_Toughest_Row_2163-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-hsqfDCw/0/NRN9r5FszjPrg3zJ42RjW8wMHHKZ3XggNzt8ZZtt9/X3/Worlds_Toughest_Row_2163-X3.jpg",
@@ -511,13 +504,6 @@
     "file": "gallery/mXn9VHp.jpg"
    },
    {
-    "id": "N6ZFfvr",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/K7Bcrs4V2F32BGmD52k2J8GHf7MkgNvjgWjVVhGDw/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/KvKZBDjnkn6kchJqGGFRxKMcdTvDBbRntqKzLksHq/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 1",
-    "file": "gallery/N6ZFfvr.jpg"
-   },
-   {
     "id": "VhmQJbR",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VhmQJbR/0/NfDcGrWSgGTsMs2LZtmLfCrZ8Q9mwp3HRMgb3dQjC/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A0954-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VhmQJbR/0/LvL2qmzDDBn87MFKTrznHBjg7GKj6DWFBpJFf98rD/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A0954-X3.jpg",
@@ -525,11 +511,18 @@
     "file": "gallery/VhmQJbR.jpg"
    },
    {
-    "id": "vs3stHM",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-vs3stHM/0/KcdSZSPTgQ5Pqm67VWmp9DQ6jV8PtbTTXkPRvn3jr/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A2860-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-vs3stHM/0/K5nntJJ7v9KV2swgXWVBQnSLnvbSTqvsnMpwsGRB8/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A2860-X3.jpg",
+    "id": "3fvDj53",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-3fvDj53/0/K73B7NmGq6HkGhvJMbhLhWBWrXkW2KQNmPGbZRHtL/XL/Worlds_Toughest_Row_11833-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-3fvDj53/0/M3RZV3JbvWfknffVzfkLmF5Wprn4MWjS38ZZn7WxT/X3/Worlds_Toughest_Row_11833-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 1",
+    "file": "gallery/3fvDj53.jpg"
+   },
+   {
+    "id": "HjvBk2c",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/KXTcDStBwdXmNgNCf3c5xPBrMfPHSttgTpdsNJdjF/XL/_DSC8420-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-HjvBk2c/0/MvHqqLnZk2XBRM9wffmdS6V8f5nKFVgxNHCqV8SgL/X3/_DSC8420-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 2",
-    "file": "gallery/vs3stHM.jpg"
+    "file": "gallery/HjvBk2c.jpg"
    },
    {
     "id": "t8Kd5qK",
@@ -551,6 +544,13 @@
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-33GdWCQ/0/Mstw9WwLcMFjzphWnvDT6CxC4DJfKx2R4k275jr7b/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A2284-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 2",
     "file": "gallery/33GdWCQ.jpg"
+   },
+   {
+    "id": "N6ZFfvr",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/K7Bcrs4V2F32BGmD52k2J8GHf7MkgNvjgWjVVhGDw/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-N6ZFfvr/0/KvKZBDjnkn6kchJqGGFRxKMcdTvDBbRntqKzLksHq/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A1361-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 3",
+    "file": "gallery/N6ZFfvr.jpg"
    }
   ],
   "videos": [],
@@ -580,13 +580,13 @@
    "file": "gallery/team-official.webp",
    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-worlds_toughest_row_atlantic_2026_official_team_photos4e3a9793.webp"
   },
-  "fetched": "2026-12-16T23:40:38Z"
+  "fetched": "2026-12-17T01:03:24Z"
  },
  "team": {
-  "dtf_nm": 2518.9,
-  "km24": 72.5,
-  "rank": 6,
-  "fetched": "2026-12-16T23:40:36Z"
+  "dtf_nm": 2517.0,
+  "km24": 76.1,
+  "rank": 11,
+  "fetched": "2026-12-17T01:03:22Z"
  },
  "positions": [
   {
@@ -2135,6 +2135,42 @@
    "t": "2026-12-16T23:30:00Z",
    "lat": 27.6617,
    "lon": -17.5984,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-16T23:45:00Z",
+   "lat": 27.6583,
+   "lon": -17.6063,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T00:00:00Z",
+   "lat": 27.656,
+   "lon": -17.6135,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T00:15:00Z",
+   "lat": 27.6526,
+   "lon": -17.6195,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T00:30:00Z",
+   "lat": 27.6501,
+   "lon": -17.6252,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T00:45:00Z",
+   "lat": 27.6483,
+   "lon": -17.6294,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T01:00:00Z",
+   "lat": 27.6465,
+   "lon": -17.6335,
    "source": "YB Tracking"
   }
  ]
