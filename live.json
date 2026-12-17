@@ -2,16 +2,16 @@
  "weather": {
   "lat": 27.462,
   "lon": -18.025,
-  "fetched": "2026-12-17T14:03:01Z",
+  "fetched": "2026-12-17T14:54:57Z",
   "current": {
-   "temp": 20.8,
-   "wind": 7.85,
-   "gust": 10.7,
-   "windDir": 31,
-   "code": 1,
-   "cloud": 21,
-   "wave": 2.26,
-   "swell": 1.92
+   "temp": 20.9,
+   "wind": 8.01,
+   "gust": 11.0,
+   "windDir": 29,
+   "code": 3,
+   "cloud": 67,
+   "wave": 2.28,
+   "swell": 1.98
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 27.5°N 18.0°W",
   "location_hi": "अटलांटिक के बीच, 27.5°N 18.0°W"
  },
- "updated": "2026-12-17T14:03:01Z",
+ "updated": "2026-12-17T14:54:57Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -164,7 +164,7 @@
    "ybId": 20,
    "dtf_nm": 2498.5,
    "km24": 92.5,
-   "rankYB": 18,
+   "rankYB": 19,
    "lat": 26.8603,
    "lon": -17.9088
   },
@@ -222,11 +222,11 @@
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "dtf_nm": 2499.1,
-   "km24": 89.4,
-   "rankYB": 19,
-   "lat": 27.1302,
-   "lon": -17.9201
+   "dtf_nm": 2496.7,
+   "km24": 90.4,
+   "rankYB": 18,
+   "lat": 27.1141,
+   "lon": -17.9641
   },
   {
    "name": "United4Hope",
@@ -262,11 +262,11 @@
    "name": "Claverdon Lions",
    "cls": "Pairs",
    "ybId": 11,
-   "dtf_nm": 2501.5,
-   "km24": 85.2,
+   "dtf_nm": 2498.8,
+   "km24": 86.3,
    "rankYB": 20,
-   "lat": 27.3562,
-   "lon": -17.8977
+   "lat": 27.3417,
+   "lon": -17.946
   },
   {
    "name": "One Row Live It",
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2538.9,
-   "km24": 25.5,
+   "dtf_nm": 2538.7,
+   "km24": 24.9,
    "rankYB": 40,
-   "lat": 27.7712,
-   "lon": -17.2825
+   "lat": 27.7678,
+   "lon": -17.2848
   },
   {
    "name": "Firefly",
@@ -362,11 +362,11 @@
    "name": "Talia",
    "cls": "Solo",
    "ybId": 6,
-   "dtf_nm": 2522.1,
-   "km24": 53.0,
+   "dtf_nm": 2521.8,
+   "km24": 51.0,
    "rankYB": 38,
-   "lat": 27.6468,
-   "lon": -17.5363
+   "lat": 27.6218,
+   "lon": -17.5412
   },
   {
    "name": "The Jolly Roger",
@@ -461,7 +461,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4702.1,
+  "courseKm": 4701.8,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -586,7 +586,7 @@
   "dtf_nm": 2495.3,
   "km24": 91.7,
   "rank": 16,
-  "fetched": "2026-12-17T14:02:59Z"
+  "fetched": "2026-12-17T14:54:56Z"
  },
  "positions": [
   {
