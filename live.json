@@ -1,15 +1,15 @@
 {
  "weather": {
-  "lat": 27.619,
-  "lon": -17.702,
-  "fetched": "2026-12-17T03:47:38Z",
+  "lat": 27.617,
+  "lon": -17.719,
+  "fetched": "2026-12-17T04:53:22Z",
   "current": {
-   "temp": 21.2,
-   "wind": 8.66,
-   "gust": 11.4,
-   "windDir": 14,
+   "temp": 21.1,
+   "wind": 8.67,
+   "gust": 12.1,
+   "windDir": 11,
    "code": 0,
-   "cloud": 2,
+   "cloud": 4,
    "wave": 1.7,
    "swell": 1.26
   },
@@ -17,37 +17,37 @@
    {
     "date": "2026-12-17",
     "code": 3,
-    "tmax": 21.4,
+    "tmax": 21.3,
     "tmin": 20.3,
-    "windMax": 12.09,
-    "windDir": 12,
+    "windMax": 11.92,
+    "windDir": 13,
     "waveMax": 2.04
    },
    {
     "date": "2026-12-18",
     "code": 3,
     "tmax": 21.1,
-    "tmin": 20.0,
-    "windMax": 11.45,
-    "windDir": 19,
+    "tmin": 19.9,
+    "windMax": 11.35,
+    "windDir": 20,
     "waveMax": 2.02
    },
    {
     "date": "2026-12-19",
     "code": 3,
     "tmax": 21.8,
-    "tmin": 20.5,
-    "windMax": 5.59,
-    "windDir": 28,
+    "tmin": 20.7,
+    "windMax": 6.99,
+    "windDir": 26,
     "waveMax": 1.58
    },
    {
     "date": "2026-12-20",
     "code": 3,
-    "tmax": 21.8,
-    "tmin": 21.4,
-    "windMax": 4.48,
-    "windDir": 43,
+    "tmax": 21.7,
+    "tmin": 21.3,
+    "windMax": 6.08,
+    "windDir": 37,
     "waveMax": 2.8
    }
   ],
@@ -55,138 +55,138 @@
   "location_en": "Mid-Atlantic, 27.6°N 17.7°W",
   "location_hi": "अटलांटिक के बीच, 27.6°N 17.7°W"
  },
- "updated": "2026-12-17T03:47:39Z",
+ "updated": "2026-12-17T04:53:23Z",
  "fleet": [
   {
    "name": "Force Atlantic",
    "cls": "Fives",
    "ybId": 39,
-   "dtf_nm": 2516.0,
-   "km24": 77.8,
+   "dtf_nm": 2513.9,
+   "km24": 81.8,
    "rankYB": 16,
-   "lat": 27.6107,
-   "lon": -17.6482
+   "lat": 27.5805,
+   "lon": -17.6855
   },
   {
    "name": "Atlantic Aardvarks",
    "cls": "Fours",
    "ybId": 36,
-   "dtf_nm": 2511.3,
-   "km24": 86.5,
+   "dtf_nm": 2509.2,
+   "km24": 90.5,
    "rankYB": 6,
-   "lat": 27.3937,
-   "lon": -17.7155
+   "lat": 27.3653,
+   "lon": -17.7532
   },
   {
    "name": "Atlantic Rowmance",
    "cls": "Fours",
    "ybId": 21,
-   "dtf_nm": 2500.4,
-   "km24": 106.8,
+   "dtf_nm": 2497.5,
+   "km24": 112.2,
    "rankYB": 1,
-   "lat": 27.3066,
-   "lon": -17.9136
+   "lat": 27.2776,
+   "lon": -17.9656
   },
   {
    "name": "Atlantic Waterbirds",
    "cls": "Fours",
    "ybId": 28,
-   "dtf_nm": 2514.0,
-   "km24": 81.6,
+   "dtf_nm": 2512.4,
+   "km24": 84.5,
    "rankYB": 14,
-   "lat": 27.5383,
-   "lon": -17.6788
+   "lat": 27.519,
+   "lon": -17.7072
   },
   {
    "name": "Atlantx",
    "cls": "Fours",
    "ybId": 30,
-   "dtf_nm": 2508.7,
-   "km24": 91.3,
+   "dtf_nm": 2506.6,
+   "km24": 95.4,
    "rankYB": 4,
-   "lat": 27.1932,
-   "lon": -17.7455
+   "lat": 27.1659,
+   "lon": -17.7838
   },
   {
    "name": "Blades of Oary",
    "cls": "Fours",
    "ybId": 32,
-   "dtf_nm": 2509.3,
-   "km24": 90.4,
+   "dtf_nm": 2507.3,
+   "km24": 93.9,
    "rankYB": 5,
-   "lat": 27.4772,
-   "lon": -17.7626
+   "lat": 27.4525,
+   "lon": -17.7964
   },
   {
    "name": "Gurkha Salty Sappers",
    "cls": "Fours",
    "ybId": 37,
-   "dtf_nm": 2512.4,
-   "km24": 84.6,
+   "dtf_nm": 2511.1,
+   "km24": 87.0,
    "rankYB": 11,
-   "lat": 27.5463,
-   "lon": -17.7107
+   "lat": 27.5367,
+   "lon": -17.734
   },
   {
    "name": "HMS Oardacious",
    "cls": "Fours",
    "ybId": 27,
-   "dtf_nm": 2521.2,
-   "km24": 68.2,
-   "rankYB": 22,
-   "lat": 27.3791,
-   "lon": -17.5278
+   "dtf_nm": 2520.0,
+   "km24": 70.5,
+   "rankYB": 21,
+   "lat": 27.3536,
+   "lon": -17.5488
   },
   {
    "name": "Norwegian Team India",
    "cls": "Fours",
    "ybId": 25,
    "isTeam": true,
-   "dtf_nm": 2513.2,
-   "km24": 83.0,
-   "rankYB": 12,
-   "lat": 27.6194,
-   "lon": -17.7021
+   "dtf_nm": 2512.3,
+   "km24": 84.7,
+   "rankYB": 13,
+   "lat": 27.6166,
+   "lon": -17.7191
   },
   {
    "name": "Oardinary Crew",
    "cls": "Fours",
    "ybId": 24,
-   "dtf_nm": 2511.4,
-   "km24": 86.4,
+   "dtf_nm": 2509.2,
+   "km24": 90.4,
    "rankYB": 7,
-   "lat": 27.2663,
-   "lon": -17.702
+   "lat": 27.2287,
+   "lon": -17.7391
   },
   {
    "name": "Oxford Data Plan Through The Blue",
    "cls": "Fours",
    "ybId": 20,
-   "dtf_nm": 2519.3,
-   "km24": 71.9,
+   "dtf_nm": 2516.9,
+   "km24": 76.2,
    "rankYB": 17,
-   "lat": 27.1682,
-   "lon": -17.5456
+   "lat": 27.1338,
+   "lon": -17.5869
   },
   {
    "name": "Remiges V",
    "cls": "Fours",
    "ybId": 38,
-   "dtf_nm": 2511.9,
-   "km24": 85.5,
-   "rankYB": 9,
-   "lat": 27.5937,
-   "lon": -17.7244
+   "dtf_nm": 2509.9,
+   "km24": 89.2,
+   "rankYB": 8,
+   "lat": 27.5793,
+   "lon": -17.7603
   },
   {
    "name": "Rogue Wave",
    "cls": "Fours",
    "ybId": 34,
-   "dtf_nm": 2507.8,
-   "km24": 93.1,
+   "dtf_nm": 2505.3,
+   "km24": 97.7,
    "rankYB": 2,
-   "lat": 27.438,
-   "lon": -17.7865
+   "lat": 27.4085,
+   "lon": -17.8305
   },
   {
    "name": "Row for Police Veterans",
@@ -194,274 +194,274 @@
    "ybId": 26,
    "dtf_nm": 2521.5,
    "km24": 67.8,
-   "rankYB": 23,
-   "lat": 27.6105,
-   "lon": -17.5454
+   "rankYB": 25,
+   "lat": 27.5763,
+   "lon": -17.5422
   },
   {
    "name": "Row4Tomorrow",
    "cls": "Fours",
    "ybId": 35,
-   "dtf_nm": 2511.9,
-   "km24": 85.5,
-   "rankYB": 8,
-   "lat": 27.4947,
-   "lon": -17.7147
+   "dtf_nm": 2510.3,
+   "km24": 88.5,
+   "rankYB": 10,
+   "lat": 27.4599,
+   "lon": -17.7414
   },
   {
    "name": "The Racing Mos",
    "cls": "Fours",
    "ybId": 33,
-   "dtf_nm": 2513.5,
-   "km24": 82.5,
-   "rankYB": 13,
-   "lat": 27.3394,
-   "lon": -17.6696
+   "dtf_nm": 2511.2,
+   "km24": 86.8,
+   "rankYB": 12,
+   "lat": 27.3118,
+   "lon": -17.7105
   },
   {
    "name": "The Seabirds",
    "cls": "Fours",
    "ybId": 31,
-   "dtf_nm": 2519.7,
-   "km24": 71.0,
+   "dtf_nm": 2518.0,
+   "km24": 74.1,
    "rankYB": 19,
-   "lat": 27.4351,
-   "lon": -17.561
+   "lat": 27.4069,
+   "lon": -17.5903
   },
   {
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "dtf_nm": 2524.4,
-   "km24": 62.4,
+   "dtf_nm": 2523.4,
+   "km24": 64.2,
    "rankYB": 28,
-   "lat": 27.6229,
-   "lon": -17.4918
+   "lat": 27.5946,
+   "lon": -17.5075
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "dtf_nm": 2524.6,
-   "km24": 61.9,
+   "dtf_nm": 2523.8,
+   "km24": 63.4,
    "rankYB": 30,
-   "lat": 27.6209,
-   "lon": -17.4868
+   "lat": 27.5978,
+   "lon": -17.4992
   },
   {
    "name": "Beyond the Blue",
    "cls": "Pairs",
    "ybId": 9,
-   "dtf_nm": 2525.7,
-   "km24": 60.0,
+   "dtf_nm": 2525.4,
+   "km24": 60.6,
    "rankYB": 32,
-   "lat": 27.4978,
-   "lon": -17.4551
+   "lat": 27.4817,
+   "lon": -17.4595
   },
   {
    "name": "Claverdon Lions",
    "cls": "Pairs",
    "ybId": 11,
-   "dtf_nm": 2520.2,
-   "km24": 70.0,
+   "dtf_nm": 2519.3,
+   "km24": 71.8,
    "rankYB": 20,
-   "lat": 27.4962,
-   "lon": -17.5573
+   "lat": 27.4836,
+   "lon": -17.574
   },
   {
    "name": "One Row Live It",
    "cls": "Pairs",
    "ybId": 12,
-   "dtf_nm": 2525.5,
-   "km24": 60.3,
+   "dtf_nm": 2524.3,
+   "km24": 62.6,
    "rankYB": 31,
-   "lat": 27.6794,
-   "lon": -17.4765
+   "lat": 27.6531,
+   "lon": -17.4968
   },
   {
    "name": "The Daisy Voyage",
    "cls": "Pairs",
    "ybId": 13,
-   "dtf_nm": 2512.1,
-   "km24": 85.1,
-   "rankYB": 10,
-   "lat": 27.458,
-   "lon": -17.7066
+   "dtf_nm": 2510.1,
+   "km24": 88.9,
+   "rankYB": 9,
+   "lat": 27.4204,
+   "lon": -17.7419
   },
   {
    "name": "The Entrepreneur Ship",
    "cls": "Pairs",
    "ybId": 10,
-   "dtf_nm": 2522.4,
-   "km24": 66.0,
-   "rankYB": 25,
-   "lat": 27.613,
-   "lon": -17.5273
+   "dtf_nm": 2521.3,
+   "km24": 68.0,
+   "rankYB": 24,
+   "lat": 27.5741,
+   "lon": -17.5444
   },
   {
    "name": "The Exploring Duo",
    "cls": "Pairs",
    "ybId": 8,
-   "dtf_nm": 2530.5,
-   "km24": 51.0,
+   "dtf_nm": 2530.1,
+   "km24": 51.8,
    "rankYB": 35,
-   "lat": 27.6775,
-   "lon": -17.3813
+   "lat": 27.6596,
+   "lon": -17.3876
   },
   {
    "name": "gROW",
    "cls": "Pairs",
    "ybId": 7,
-   "dtf_nm": 2521.5,
-   "km24": 67.7,
-   "rankYB": 24,
-   "lat": 27.5224,
-   "lon": -17.5363
+   "dtf_nm": 2520.5,
+   "km24": 69.5,
+   "rankYB": 22,
+   "lat": 27.4943,
+   "lon": -17.5515
   },
   {
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2542.5,
-   "km24": 28.8,
+   "dtf_nm": 2542.7,
+   "km24": 28.5,
    "rankYB": 40,
-   "lat": 27.8378,
-   "lon": -17.2403
+   "lat": 27.8375,
+   "lon": -17.2364
   },
   {
    "name": "Firefly",
    "cls": "Solo",
    "ybId": 2,
-   "dtf_nm": 2533.4,
-   "km24": 45.7,
-   "rankYB": 38,
-   "lat": 27.6498,
-   "lon": -17.3243
+   "dtf_nm": 2533.7,
+   "km24": 45.2,
+   "rankYB": 39,
+   "lat": 27.6443,
+   "lon": -17.3182
   },
   {
    "name": "Out of the Ordinary",
    "cls": "Solo",
    "ybId": 3,
-   "dtf_nm": 2532.4,
-   "km24": 47.5,
+   "dtf_nm": 2532.2,
+   "km24": 47.8,
    "rankYB": 37,
-   "lat": 27.6233,
-   "lon": -17.3399
+   "lat": 27.6103,
+   "lon": -17.3423
   },
   {
    "name": "Renate Solo",
    "cls": "Solo",
    "ybId": 1,
-   "dtf_nm": 2530.9,
-   "km24": 50.2,
+   "dtf_nm": 2530.4,
+   "km24": 51.2,
    "rankYB": 36,
-   "lat": 27.5837,
-   "lon": -17.364
+   "lat": 27.5631,
+   "lon": -17.3719
   },
   {
    "name": "Talia",
    "cls": "Solo",
    "ybId": 6,
-   "dtf_nm": 2533.5,
-   "km24": 45.4,
-   "rankYB": 39,
-   "lat": 27.7662,
-   "lon": -17.4046
+   "dtf_nm": 2533.4,
+   "km24": 45.7,
+   "rankYB": 38,
+   "lat": 27.7613,
+   "lon": -17.4097
   },
   {
    "name": "The Jolly Roger",
    "cls": "Solo",
    "ybId": 5,
-   "dtf_nm": 2529.4,
-   "km24": 53.1,
+   "dtf_nm": 2529.0,
+   "km24": 53.8,
    "rankYB": 33,
-   "lat": 27.663,
-   "lon": -17.4014
+   "lat": 27.6452,
+   "lon": -17.4063
   },
   {
    "name": "Blue Star Rowing",
    "cls": "Trios",
    "ybId": 22,
-   "dtf_nm": 2514.8,
-   "km24": 80.1,
+   "dtf_nm": 2512.5,
+   "km24": 84.4,
    "rankYB": 15,
-   "lat": 27.3084,
-   "lon": -17.6421
+   "lat": 27.2871,
+   "lon": -17.684
   },
   {
    "name": "Coastal Commanders",
    "cls": "Trios",
    "ybId": 15,
-   "dtf_nm": 2519.6,
-   "km24": 71.3,
+   "dtf_nm": 2517.7,
+   "km24": 74.7,
    "rankYB": 18,
-   "lat": 27.381,
-   "lon": -17.5594
+   "lat": 27.3452,
+   "lon": -17.5906
   },
   {
    "name": "Grannies on Waves",
    "cls": "Trios",
    "ybId": 19,
-   "dtf_nm": 2530.1,
-   "km24": 51.8,
+   "dtf_nm": 2529.6,
+   "km24": 52.7,
    "rankYB": 34,
-   "lat": 27.669,
-   "lon": -17.3881
+   "lat": 27.652,
+   "lon": -17.3961
   },
   {
    "name": "Just Row With It",
    "cls": "Trios",
    "ybId": 14,
-   "dtf_nm": 2523.3,
-   "km24": 64.4,
+   "dtf_nm": 2522.9,
+   "km24": 65.2,
    "rankYB": 27,
-   "lat": 27.6305,
-   "lon": -17.5132
+   "lat": 27.6196,
+   "lon": -17.5199
   },
   {
    "name": "Saltire Tides",
    "cls": "Trios",
    "ybId": 17,
-   "dtf_nm": 2524.6,
-   "km24": 62.0,
+   "dtf_nm": 2523.5,
+   "km24": 64.0,
    "rankYB": 29,
-   "lat": 27.6187,
-   "lon": -17.4879
+   "lat": 27.5926,
+   "lon": -17.5054
   },
   {
    "name": "Team Spirit",
    "cls": "Trios",
    "ybId": 23,
-   "dtf_nm": 2522.8,
-   "km24": 65.3,
+   "dtf_nm": 2522.6,
+   "km24": 65.6,
    "rankYB": 26,
-   "lat": 27.4889,
-   "lon": -17.5086
+   "lat": 27.4853,
+   "lon": -17.5111
   },
   {
    "name": "Trasna na dTonnta",
    "cls": "Trios",
    "ybId": 16,
-   "dtf_nm": 2508.0,
-   "km24": 92.6,
+   "dtf_nm": 2505.5,
+   "km24": 97.4,
    "rankYB": 3,
-   "lat": 27.4773,
-   "lon": -17.7856
+   "lat": 27.4386,
+   "lon": -17.8299
   },
   {
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "dtf_nm": 2521.1,
-   "km24": 68.5,
-   "rankYB": 21,
-   "lat": 27.5005,
-   "lon": -17.5422
+   "dtf_nm": 2521.0,
+   "km24": 68.6,
+   "rankYB": 23,
+   "lat": 27.4985,
+   "lon": -17.5434
   }
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4708.7,
+  "courseKm": 4709.1,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -583,10 +583,10 @@
   "fetched": "2026-12-17T03:47:38Z"
  },
  "team": {
-  "dtf_nm": 2513.2,
-  "km24": 83.0,
-  "rank": 12,
-  "fetched": "2026-12-17T03:47:36Z"
+  "dtf_nm": 2512.3,
+  "km24": 84.7,
+  "rank": 13,
+  "fetched": "2026-12-17T04:53:21Z"
  },
  "positions": [
   {
@@ -2237,6 +2237,30 @@
    "t": "2026-12-17T03:45:00Z",
    "lat": 27.6194,
    "lon": -17.7021,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T04:00:00Z",
+   "lat": 27.6192,
+   "lon": -17.7065,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T04:15:00Z",
+   "lat": 27.618,
+   "lon": -17.7104,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T04:30:00Z",
+   "lat": 27.6174,
+   "lon": -17.7147,
+   "source": "YB Tracking"
+  },
+  {
+   "t": "2026-12-17T04:45:00Z",
+   "lat": 27.6166,
+   "lon": -17.7191,
    "source": "YB Tracking"
   }
  ]
