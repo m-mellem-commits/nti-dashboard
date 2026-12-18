@@ -2,14 +2,14 @@
  "weather": {
   "lat": 26.609,
   "lon": -19.124,
-  "fetched": "2026-12-18T20:43:52Z",
+  "fetched": "2026-12-18T21:42:48Z",
   "current": {
    "temp": 21.7,
-   "wind": 5.14,
-   "gust": 6.9,
-   "windDir": 37,
+   "wind": 5.52,
+   "gust": 7.5,
+   "windDir": 45,
    "code": 1,
-   "cloud": 48,
+   "cloud": 16,
    "wave": 2.24,
    "swell": 2.08
   },
@@ -17,37 +17,37 @@
    {
     "date": "2026-12-18",
     "code": 3,
-    "tmax": 21.8,
+    "tmax": 22.0,
     "tmin": 21.1,
     "windMax": 9.94,
-    "windDir": 34,
+    "windDir": 35,
     "waveMax": 2.74
    },
    {
     "date": "2026-12-19",
     "code": 3,
-    "tmax": 22.4,
-    "tmin": 21.5,
-    "windMax": 6.03,
-    "windDir": 49,
+    "tmax": 22.3,
+    "tmin": 21.6,
+    "windMax": 6.44,
+    "windDir": 51,
     "waveMax": 2.38
    },
    {
     "date": "2026-12-20",
-    "code": 2,
-    "tmax": 22.4,
-    "tmin": 21.6,
-    "windMax": 9.88,
-    "windDir": 66,
+    "code": 3,
+    "tmax": 22.3,
+    "tmin": 21.5,
+    "windMax": 9.77,
+    "windDir": 64,
     "waveMax": 3.54
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.1,
-    "tmin": 21.4,
-    "windMax": 9.56,
-    "windDir": 66,
+    "tmax": 22.4,
+    "tmin": 21.5,
+    "windMax": 9.77,
+    "windDir": 64,
     "waveMax": 3.6
    }
   ],
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 26.6°N 19.1°W",
   "location_hi": "अटलांटिक के बीच, 26.6°N 19.1°W"
  },
- "updated": "2026-12-18T20:43:52Z",
+ "updated": "2026-12-18T21:42:48Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2515.8,
-   "km24": 31.9,
+   "dtf_nm": 2515.0,
+   "km24": 31.2,
    "rankYB": 40,
-   "lat": 27.3538,
-   "lon": -17.6283
+   "lat": 27.3305,
+   "lon": -17.6399
   },
   {
    "name": "Firefly",
@@ -461,7 +461,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4659.2,
+  "courseKm": 4657.8,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -586,7 +586,7 @@
   "dtf_nm": 2432.4,
   "km24": 92.8,
   "rank": 17,
-  "fetched": "2026-12-18T20:43:51Z"
+  "fetched": "2026-12-18T21:42:46Z"
  },
  "positions": [
   {
