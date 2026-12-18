@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:55:00Z",
+ "updated": "2026-12-18T10:56:11Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,70 +290,78 @@
   }
  ],
  "weather": {
-  "location": "Sørvest for Kanariøyene, 27,5°N 17,9°V",
-  "location_en": "Southwest of the Canary Islands, 27.5°N 17.9°W",
-  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 27.5°N 17.9°W",
-  "lat": 27.534,
-  "lon": -17.865,
-  "fetched": "2026-12-17T12:41:42Z",
+  "location": "Sørvest for Kanariøyene, 26,9°N 18,6°V",
+  "location_en": "Southwest of the Canary Islands, 26.9°N 18.6°W",
+  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.9°N 18.6°W",
+  "lat": 26.9059,
+  "lon": -18.6212,
+  "fetched": "2026-12-18T10:56:11Z",
   "current": {
-   "temp": 21.0,
-   "wind": 9.95,
-   "gust": 14.1,
-   "windDir": 15,
+   "temp": 21.5,
+   "wind": 5.78,
+   "gust": 7.9,
+   "windDir": 53,
    "code": 1,
-   "cloud": 20,
-   "wave": 1.86,
-   "swell": 1.58
+   "cloud": 34,
+   "wave": 2.42,
+   "swell": 2.26
   },
   "daily": [
    {
-    "date": "2026-12-17",
-    "code": 3,
-    "tmax": 21.2,
-    "tmin": 20.0,
-    "windMax": 11.87,
-    "windDir": 17,
-    "waveMax": 2.12
-   },
-   {
     "date": "2026-12-18",
-    "code": 2,
-    "tmax": 21.2,
-    "tmin": 20.2,
-    "windMax": 11.33,
-    "windDir": 22,
-    "waveMax": 2.1
+    "code": 80,
+    "tmax": 21.9,
+    "tmin": 20.3,
+    "windMax": 7.29,
+    "windDir": 37,
+    "waveMax": 2.64
    },
    {
     "date": "2026-12-19",
-    "code": 80,
-    "tmax": 21.6,
-    "tmin": 20.5,
-    "windMax": 9.3,
-    "windDir": 27,
-    "waveMax": 1.68
+    "code": 2,
+    "tmax": 22.4,
+    "tmin": 21.5,
+    "windMax": 5.33,
+    "windDir": 49,
+    "waveMax": 2.4
    },
    {
     "date": "2026-12-20",
-    "code": 3,
-    "tmax": 21.8,
-    "tmin": 20.9,
-    "windMax": 8.95,
-    "windDir": 34,
-    "waveMax": 2.66
+    "code": 2,
+    "tmax": 22.4,
+    "tmin": 21.3,
+    "windMax": 10.1,
+    "windDir": 67,
+    "waveMax": 3.64
+   },
+   {
+    "date": "2026-12-21",
+    "code": 2,
+    "tmax": 22.2,
+    "tmin": 21.3,
+    "windMax": 8.77,
+    "windDir": 60,
+    "waveMax": 3.68
    }
   ]
  },
  "news": {
   "organizer": [
    {
-    "date": "2026-12-17",
-    "text": "Dag 2: arrangøren melder at Atlantic Rowmance leder med 2474 nautiske mil igjen, at feltet til sammen har rodd 2554 nautiske mil, og at alle 40 lagene fortsatt er på havet.",
-    "text_en": "Day 2: the organiser reports that Atlantic Rowmance lead with 2,474 nautical miles to go, the fleet has rowed 2,554 nautical miles in total, and all 40 crews are still at sea.",
-    "text_hi": "दूसरा दिन: आयोजक के अनुसार Atlantic Rowmance 2,474 समुद्री मील शेष रहते हुए आगे है, पूरे बेड़े ने कुल 2,554 समुद्री मील की दूरी तय की है, और सभी 40 टीमें अभी समुद्र में हैं।",
+    "date": "2026-12-18",
+    "text": "Dag 3: arrangøren melder at Atlantic Rowmance leder med 2423 nautiske mil igjen, at Oardinary Crew var raskest siste døgn (65 nm), at Oxford Data Plan Through The Blue har klatret 10 plasser, og at alle 40 lagene fortsatt er på havet.",
+    "text_en": "Day 3: the organiser reports that Atlantic Rowmance lead with 2,423 nautical miles to go, Oardinary Crew were fastest over the last 24 hours (65 nm), Oxford Data Plan Through The Blue have climbed 10 places, and all 40 crews are still at sea.",
+    "text_hi": "तीसरा दिन: आयोजक के अनुसार Atlantic Rowmance 2,423 समुद्री मील शेष रहते हुए आगे है, पिछले 24 घंटों में Oardinary Crew सबसे तेज़ रही (65 समुद्री मील), Oxford Data Plan Through The Blue ने 10 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
+   },
+   {
+    "date": "2026-12-17",
+    "text": "Arrangøren minner om at 40 lag med 121 roere fra 18 nasjoner nå er på vei mot Antigua, og at alle båtene kan følges på live-siden.",
+    "text_en": "The organiser notes that 40 crews with 121 rowers from 18 nations are now heading for Antigua, and every boat can be followed on the live page.",
+    "text_hi": "आयोजक बताते हैं कि 18 देशों के 121 रोअर वाली 40 टीमें अब एंटीगुआ की ओर बढ़ रही हैं, और हर नाव को लाइव पेज पर फ़ॉलो किया जा सकता है।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/DhDvtHfIz2Q/",
+    "source": "Instagram @worlds.toughest.row"
    },
    {
     "date": "2026-12-16",
@@ -418,14 +426,6 @@
     "text": "Arrangøren minner om 121 roere, 40 lag og 18 nasjoner klare på La Gomera – starttidspunktet er fortsatt ikke bekreftet.",
     "text_en": "The organiser highlights 121 rowers, 40 teams and 18 nations ready on La Gomera – the start time is still to be confirmed.",
     "text_hi": "आयोजक बताते हैं कि ला गोमेरा पर 121 रोअर, 40 टीमें और 18 देश तैयार हैं – शुरुआत का समय अभी तय नहीं है।"
-   },
-   {
-    "date": "2026-12-09",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/Dgwl9yRow7u/",
-    "source": "Instagram @worlds.toughest.row",
-    "text": "Offisielt: starten torsdag 10.12. kl. 11.10 UTC er utsatt – forholdene ved La Gomera er fine, men varslet vind og sjø lenger ute fredag og lørdag bekymrer arrangøren.",
-    "text_en": "Official: the start on Thursday 10 Dec at 11:10 UTC is postponed – conditions at La Gomera are fine, but the forecast wind and seas further offshore on Friday and Saturday concern the organiser.",
-    "text_hi": "आधिकारिक: गुरुवार 10 दिसंबर 11:10 UTC की शुरुआत टाल दी गई है – ला गोमेरा के पास हालात ठीक हैं, लेकिन शुक्रवार और शनिवार को समुद्र में आगे हवा और लहरों का पूर्वानुमान आयोजक के लिए चिंता का विषय है।"
    }
   ],
   "team": [
@@ -513,6 +513,14 @@
   "sponsor": [
    {
     "date": "2026-12-17",
+    "text": "MSO Studio forteller at de har levert T-skjorter, capser, vester og Devold-jakker med lagets merke – også til familiene som heier fra land – og følger hvert åretak.",
+    "text_en": "MSO Studio says it supplied T-shirts, caps, vests and Devold jackets with the team's logo – also for the families cheering from shore – and will follow every stroke.",
+    "text_hi": "MSO Studio ने बताया कि उसने टीम के लोगो वाली टी-शर्ट, कैप, वेस्ट और Devold जैकेट दी हैं – किनारे से हौसला बढ़ा रहे परिवारों को भी – और वह हर स्ट्रोक पर नज़र रखेगा।",
+    "url": "https://www.instagram.com/mso_studio_as/p/DhD5yDMkUI6/",
+    "source": "Instagram @mso_studio_as"
+   },
+   {
+    "date": "2026-12-17",
     "text": "Delphi melder at «Delphi-båten» har kastet loss, og heier på laget som går for ny norsk rekord.",
     "text_en": "Delphi reports that the «Delphi boat» has set off and cheers on the team going for a new Norwegian record.",
     "text_hi": "Delphi बताता है कि «Delphi नाव» रवाना हो गई है और नया नॉर्वेजियन रिकॉर्ड बनाने निकली टीम का हौसला बढ़ाता है।",
@@ -582,14 +590,6 @@
     "text_hi": "Finansavisen और Delphi की प्रायोजित सामग्री: उस नाव के अंदर की एक झलक जिसमें NTI के नाविक एक महीने से ज़्यादा रहेंगे, और चप्पू चलाने की एक कोशिश।",
     "url": "https://www.instagram.com/finansavisen/reel/DguxGpgFqIE/",
     "source": "Instagram @finansavisen (samarbeid med @delphi_fondene)"
-   },
-   {
-    "date": "2026-12-08",
-    "text": "Sponsoren Energima Gruppen heier på laget før startskuddet og er stolt sponsor av Norwegian Team India.",
-    "text_en": "Sponsor Energima Gruppen cheers the team on ahead of the start and is a proud sponsor of Norwegian Team India.",
-    "text_hi": "प्रायोजक Energima Gruppen शुरुआत से पहले टीम का हौसला बढ़ा रहा है और Norwegian Team India का गर्वित प्रायोजक है।",
-    "url": "https://www.instagram.com/energimagruppen/p/DgrsAbsjcJB/",
-    "source": "Instagram @energimagruppen"
    }
   ]
  },
@@ -603,8 +603,8 @@
   "date": "2026-12-17",
   "type": "reel",
   "caption": "Day 2 of rowing The Atlantic Ocean🌊",
-  "likes": 12,
-  "comments": 0,
+  "likes": 239,
+  "comments": 14,
   "image": "posts/DhDhOSIIosu.jpg"
  },
  "notes_en": [
