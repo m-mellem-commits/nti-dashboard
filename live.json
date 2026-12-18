@@ -2,16 +2,16 @@
  "weather": {
   "lat": 26.906,
   "lon": -18.621,
-  "fetched": "2026-12-18T09:53:18Z",
+  "fetched": "2026-12-18T10:51:02Z",
   "current": {
    "temp": 21.5,
-   "wind": 5.09,
-   "gust": 7.0,
-   "windDir": 47,
-   "code": 2,
-   "cloud": 54,
-   "wave": 2.44,
-   "swell": 2.28
+   "wind": 5.78,
+   "gust": 7.9,
+   "windDir": 53,
+   "code": 1,
+   "cloud": 34,
+   "wave": 2.42,
+   "swell": 2.26
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 26.9°N 18.6°W",
   "location_hi": "अटलांटिक के बीच, 26.9°N 18.6°W"
  },
- "updated": "2026-12-18T09:53:19Z",
+ "updated": "2026-12-18T10:51:02Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -232,21 +232,21 @@
    "name": "United4Hope",
    "cls": "Fours",
    "ybId": 40,
-   "dtf_nm": 2496.4,
-   "km24": 42.1,
-   "rankYB": 35,
-   "lat": 27.1757,
-   "lon": -17.9757
+   "dtf_nm": 2494.4,
+   "km24": 42.0,
+   "rankYB": 32,
+   "lat": 27.1571,
+   "lon": -18.0114
   },
   {
    "name": "You Row Girl",
    "cls": "Fours",
    "ybId": 29,
-   "dtf_nm": 2501.7,
-   "km24": 36.1,
+   "dtf_nm": 2499.8,
+   "km24": 37.8,
    "rankYB": 37,
-   "lat": 26.9809,
-   "lon": -17.8585
+   "lat": 26.9625,
+   "lon": -17.8919
   },
   {
    "name": "Beyond the Blue",
@@ -304,7 +304,7 @@
    "ybId": 8,
    "dtf_nm": 2494.7,
    "km24": 61.1,
-   "rankYB": 32,
+   "rankYB": 33,
    "lat": 26.6624,
    "lon": -17.9622
   },
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2524.1,
+   "dtf_nm": 2523.2,
    "km24": 31.0,
    "rankYB": 40,
    "lat": 27.534,
-   "lon": -17.4891
+   "lon": -17.5057
   },
   {
    "name": "Firefly",
@@ -344,7 +344,7 @@
    "ybId": 3,
    "dtf_nm": 2495.1,
    "km24": 63.7,
-   "rankYB": 33,
+   "rankYB": 34,
    "lat": 26.7204,
    "lon": -17.9594
   },
@@ -354,7 +354,7 @@
    "ybId": 1,
    "dtf_nm": 2495.9,
    "km24": 61.7,
-   "rankYB": 34,
+   "rankYB": 35,
    "lat": 26.7575,
    "lon": -17.9474
   },
@@ -362,21 +362,21 @@
    "name": "Talia",
    "cls": "Solo",
    "ybId": 6,
-   "dtf_nm": 2504.4,
-   "km24": 41.1,
+   "dtf_nm": 2503.0,
+   "km24": 43.2,
    "rankYB": 38,
-   "lat": 27.2646,
-   "lon": -17.8343
+   "lat": 27.2626,
+   "lon": -17.8601
   },
   {
    "name": "The Jolly Roger",
    "cls": "Solo",
    "ybId": 5,
-   "dtf_nm": 2482.0,
-   "km24": 78.5,
-   "rankYB": 31,
-   "lat": 27.12,
-   "lon": -18.2417
+   "dtf_nm": 2480.6,
+   "km24": 77.7,
+   "rankYB": 30,
+   "lat": 27.1174,
+   "lon": -18.267
   },
   {
    "name": "Blue Star Rowing",
@@ -434,7 +434,7 @@
    "ybId": 23,
    "dtf_nm": 2481.7,
    "km24": 66.9,
-   "rankYB": 30,
+   "rankYB": 31,
    "lat": 26.6576,
    "lon": -18.2058
   },
@@ -461,7 +461,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4674.6,
+  "courseKm": 4672.9,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -546,11 +546,11 @@
     "file": "gallery/vs3stHM.jpg"
    },
    {
-    "id": "9CdHthW",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-9CdHthW/0/Mq3S685J7VWTVKFj3PMtJwjfLRDFRg42xSgJQh7gF/XL/Worlds_Toughest_Row_2123-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-9CdHthW/0/NPN6nLwCggSfbG22VXw6TdzCzNdgGkrPmTCQCcqTx/X3/Worlds_Toughest_Row_2123-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 2",
-    "file": "gallery/9CdHthW.jpg"
+    "id": "3XC3DXQ",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-3XC3DXQ/0/MS3VxHBRjXCh8DXqTTWvVGgd486RJfVKn9r6pFRVW/XL/Worlds_Toughest_Row_11898-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-3XC3DXQ/0/KdDbKQP63zvSsnfFZw74qpHdQ5hZ5gvQRJf2nrDHJ/X3/Worlds_Toughest_Row_11898-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 1",
+    "file": "gallery/3XC3DXQ.jpg"
    }
   ],
   "videos": [],
@@ -580,13 +580,13 @@
    "file": "gallery/team-official.webp",
    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-worlds_toughest_row_atlantic_2026_official_team_photos4e3a9793.webp"
   },
-  "fetched": "2026-12-18T09:53:17Z"
+  "fetched": "2026-12-18T10:51:02Z"
  },
  "team": {
   "dtf_nm": 2460.7,
   "km24": 88.0,
   "rank": 19,
-  "fetched": "2026-12-18T09:53:15Z"
+  "fetched": "2026-12-18T10:51:00Z"
  },
  "positions": [
   {
