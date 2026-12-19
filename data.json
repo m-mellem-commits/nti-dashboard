@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:30:00Z",
+ "updated": "2026-12-19T12:17:41Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,68 +290,68 @@
   }
  ],
  "weather": {
-  "location": "Sørvest for Kanariøyene, 26,7°N 18,9°V",
-  "location_en": "Southwest of the Canary Islands, 26.7°N 18.9°W",
-  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.7°N 18.9°W",
-  "lat": 26.6936,
-  "lon": -18.9418,
-  "fetched": "2026-12-18T20:41:16Z",
+  "location": "Sørvest for Kanariøyene, 26,5°N 19,5°V",
+  "location_en": "Southwest of the Canary Islands, 26.5°N 19.5°W",
+  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.5°N 19.5°W",
+  "lat": 26.4545,
+  "lon": -19.5056,
+  "fetched": "2026-12-19T12:17:41Z",
   "current": {
-   "temp": 21.8,
-   "wind": 4.86,
-   "gust": 6.7,
-   "windDir": 37,
-   "code": 1,
-   "cloud": 19,
-   "wave": 2.2,
-   "swell": 2.06
+   "temp": 21.5,
+   "wind": 5.38,
+   "gust": 7.3,
+   "windDir": 55,
+   "code": 0,
+   "cloud": 23,
+   "wave": 2.4,
+   "swell": 2.32
   },
   "daily": [
    {
-    "date": "2026-12-18",
-    "code": 2,
-    "tmax": 21.8,
-    "tmin": 21.2,
-    "windMax": 10.12,
-    "windDir": 36,
-    "waveMax": 2.68
-   },
-   {
     "date": "2026-12-19",
-    "code": 3,
-    "tmax": 22.5,
-    "tmin": 21.5,
-    "windMax": 6.17,
-    "windDir": 49,
-    "waveMax": 2.34
+    "code": 2,
+    "tmax": 22.1,
+    "tmin": 21.3,
+    "windMax": 6.65,
+    "windDir": 51,
+    "waveMax": 2.42
    },
    {
     "date": "2026-12-20",
-    "code": 2,
-    "tmax": 22.2,
+    "code": 3,
+    "tmax": 22.3,
     "tmin": 21.6,
-    "windMax": 10,
+    "windMax": 10.12,
     "windDir": 66,
-    "waveMax": 3.5
+    "waveMax": 3.52
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 21.9,
-    "tmin": 21.4,
-    "windMax": 9.63,
-    "windDir": 64,
-    "waveMax": 3.56
+    "tmax": 22.3,
+    "tmin": 21.5,
+    "windMax": 9.9,
+    "windDir": 67,
+    "waveMax": 3.7
+   },
+   {
+    "date": "2026-12-22",
+    "code": 3,
+    "tmax": 22,
+    "tmin": 21.2,
+    "windMax": 9.75,
+    "windDir": 66,
+    "waveMax": 3.18
    }
   ]
  },
  "news": {
   "organizer": [
    {
-    "date": "2026-12-18",
-    "text": "Dag 3: arrangøren melder at Atlantic Rowmance leder med 2381 nautiske mil igjen og også var raskest siste døgn (73 nm), at Blue Star Rowing har klatret 8 plasser, og at alle 40 lagene fortsatt er på havet.",
-    "text_en": "Day 3: the organiser reports that Atlantic Rowmance lead with 2,381 nautical miles to go and were also fastest over the last 24 hours (73 nm), Blue Star Rowing have climbed 8 places, and all 40 crews are still at sea.",
-    "text_hi": "तीसरा दिन: आयोजक के अनुसार Atlantic Rowmance 2,381 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में भी सबसे तेज़ रही (73 समुद्री मील), Blue Star Rowing ने 8 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
+    "date": "2026-12-19",
+    "text": "Dag 4: arrangøren melder at Atlantic Rowmance leder med 2321 nautiske mil igjen og var raskest siste døgn (87 nm), at The Seabirds har klatret 4 plasser, og at alle 40 lagene fortsatt er på havet.",
+    "text_en": "Day 4: the organiser reports that Atlantic Rowmance lead with 2,321 nautical miles to go and were fastest over the last 24 hours (87 nm), The Seabirds have climbed 4 places, and all 40 crews are still at sea.",
+    "text_hi": "चौथा दिन: आयोजक के अनुसार Atlantic Rowmance 2,321 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में सबसे तेज़ रही (87 समुद्री मील), The Seabirds ने 4 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-19",
+    "text": "Laget er endelig ute av sidevinden og gjør god fart sørvestover, forteller kaptein Rakesh i en oppdatering fra havet.",
+    "text_en": "The crew is finally out of the crosswind and making good progress southwest, captain Rakesh reports from the ocean.",
+    "text_hi": "टीम आख़िरकार तिरछी हवा से बाहर निकल आई है और दक्षिण-पश्चिम की ओर अच्छी प्रगति कर रही है, कप्तान Rakesh समुद्र से बताते हैं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIIURRI8rt/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-18",
     "text": "Dag 3 på Atlanteren: en bølge slår over roeren midt i takten, og Oddbjørn gjør seg klar til å gå av nattskiftet – rundt dem er det bare hav.",
     "text_en": "Day 3 on the Atlantic: a wave crashes over the rower mid-stroke as Oddbjørn gets ready to finish the night shift – nothing but ocean around them.",
@@ -499,14 +507,6 @@
     "text_en": "The team explains that the boat is self-righting with two air chambers and rolls back upright by itself if it capsizes.",
     "text_hi": "टीम बताती है कि नाव में दो हवा के कक्ष हैं और पलटने पर वह अपने आप सीधी हो जाती है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9ycUsIWSO/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Været er utfordring nummer én, men søvn er det laget snakker mest om før kryssingen.",
-    "text_en": "Weather is challenge number one, but sleep is what the team talks about most before the crossing.",
-    "text_hi": "मौसम सबसे बड़ी चुनौती है, लेकिन पार करने से पहले टीम सबसे ज़्यादा नींद की बात करती है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8jva_Ihcn/",
     "source": "Instagram @worlds_toughest_row_nti"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG-JRRMTPX/",
-  "date": "2026-12-18",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIIURRI8rt/",
+  "date": "2026-12-19",
   "type": "reel",
-  "caption": "Day 3 of rowing the Atlantic 🌊",
-  "likes": 35,
-  "comments": 0,
-  "image": "posts/DhG-JRRMTPX.jpg"
+  "caption": "The crew is finally clear of the crosswind and making good progress southwest💪",
+  "likes": 24,
+  "comments": 1,
+  "image": "posts/DhIIURRI8rt.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
