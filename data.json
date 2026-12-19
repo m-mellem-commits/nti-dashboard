@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:41:21Z",
+ "updated": "2026-12-19T22:41:26Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.0°N 20.2°W",
   "lat": 26.0207,
   "lon": -20.1764,
-  "fetched": "2026-12-19T20:41:21Z",
+  "fetched": "2026-12-19T22:41:26Z",
   "current": {
-   "temp": 22.4,
-   "wind": 6.72,
-   "gust": 9,
+   "temp": 22.3,
+   "wind": 7.22,
+   "gust": 9.6,
    "windDir": 53,
    "code": 2,
-   "cloud": 39,
-   "wave": 2.22,
-   "swell": 2.04
+   "cloud": 69,
+   "wave": 2.16,
+   "swell": 1.98
   },
   "daily": [
    {
     "date": "2026-12-19",
     "code": 3,
-    "tmax": 22.5,
+    "tmax": 22.4,
     "tmin": 21.5,
-    "windMax": 7.62,
+    "windMax": 7.24,
     "windDir": 59,
     "waveMax": 2.4
    },
    {
     "date": "2026-12-20",
     "code": 3,
-    "tmax": 22.6,
-    "tmin": 21.6,
-    "windMax": 9.62,
-    "windDir": 68,
+    "tmax": 22.5,
+    "tmin": 21.5,
+    "windMax": 9.53,
+    "windDir": 65,
     "waveMax": 3.24
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.7,
-    "tmin": 21.7,
-    "windMax": 11.04,
-    "windDir": 68,
+    "tmax": 22.5,
+    "tmin": 21.9,
+    "windMax": 10.97,
+    "windDir": 65,
     "waveMax": 3.58
    },
    {
     "date": "2026-12-22",
     "code": 3,
-    "tmax": 22.4,
-    "tmin": 21.5,
-    "windMax": 10.51,
-    "windDir": 65,
+    "tmax": 22.3,
+    "tmin": 21.6,
+    "windMax": 9.36,
+    "windDir": 64,
     "waveMax": 3.12
    }
   ]
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-19",
+    "text": "Kim snur kameraet mot mannskapet på dag 3: etter en tøff start med sjøsyke ror de fortsatt, og humøret om bord er godt.",
+    "text_en": "Kim turns the camera on the crew on Day 3: after a rough start with seasickness they are still rowing, and morale on board is high.",
+    "text_hi": "तीसरे दिन किम ने कैमरा दल की ओर घुमाया: समुद्री बीमारी के साथ कठिन शुरुआत के बाद भी वे नाव खे रहे हैं और नाव पर सबका हौसला बुलंद है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhJPWxvsAYA/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-19",
     "text": "En bølge bryter over siden og skyller over dekk – videoen viser hvordan mannskapet bare fortsetter å ro.",
     "text_en": "A wave breaks over the side and washes across the deck – the video shows the crew simply keep on rowing.",
     "text_hi": "एक लहर नाव के किनारे से टकराकर डेक पर बह जाती है – वीडियो में दिखता है कि दल फिर भी रोइंग जारी रखता है।",
@@ -499,14 +507,6 @@
     "text_en": "Day 1 on the Atlantic: sunrise and final checks in the harbour before 4,800 km to Antigua – the team asks followers to guess how many days it will take.",
     "text_hi": "अटलांटिक पर पहला दिन: एंटीगुआ तक 4,800 किमी से पहले सूर्योदय और बंदरगाह में आख़िरी जाँच – टीम ने फ़ॉलोअर्स से पूछा कि इसमें कितने दिन लगेंगे।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhBBjsCoucy/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "Laget melder at de er i gang: i dag rodde de ut fra La Gomera mot Antigua, og takker alle som har støttet dem.",
-    "text_en": "The team reports they are underway: today they rowed out of La Gomera towards Antigua and thank everyone who has supported them.",
-    "text_hi": "टीम ने बताया कि सफ़र शुरू हो गया है: आज वे ला गोमेरा से एंटीगुआ की ओर रवाना हुए और सभी समर्थकों का धन्यवाद किया।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhA6m7YiFPh/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhI5L-Ko3Jp/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhJPWxvsAYA/",
   "date": "2026-12-19",
   "type": "reel",
-  "caption": "A wave breaks over the side and rushes across the deck.",
-  "likes": 72,
-  "comments": 4,
-  "image": "posts/DhI5L-Ko3Jp.jpg"
+  "caption": "Kim turns the camera to the crew on Day 3😂",
+  "likes": 30,
+  "comments": 0,
+  "image": "posts/DhJPWxvsAYA.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
