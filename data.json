@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:41:41Z",
+ "updated": "2026-12-19T20:41:21Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,57 +290,57 @@
   }
  ],
  "weather": {
-  "location": "Sørvest for Kanariøyene, 26,2°N 20,0°V",
-  "location_en": "Southwest of the Canary Islands, 26.2°N 20.0°W",
-  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.2°N 20.0°W",
-  "lat": 26.1608,
-  "lon": -20.0034,
-  "fetched": "2026-12-19T18:41:41Z",
+  "location": "Sørvest for Kanariøyene, 26,0°N 20,2°V",
+  "location_en": "Southwest of the Canary Islands, 26.0°N 20.2°W",
+  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.0°N 20.2°W",
+  "lat": 26.0207,
+  "lon": -20.1764,
+  "fetched": "2026-12-19T20:41:21Z",
   "current": {
-   "temp": 22.2,
-   "wind": 5.95,
-   "gust": 8.2,
-   "windDir": 49,
+   "temp": 22.4,
+   "wind": 6.72,
+   "gust": 9,
+   "windDir": 53,
    "code": 2,
-   "cloud": 41,
-   "wave": 2.26,
-   "swell": 2.12
+   "cloud": 39,
+   "wave": 2.22,
+   "swell": 2.04
   },
   "daily": [
    {
     "date": "2026-12-19",
     "code": 3,
-    "tmax": 22.4,
+    "tmax": 22.5,
     "tmin": 21.5,
-    "windMax": 7.03,
-    "windDir": 57,
-    "waveMax": 2.38
+    "windMax": 7.62,
+    "windDir": 59,
+    "waveMax": 2.4
    },
    {
     "date": "2026-12-20",
     "code": 3,
     "tmax": 22.6,
-    "tmin": 21.8,
-    "windMax": 9.6,
+    "tmin": 21.6,
+    "windMax": 9.62,
     "windDir": 68,
-    "waveMax": 3.3
+    "waveMax": 3.24
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.6,
-    "tmin": 21.6,
-    "windMax": 10.34,
-    "windDir": 67,
-    "waveMax": 3.6
+    "tmax": 22.7,
+    "tmin": 21.7,
+    "windMax": 11.04,
+    "windDir": 68,
+    "waveMax": 3.58
    },
    {
     "date": "2026-12-22",
     "code": 3,
     "tmax": 22.4,
-    "tmin": 21.6,
-    "windMax": 9.55,
-    "windDir": 66,
+    "tmin": 21.5,
+    "windMax": 10.51,
+    "windDir": 65,
     "waveMax": 3.12
    }
   ]
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-19",
-    "text": "Dag 4: arrangøren melder at Atlantic Rowmance leder med 2307 nautiske mil igjen og var raskest siste døgn (87 nm), at The Racing Mos har klatret 5 plasser, og at alle 40 lagene fortsatt er på havet.",
-    "text_en": "Day 4: the organiser reports that Atlantic Rowmance lead with 2,307 nautical miles to go and were fastest over the last 24 hours (87 nm), The Racing Mos have climbed 5 places, and all 40 crews are still at sea.",
-    "text_hi": "चौथा दिन: आयोजक के अनुसार Atlantic Rowmance 2,307 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में सबसे तेज़ रही (87 समुद्री मील), The Racing Mos ने 5 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
+    "text": "Dag 4: arrangøren melder at Atlantic Rowmance leder med 2294 nautiske mil igjen og var raskest siste døgn (88 nm), at Force Atlantic har klatret 4 plasser, og at alle 40 lagene fortsatt er på havet.",
+    "text_en": "Day 4: the organiser reports that Atlantic Rowmance lead with 2,294 nautical miles to go and were fastest over the last 24 hours (88 nm), Force Atlantic have climbed 4 places, and all 40 crews are still at sea.",
+    "text_hi": "चौथा दिन: आयोजक के अनुसार Atlantic Rowmance 2,294 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में सबसे तेज़ रही (88 समुद्री मील), Force Atlantic ने 4 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,8 +603,8 @@
   "date": "2026-12-19",
   "type": "reel",
   "caption": "A wave breaks over the side and rushes across the deck.",
-  "likes": 19,
-  "comments": 2,
+  "likes": 72,
+  "comments": 4,
   "image": "posts/DhI5L-Ko3Jp.jpg"
  },
  "notes_en": [
