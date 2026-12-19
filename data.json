@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:47:19Z",
+ "updated": "2026-12-19T07:30:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.7°N 18.9°W",
   "lat": 26.6936,
   "lon": -18.9418,
-  "fetched": "2026-12-18T19:47:19Z",
+  "fetched": "2026-12-18T20:41:16Z",
   "current": {
-   "temp": 21.7,
-   "wind": 5,
-   "gust": 7.2,
+   "temp": 21.8,
+   "wind": 4.86,
+   "gust": 6.7,
    "windDir": 37,
    "code": 1,
-   "cloud": 14,
-   "wave": 2.22,
+   "cloud": 19,
+   "wave": 2.2,
    "swell": 2.06
   },
   "daily": [
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-18",
-    "text": "Dag 3: arrangøren melder at Atlantic Rowmance leder med 2394 nautiske mil igjen og også var raskest siste døgn (71 nm), at The Seabirds har klatret 11 plasser, og at alle 40 lagene fortsatt er på havet.",
-    "text_en": "Day 3: the organiser reports that Atlantic Rowmance lead with 2,394 nautical miles to go and were also fastest over the last 24 hours (71 nm), The Seabirds have climbed 11 places, and all 40 crews are still at sea.",
-    "text_hi": "तीसरा दिन: आयोजक के अनुसार Atlantic Rowmance 2,394 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में भी सबसे तेज़ रही (71 समुद्री मील), The Seabirds ने 11 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
+    "text": "Dag 3: arrangøren melder at Atlantic Rowmance leder med 2381 nautiske mil igjen og også var raskest siste døgn (73 nm), at Blue Star Rowing har klatret 8 plasser, og at alle 40 lagene fortsatt er på havet.",
+    "text_en": "Day 3: the organiser reports that Atlantic Rowmance lead with 2,381 nautical miles to go and were also fastest over the last 24 hours (73 nm), Blue Star Rowing have climbed 8 places, and all 40 crews are still at sea.",
+    "text_hi": "तीसरा दिन: आयोजक के अनुसार Atlantic Rowmance 2,381 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में भी सबसे तेज़ रही (73 समुद्री मील), Blue Star Rowing ने 8 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -431,10 +431,26 @@
   "team": [
    {
     "date": "2026-12-18",
-    "text": "Gjennomvåte fra topp til tå allerede på dag 2: Kim beskriver hvordan det føltes da Atlanteren skyllet over båten.",
-    "text_en": "Soaked from head to toe on only day 2: Kim describes what it felt like when the Atlantic kept washing over the boat.",
-    "text_hi": "सिर्फ़ दूसरे दिन ही सिर से पाँव तक भीगे: Kim बताते हैं कि जब अटलांटिक बार-बार नाव पर से बह रहा था तो कैसा लगा।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGcm19oOrx/",
+    "text": "Dag 3 på Atlanteren: en bølge slår over roeren midt i takten, og Oddbjørn gjør seg klar til å gå av nattskiftet – rundt dem er det bare hav.",
+    "text_en": "Day 3 on the Atlantic: a wave crashes over the rower mid-stroke as Oddbjørn gets ready to finish the night shift – nothing but ocean around them.",
+    "text_hi": "अटलांटिक पर तीसरा दिन: चप्पू चलाते समय एक लहर नाविक पर टूटती है, और Oddbjørn रात की पाली ख़त्म करने की तैयारी करते हैं – चारों ओर सिर्फ़ समुद्र है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG-JRRMTPX/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Klokka er 01:50 om bord, og kaptein Rakesh gir en oppdatering fra dag 2 ti minutter før neste skift ved årene.",
+    "text_en": "It's 01:50 on board, and captain Rakesh gives a Day 2 update ten minutes before his next shift at the oars.",
+    "text_hi": "नाव पर रात के 01:50 बजे हैं, और कप्तान Rakesh चप्पुओं पर अगली पाली से दस मिनट पहले दूसरे दिन का अपडेट देते हैं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG8sfwIF9C/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-18",
+    "text": "Vennene til Dippo sendte ham en videohilsen fra julebordet mens han ror over Atlanteren, og laget ønsker ham god jul.",
+    "text_en": "Dippo's friends sent him a video greeting from their Christmas party while he rows across the Atlantic, and the team wishes him a merry Christmas.",
+    "text_hi": "Dippo के दोस्तों ने अटलांटिक पार करते समय उन्हें अपनी क्रिसमस पार्टी से एक वीडियो शुभकामना भेजी, और टीम ने उन्हें क्रिसमस की शुभकामनाएँ दीं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGmLq_Iam-/",
     "source": "Instagram"
    },
    {
@@ -491,22 +507,6 @@
     "text_en": "Weather is challenge number one, but sleep is what the team talks about most before the crossing.",
     "text_hi": "मौसम सबसे बड़ी चुनौती है, लेकिन पार करने से पहले टीम सबसे ज़्यादा नींद की बात करती है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8jva_Ihcn/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Laget svarer på spørsmålet alle lurer på: toalett, spypose og dusj er én og samme bøtte om bord.",
-    "text_en": "The team answers the question everyone wonders about: toilet, sick bag and shower are one and the same bucket on board.",
-    "text_hi": "टीम वह सवाल का जवाब देती है जो सब पूछना चाहते हैं: नाव पर शौचालय, उल्टी की थैली और शॉवर – सब एक ही बाल्टी है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8jBHbIKtP/",
-    "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Klare til å ro, men vinden sa nei: laget hviler og lader opp på La Gomera mens de venter på start.",
-    "text_en": "Ready to row, but the wind said no: the team is resting and recharging on La Gomera while waiting for the start.",
-    "text_hi": "रोइंग के लिए तैयार, पर हवा ने मना कर दिया: शुरुआत के इंतज़ार में टीम ला गोमेरा पर आराम कर रही है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg8fHEiIDBb/",
     "source": "Instagram @worlds_toughest_row_nti"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGcm19oOrx/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG-JRRMTPX/",
   "date": "2026-12-18",
   "type": "reel",
-  "caption": "Soaked from head to toe, and it’s only Day 2.",
-  "likes": 7,
+  "caption": "Day 3 of rowing the Atlantic 🌊",
+  "likes": 35,
   "comments": 0,
-  "image": "posts/DhGcm19oOrx.jpg"
+  "image": "posts/DhG-JRRMTPX.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
