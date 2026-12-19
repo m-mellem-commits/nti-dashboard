@@ -2,16 +2,16 @@
  "weather": {
   "lat": 26.161,
   "lon": -20.003,
-  "fetched": "2026-12-19T16:42:41Z",
+  "fetched": "2026-12-19T17:12:55Z",
   "current": {
    "temp": 21.9,
-   "wind": 5.38,
+   "wind": 5.4,
    "gust": 7.2,
-   "windDir": 55,
+   "windDir": 51,
    "code": 1,
-   "cloud": 13,
-   "wave": 2.32,
-   "swell": 2.18
+   "cloud": 20,
+   "wave": 2.3,
+   "swell": 2.16
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 26.2°N 20.0°W",
   "location_hi": "अटलांटिक के बीच, 26.2°N 20.0°W"
  },
- "updated": "2026-12-19T16:42:41Z",
+ "updated": "2026-12-19T17:12:56Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2501.1,
-   "km24": 33.6,
+   "dtf_nm": 2500.7,
+   "km24": 27.9,
    "rankYB": 40,
-   "lat": 27.055,
-   "lon": -17.8768
+   "lat": 27.0391,
+   "lon": -17.8826
   },
   {
    "name": "Firefly",
@@ -461,7 +461,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4632.0,
+  "courseKm": 4631.3,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -586,7 +586,7 @@
   "dtf_nm": 2383.0,
   "km24": 110.1,
   "rank": 17,
-  "fetched": "2026-12-19T16:42:39Z"
+  "fetched": "2026-12-19T17:12:54Z"
  },
  "positions": [
   {
