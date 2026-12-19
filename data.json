@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:17:41Z",
+ "updated": "2026-12-19T16:44:54Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Sørvest for Kanariøyene, 26,5°N 19,5°V",
-  "location_en": "Southwest of the Canary Islands, 26.5°N 19.5°W",
-  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.5°N 19.5°W",
-  "lat": 26.4545,
-  "lon": -19.5056,
-  "fetched": "2026-12-19T12:17:41Z",
+  "location": "Sørvest for Kanariøyene, 26,2°N 20,0°V",
+  "location_en": "Southwest of the Canary Islands, 26.2°N 20.0°W",
+  "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 26.2°N 20.0°W",
+  "lat": 26.1608,
+  "lon": -20.0034,
+  "fetched": "2026-12-19T16:44:54Z",
   "current": {
-   "temp": 21.5,
+   "temp": 21.9,
    "wind": 5.38,
-   "gust": 7.3,
+   "gust": 7.2,
    "windDir": 55,
-   "code": 0,
-   "cloud": 23,
-   "wave": 2.4,
-   "swell": 2.32
+   "code": 1,
+   "cloud": 13,
+   "wave": 2.32,
+   "swell": 2.18
   },
   "daily": [
    {
     "date": "2026-12-19",
-    "code": 2,
-    "tmax": 22.1,
-    "tmin": 21.3,
-    "windMax": 6.65,
-    "windDir": 51,
-    "waveMax": 2.42
+    "code": 3,
+    "tmax": 22.3,
+    "tmin": 21.5,
+    "windMax": 7.04,
+    "windDir": 57,
+    "waveMax": 2.38
    },
    {
     "date": "2026-12-20",
     "code": 3,
-    "tmax": 22.3,
+    "tmax": 22.6,
     "tmin": 21.6,
-    "windMax": 10.12,
-    "windDir": 66,
-    "waveMax": 3.52
+    "windMax": 9.51,
+    "windDir": 69,
+    "waveMax": 3.3
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.3,
-    "tmin": 21.5,
-    "windMax": 9.9,
+    "tmax": 22.6,
+    "tmin": 21.6,
+    "windMax": 10.34,
     "windDir": 67,
-    "waveMax": 3.7
+    "waveMax": 3.6
    },
    {
     "date": "2026-12-22",
     "code": 3,
-    "tmax": 22,
-    "tmin": 21.2,
-    "windMax": 9.75,
+    "tmax": 22.4,
+    "tmin": 21.6,
+    "windMax": 9.55,
     "windDir": 66,
-    "waveMax": 3.18
+    "waveMax": 3.12
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-19",
-    "text": "Dag 4: arrangøren melder at Atlantic Rowmance leder med 2321 nautiske mil igjen og var raskest siste døgn (87 nm), at The Seabirds har klatret 4 plasser, og at alle 40 lagene fortsatt er på havet.",
-    "text_en": "Day 4: the organiser reports that Atlantic Rowmance lead with 2,321 nautical miles to go and were fastest over the last 24 hours (87 nm), The Seabirds have climbed 4 places, and all 40 crews are still at sea.",
-    "text_hi": "चौथा दिन: आयोजक के अनुसार Atlantic Rowmance 2,321 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में सबसे तेज़ रही (87 समुद्री मील), The Seabirds ने 4 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
+    "text": "Dag 4: arrangøren melder at Atlantic Rowmance leder med 2307 nautiske mil igjen og var raskest siste døgn (87 nm), at The Racing Mos har klatret 5 plasser, og at alle 40 lagene fortsatt er på havet.",
+    "text_en": "Day 4: the organiser reports that Atlantic Rowmance lead with 2,307 nautical miles to go and were fastest over the last 24 hours (87 nm), The Racing Mos have climbed 5 places, and all 40 crews are still at sea.",
+    "text_hi": "चौथा दिन: आयोजक के अनुसार Atlantic Rowmance 2,307 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में सबसे तेज़ रही (87 समुद्री मील), The Racing Mos ने 5 स्थान की छलांग लगाई है, और सभी 40 टीमें अभी समुद्र में हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-19",
+    "text": "Ærlig oppdatering fra dag 2: Kim prøvde både plaster og armbånd mot sjøsyke, men kastet likevel opp to ganger i løpet av natta.",
+    "text_en": "An honest Day 2 update: Kim tried both seasickness patches and wristbands but still threw up twice during the night.",
+    "text_hi": "दूसरे दिन का ईमानदार अपडेट: Kim ने समुद्री बीमारी के पैच और रिस्टबैंड दोनों आज़माए, फिर भी रात में दो बार उल्टी हो गई।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIbSH_oBy8/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-19",
     "text": "Laget er endelig ute av sidevinden og gjør god fart sørvestover, forteller kaptein Rakesh i en oppdatering fra havet.",
     "text_en": "The crew is finally out of the crosswind and making good progress southwest, captain Rakesh reports from the ocean.",
     "text_hi": "टीम आख़िरकार तिरछी हवा से बाहर निकल आई है और दक्षिण-पश्चिम की ओर अच्छी प्रगति कर रही है, कप्तान Rakesh समुद्र से बताते हैं।",
@@ -500,17 +508,17 @@
     "text_hi": "शुरुआत से एक दिन पहले टीम मज़ाकिया अंदाज़ में पूछती है कि रेस कौन जीतेगा।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9zJmRIwtg/",
     "source": "Instagram @worlds_toughest_row_nti"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "Laget forklarer at båten er selvrettende med to luftkamre og ruller opp igjen av seg selv om den kantrer.",
-    "text_en": "The team explains that the boat is self-righting with two air chambers and rolls back upright by itself if it capsizes.",
-    "text_hi": "टीम बताती है कि नाव में दो हवा के कक्ष हैं और पलटने पर वह अपने आप सीधी हो जाती है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dg9ycUsIWSO/",
-    "source": "Instagram @worlds_toughest_row_nti"
    }
   ],
   "sponsor": [
+   {
+    "date": "2026-12-19",
+    "text": "Delphi forteller at Kim har vært sjøsyk men fortsetter å ro, og at de første dagene handler om å venne seg til et nytt liv på havet.",
+    "text_en": "Delphi says Kim has been seasick but keeps rowing, and that the first days are about getting used to a new life at sea.",
+    "text_hi": "Delphi बताता है कि Kim समुद्री बीमारी से जूझ रहे हैं पर रोइंग जारी रखे हुए हैं, और शुरुआती दिन समुद्र पर नई ज़िंदगी की आदत डालने के बारे में हैं।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhIcAg4tBFU/",
+    "source": "Instagram @delphi_fondene"
+   },
    {
     "date": "2026-12-18",
     "text": "Delphi viser hvor laget ligger an i feltet, og trekker en parallell mellom å holde kursen i Atlanterhavsvindene og å lese trender som forvalter.",
@@ -582,14 +590,6 @@
     "text_hi": "MSO Studio प्रायोजक के रूप में टीम का उत्साह बढ़ाने के लिए ला गोमेरा में मौजूद है – द्वीप पर दूसरा दिन।",
     "url": "https://www.instagram.com/mso_studio_as/p/Dgx1XxDjndr/",
     "source": "Instagram @mso_studio_as"
-   },
-   {
-    "date": "2026-12-10",
-    "text": "MSO Studio har reist fra Norge til La Gomera for å støtte Norwegian Team India før starten.",
-    "text_en": "MSO Studio has travelled from Norway to La Gomera to support Norwegian Team India ahead of the start.",
-    "text_hi": "MSO Studio शुरुआत से पहले Norwegian Team India का समर्थन करने के लिए नॉर्वे से ला गोमेरा पहुँचा है।",
-    "url": "https://www.instagram.com/mso_studio_as/reel/DgxBN7joYxN/",
-    "source": "Instagram @mso_studio_as"
    }
   ]
  },
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIIURRI8rt/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIbSH_oBy8/",
   "date": "2026-12-19",
   "type": "reel",
-  "caption": "The crew is finally clear of the crosswind and making good progress southwest💪",
-  "likes": 24,
+  "caption": "Seasickness patches and wristbands!!",
+  "likes": 13,
   "comments": 1,
-  "image": "posts/DhIIURRI8rt.jpg"
+  "image": "posts/DhIbSH_oBy8.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
