@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:52:00Z",
+ "updated": "2026-12-20T18:41:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 25.5°N 21.1°W",
   "lat": 25.5471,
   "lon": -21.1146,
-  "fetched": "2026-12-20T17:50:00Z",
+  "fetched": "2026-12-20T18:41:00Z",
   "current": {
-   "temp": 22.5,
-   "wind": 7.96,
-   "gust": 10.6,
-   "windDir": 65,
+   "temp": 22.2,
+   "wind": 9.04,
+   "gust": 12.1,
+   "windDir": 72,
    "code": 2,
-   "cloud": 62,
-   "wave": 2.28,
-   "swell": 1.58
+   "cloud": 70,
+   "wave": 2.36,
+   "swell": 1.72
   },
   "daily": [
    {
     "date": "2026-12-20",
     "code": 3,
     "tmax": 22.9,
-    "tmin": 21.8,
-    "windMax": 9.36,
-    "windDir": 68,
+    "tmin": 22,
+    "windMax": 9.6,
+    "windDir": 69,
     "waveMax": 2.7
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.9,
-    "tmin": 21.7,
-    "windMax": 10.41,
-    "windDir": 69,
+    "tmax": 22.8,
+    "tmin": 21.8,
+    "windMax": 9.7,
+    "windDir": 67,
     "waveMax": 3.32
    },
    {
     "date": "2026-12-22",
     "code": 3,
     "tmax": 22.6,
-    "tmin": 21.8,
-    "windMax": 9.85,
-    "windDir": 65,
+    "tmin": 21.7,
+    "windMax": 10.07,
+    "windDir": 64,
     "waveMax": 3.12
    },
    {
     "date": "2026-12-23",
     "code": 3,
-    "tmax": 22.7,
-    "tmin": 22.1,
-    "windMax": 10.02,
-    "windDir": 72,
+    "tmax": 22.9,
+    "tmin": 21.8,
+    "windMax": 9.93,
+    "windDir": 74,
     "waveMax": 2.88
    }
   ]
@@ -603,7 +603,7 @@
   "date": "2026-12-20",
   "type": "reel",
   "caption": "A quick tour from the rowing seat.",
-  "likes": 32,
+  "likes": 51,
   "comments": 0,
   "image": "posts/DhLNKoEM25C.jpg"
  },
