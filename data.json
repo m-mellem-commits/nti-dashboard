@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:42:00Z",
+ "updated": "2026-12-20T22:41:06Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 25,5°N 21,4°V",
-  "location_en": "Mid-Atlantic, 25.5°N 21.4°W",
-  "location_hi": "अटलांटिक के बीच, 25.5°N 21.4°W",
-  "lat": 25.45,
-  "lon": -21.3592,
-  "fetched": "2026-12-20T20:42:00Z",
+  "location": "Midt i Atlanterhavet, 25,4°N 21,6°V",
+  "location_en": "Mid-Atlantic, 25.4°N 21.6°W",
+  "location_hi": "अटलांटिक के बीच, 25.4°N 21.6°W",
+  "lat": 25.3682,
+  "lon": -21.5869,
+  "fetched": "2026-12-20T22:41:06Z",
   "current": {
-   "temp": 22.4,
-   "wind": 8.93,
-   "gust": 12.0,
-   "windDir": 74,
+   "temp": 22.1,
+   "wind": 9.1,
+   "gust": 12.3,
+   "windDir": 75,
    "code": 2,
-   "cloud": 53,
-   "wave": 2.5,
-   "swell": 1.64
+   "cloud": 58,
+   "wave": 2.58,
+   "swell": 1.72
   },
   "daily": [
    {
     "date": "2026-12-20",
     "code": 3,
-    "tmax": 23.0,
-    "tmin": 22.1,
-    "windMax": 9.23,
+    "tmax": 23.1,
+    "tmin": 21.9,
+    "windMax": 9.29,
     "windDir": 69,
-    "waveMax": 2.66
+    "waveMax": 2.6
    },
    {
     "date": "2026-12-21",
     "code": 3,
-    "tmax": 22.8,
-    "tmin": 21.7,
-    "windMax": 10.0,
-    "windDir": 68,
-    "waveMax": 3.3
+    "tmax": 23.0,
+    "tmin": 21.2,
+    "windMax": 9.9,
+    "windDir": 66,
+    "waveMax": 3.32
    },
    {
     "date": "2026-12-22",
     "code": 3,
-    "tmax": 22.7,
-    "tmin": 21.7,
-    "windMax": 10.15,
+    "tmax": 23.1,
+    "tmin": 21.9,
+    "windMax": 10.2,
     "windDir": 64,
-    "waveMax": 3.12
+    "waveMax": 3.1
    },
    {
     "date": "2026-12-23",
     "code": 3,
-    "tmax": 22.6,
+    "tmax": 22.9,
     "tmin": 21.9,
-    "windMax": 9.96,
-    "windDir": 74,
-    "waveMax": 2.86
+    "windMax": 10.0,
+    "windDir": 76,
+    "waveMax": 2.84
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-20",
-    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2220 nautiske mil igjen, Force Atlantic var raskest siste døgn med 85 nm, Trasna na dTonnta har klatret fire plasser, og feltet har til sammen rodd 11 469 nm.",
-    "text_en": "Day 5: the organiser reports that Atlantic Rowmance leads with 2,220 nautical miles to go, Force Atlantic was fastest over the last 24 hours with 85 nm, Trasna na dTonnta has climbed four places, and the fleet has rowed 11,469 nm in total.",
-    "text_hi": "दिन 5: आयोजक के अनुसार Atlantic Rowmance 2,220 समुद्री मील शेष के साथ आगे है, Force Atlantic पिछले 24 घंटों में 85 समुद्री मील के साथ सबसे तेज़ रहा, Trasna na dTonnta चार स्थान ऊपर चढ़ा है, और पूरे बेड़े ने कुल 11,469 समुद्री मील पूरे कर लिए हैं।",
+    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2220 nautiske mil igjen, Force Atlantic var raskest siste døgn med 85 nm, Oxford Data Plan Through The Blue har klatret fire plasser, og feltet har til sammen rodd 11 473 nm.",
+    "text_en": "Day 5: the organiser reports Atlantic Rowmance leading with 2,220 nautical miles to go, Force Atlantic fastest over the last 24 hours with 85 nm, Oxford Data Plan Through The Blue up four places, and the fleet having rowed 11,473 nm in total.",
+    "text_hi": "दिन 5: आयोजक के अनुसार Atlantic Rowmance 2,220 नॉटिकल मील शेष के साथ आगे है, Force Atlantic पिछले 24 घंटों में 85 nm के साथ सबसे तेज़ रही, Oxford Data Plan Through The Blue चार स्थान ऊपर चढ़ी, और पूरे बेड़े ने कुल 11,473 nm रो लिए हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,8 +603,8 @@
   "date": "2026-12-20",
   "type": "reel",
   "caption": "What happens if we capsize in the middle of the Atlantic Ocean? 🌊",
-  "likes": 8,
-  "comments": 0,
+  "likes": 26,
+  "comments": 2,
   "image": "posts/DhLr_W6s2Xz.jpg"
  },
  "notes_en": [
