@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:51:13Z",
+ "updated": "2026-12-20T10:41:20Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 25.6°N 20.9°W",
   "lat": 25.6236,
   "lon": -20.8649,
-  "fetched": "2026-12-20T08:51:13Z",
+  "fetched": "2026-12-20T10:41:20Z",
   "current": {
-   "temp": 22.5,
-   "wind": 7.18,
-   "gust": 9.9,
-   "windDir": 71,
+   "temp": 22,
+   "wind": 8.21,
+   "gust": 11,
+   "windDir": 68,
    "code": 2,
-   "cloud": 74,
-   "wave": 2.02,
-   "swell": 1.5
+   "cloud": 55,
+   "wave": 2.06,
+   "swell": 1.52
   },
   "daily": [
    {
     "date": "2026-12-20",
-    "code": 3,
-    "tmax": 22.6,
+    "code": 2,
+    "tmax": 22.8,
     "tmin": 21.7,
-    "windMax": 8.93,
+    "windMax": 9.71,
     "windDir": 67,
     "waveMax": 2.86
    },
    {
     "date": "2026-12-21",
-    "code": 3,
-    "tmax": 22.9,
-    "tmin": 21.8,
-    "windMax": 11.07,
-    "windDir": 69,
+    "code": 2,
+    "tmax": 22.8,
+    "tmin": 21.9,
+    "windMax": 10.91,
+    "windDir": 68,
     "waveMax": 3.42
    },
    {
     "date": "2026-12-22",
     "code": 3,
-    "tmax": 22.6,
+    "tmax": 22.5,
     "tmin": 21.8,
-    "windMax": 10.69,
+    "windMax": 9.76,
     "windDir": 65,
     "waveMax": 3.14
    },
    {
     "date": "2026-12-23",
     "code": 3,
-    "tmax": 22.6,
-    "tmin": 21.8,
-    "windMax": 11.05,
-    "windDir": 71,
+    "tmax": 22.7,
+    "tmin": 22,
+    "windMax": 10.7,
+    "windDir": 72,
     "waveMax": 2.92
    }
   ]
@@ -603,7 +603,7 @@
   "date": "2026-12-19",
   "type": "reel",
   "caption": "Is it day 4 or day 5? A few days out on the Atlantic and it’s all a blur. (It’s Day 4 😂)",
-  "likes": 38,
+  "likes": 52,
   "comments": 0,
   "image": "posts/DhJcOEvsxf4.jpg"
  },
