@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:52:00Z",
+ "updated": "2026-12-20T17:52:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 25.5°N 21.1°W",
   "lat": 25.5471,
   "lon": -21.1146,
-  "fetched": "2026-12-20T14:42:00Z",
+  "fetched": "2026-12-20T17:50:00Z",
   "current": {
    "temp": 22.5,
-   "wind": 7.32,
-   "gust": 9.7,
-   "windDir": 68,
-   "code": 1,
-   "cloud": 37,
-   "wave": 2.2,
-   "swell": 1.42
+   "wind": 7.96,
+   "gust": 10.6,
+   "windDir": 65,
+   "code": 2,
+   "cloud": 62,
+   "wave": 2.28,
+   "swell": 1.58
   },
   "daily": [
    {
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-20",
-    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2244 nautiske mil igjen, ATLANTX var raskest siste døgn med 84 nm, og feltet har til sammen rodd 10 442 nm.",
-    "text_en": "Day 5: the organiser reports that Atlantic Rowmance leads with 2,244 nautical miles to go, ATLANTX was fastest over the last 24 hours with 84 nm, and the fleet has rowed 10,442 nm in total.",
-    "text_hi": "दिन 5: आयोजक के अनुसार Atlantic Rowmance 2,244 समुद्री मील शेष के साथ आगे है, ATLANTX पिछले 24 घंटों में 84 समुद्री मील के साथ सबसे तेज़ रहा, और पूरे बेड़े ने कुल 10,442 समुद्री मील पूरे कर लिए हैं।",
+    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2232 nautiske mil igjen, Force Atlantic var raskest siste døgn med 83 nm og klatret seks plasser, og feltet har til sammen rodd 10 956 nm.",
+    "text_en": "Day 5: the organiser reports that Atlantic Rowmance leads with 2,232 nautical miles to go, Force Atlantic was fastest over the last 24 hours with 83 nm and climbed six places, and the fleet has rowed 10,956 nm in total.",
+    "text_hi": "दिन 5: आयोजक के अनुसार Atlantic Rowmance 2,232 समुद्री मील शेष के साथ आगे है, Force Atlantic पिछले 24 घंटों में 83 समुद्री मील के साथ सबसे तेज़ रहा और छह स्थान ऊपर चढ़ा, और पूरे बेड़े ने कुल 10,956 समुद्री मील पूरे कर लिए हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-20",
+    "text": "En rask omvisning fra roplassen: Dippo ror, mannskapet anslår bølgene til tre–fire meter, og heldigvis har de vinden i ryggen.",
+    "text_en": "A quick tour from the rowing seat: Dippo is on the oars, the crew reckon the waves are three to four metres high, and luckily the wind is at their backs.",
+    "text_hi": "रोइंग सीट से एक छोटा दौरा: Dippo चप्पू चला रहे हैं, दल के अनुमान से लहरें तीन से चार मीटर ऊँची हैं, और अच्छी बात यह है कि हवा पीछे से साथ दे रही है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLNKoEM25C/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-20",
     "text": "Klokka er ni om morgenen på Atlanteren: etter tøffe første dager ved årene håper mannskapet på medvind nå som de svinger sørover.",
     "text_en": "It's 9 a.m. on the Atlantic: after a tough first few days at the oars, the crew hope to get the wind at their backs as they turn south.",
     "text_hi": "अटलांटिक पर सुबह के 9 बजे हैं: चप्पुओं पर शुरुआती कठिन दिनों के बाद, दक्षिण की ओर मुड़ते हुए दल को उम्मीद है कि अब हवा पीछे से साथ देगी।",
@@ -499,14 +507,6 @@
     "text_en": "It's 01:50 on board, and captain Rakesh gives a Day 2 update ten minutes before his next shift at the oars.",
     "text_hi": "नाव पर रात के 01:50 बजे हैं, और कप्तान Rakesh चप्पुओं पर अगली पाली से दस मिनट पहले दूसरे दिन का अपडेट देते हैं।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG8sfwIF9C/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "Vennene til Dippo sendte ham en videohilsen fra julebordet mens han ror over Atlanteren, og laget ønsker ham god jul.",
-    "text_en": "Dippo's friends sent him a video greeting from their Christmas party while he rows across the Atlantic, and the team wishes him a merry Christmas.",
-    "text_hi": "Dippo के दोस्तों ने अटलांटिक पार करते समय उन्हें अपनी क्रिसमस पार्टी से एक वीडियो शुभकामना भेजी, और टीम ने उन्हें क्रिसमस की शुभकामनाएँ दीं।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGmLq_Iam-/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLBLX_MIM1/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLNKoEM25C/",
   "date": "2026-12-20",
   "type": "reel",
-  "caption": "It’s 9 a.m. on the Atlantic.",
-  "likes": 35,
+  "caption": "A quick tour from the rowing seat.",
+  "likes": 32,
   "comments": 0,
-  "image": "posts/DhLBLX_MIM1.jpg"
+  "image": "posts/DhLNKoEM25C.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
