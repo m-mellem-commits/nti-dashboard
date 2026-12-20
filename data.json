@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:41:20Z",
+ "updated": "2026-12-20T12:41:24Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,35 +295,35 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 25.6°N 20.9°W",
   "lat": 25.6236,
   "lon": -20.8649,
-  "fetched": "2026-12-20T10:41:20Z",
+  "fetched": "2026-12-20T12:41:24Z",
   "current": {
-   "temp": 22,
-   "wind": 8.21,
-   "gust": 11,
-   "windDir": 68,
+   "temp": 22.2,
+   "wind": 7.31,
+   "gust": 9.8,
+   "windDir": 71,
    "code": 2,
-   "cloud": 55,
-   "wave": 2.06,
-   "swell": 1.52
+   "cloud": 61,
+   "wave": 2.16,
+   "swell": 1.58
   },
   "daily": [
    {
     "date": "2026-12-20",
-    "code": 2,
-    "tmax": 22.8,
+    "code": 80,
+    "tmax": 23,
     "tmin": 21.7,
-    "windMax": 9.71,
+    "windMax": 9.46,
     "windDir": 67,
-    "waveMax": 2.86
+    "waveMax": 2.76
    },
    {
     "date": "2026-12-21",
-    "code": 2,
-    "tmax": 22.8,
-    "tmin": 21.9,
-    "windMax": 10.91,
+    "code": 3,
+    "tmax": 22.7,
+    "tmin": 21.8,
+    "windMax": 10.63,
     "windDir": 68,
-    "waveMax": 3.42
+    "waveMax": 3.38
    },
    {
     "date": "2026-12-22",
@@ -332,7 +332,7 @@
     "tmin": 21.8,
     "windMax": 9.76,
     "windDir": 65,
-    "waveMax": 3.14
+    "waveMax": 3.12
    },
    {
     "date": "2026-12-23",
@@ -341,7 +341,7 @@
     "tmin": 22,
     "windMax": 10.7,
     "windDir": 72,
-    "waveMax": 2.92
+    "waveMax": 2.88
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-20",
-    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2257 nautiske mil igjen, ATLANTX var raskest siste døgn med 85 nm, og Force Atlantic klatret fire plasser.",
-    "text_en": "Day 5: the organiser reports Atlantic Rowmance leading with 2,257 nautical miles to go, ATLANTX fastest over the last 24 hours with 85 nm, and Force Atlantic up four places.",
-    "text_hi": "पाँचवाँ दिन: आयोजक के अनुसार Atlantic Rowmance 2,257 समुद्री मील शेष के साथ आगे है, ATLANTX पिछले 24 घंटों में 85 nm के साथ सबसे तेज़ रही, और Force Atlantic चार स्थान ऊपर चढ़ी।",
+    "text": "Dag 5: arrangøren melder at Atlantic Rowmance leder med 2244 nautiske mil igjen, ATLANTX var raskest siste døgn med 84 nm, og feltet har til sammen rodd 10 436 nm.",
+    "text_en": "Day 5: the organiser reports that Atlantic Rowmance leads with 2,244 nautical miles to go, ATLANTX was fastest over the last 24 hours with 84 nm, and the fleet has rowed 10,436 nm in total.",
+    "text_hi": "दिन 5: आयोजक के अनुसार Atlantic Rowmance 2,244 समुद्री मील शेष के साथ आगे है, ATLANTX पिछले 24 घंटों में 84 समुद्री मील के साथ सबसे तेज़ रहा, और पूरे बेड़े ने कुल 10,436 समुद्री मील पूरे कर लिए हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-20",
+    "text": "Dag 4 på Atlanteren: Rakesh begynner å føle seg bedre, mannskapet får i seg mat igjen, og båten holder 3,2 knop før han går på vakt.",
+    "text_en": "Day 4 on the Atlantic: Rakesh is starting to feel better, the crew is eating again, and the boat is making 3.2 knots before he goes on watch.",
+    "text_hi": "अटलांटिक पर दिन 4: राकेश बेहतर महसूस करने लगे हैं, दल फिर से खाना खा पा रहा है, और उनकी वॉच शुरू होने से पहले नाव 3.2 नॉट की रफ़्तार से चल रही है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhK2zoWMGt8/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-19",
     "text": "Dag 4 på havet: laget sender en god morgen fra første lørdag på Atlanteren, med en flammende soloppgang og «ikke det verste kontoret».",
     "text_en": "Day 4 at sea: the crew sends a good morning from their first Saturday on the Atlantic, with a blazing sunrise and \"not the worst office\".",
@@ -499,14 +507,6 @@
     "text_en": "Waves broke over the boat all night: Kim describes how the crew battled through a rough stretch at the oars.",
     "text_hi": "पूरी रात लहरें नाव के ऊपर से टूटती रहीं: Kim बताते हैं कि टीम ने चप्पुओं पर एक कठिन दौर कैसे पार किया।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGcD3NIjU1/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "Gjennomvåte allerede på dag 2: Kim forteller hvordan det var når Atlanteren skylte over båten igjen og igjen.",
-    "text_en": "Soaked through already on day 2: Kim describes what it was like as the Atlantic kept washing over the boat.",
-    "text_hi": "दूसरे ही दिन पूरी तरह भीगे: Kim बताते हैं कि जब अटलांटिक बार-बार नाव पर लहरें फेंकता रहा तो कैसा लगा।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhGcm19oOrx/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhJcOEvsxf4/",
-  "date": "2026-12-19",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhK2zoWMGt8/",
+  "date": "2026-12-20",
   "type": "reel",
-  "caption": "Is it day 4 or day 5? A few days out on the Atlantic and it’s all a blur. (It’s Day 4 😂)",
-  "likes": 52,
-  "comments": 0,
-  "image": "posts/DhJcOEvsxf4.jpg"
+  "caption": "Day 4 on the Atlantic🌊",
+  "likes": 25,
+  "comments": 3,
+  "image": "posts/DhK2zoWMGt8.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
