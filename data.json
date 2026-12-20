@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:47:41Z",
+ "updated": "2026-12-20T08:51:13Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,7 +295,7 @@
   "location_hi": "कैनरी द्वीपों के दक्षिण-पश्चिम में, 25.6°N 20.9°W",
   "lat": 25.6236,
   "lon": -20.8649,
-  "fetched": "2026-12-20T08:47:41Z",
+  "fetched": "2026-12-20T08:51:13Z",
   "current": {
    "temp": 22.5,
    "wind": 7.18,
