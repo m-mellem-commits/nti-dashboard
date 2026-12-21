@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:41:22Z",
+ "updated": "2026-12-21T14:41:17Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "अटलांटिक के बीच, 25.1°N 22.1°W",
   "lat": 25.1493,
   "lon": -22.0682,
-  "fetched": "2026-12-21T12:41:22Z",
+  "fetched": "2026-12-21T14:41:17Z",
   "current": {
    "temp": 22.3,
-   "wind": 10.38,
-   "gust": 14.1,
-   "windDir": 79,
+   "wind": 9.49,
+   "gust": 13.2,
+   "windDir": 73,
    "code": 0,
-   "cloud": 32,
-   "wave": 3.06,
+   "cloud": 69,
+   "wave": 3.1,
    "swell": 2.1
   },
   "daily": [
@@ -603,7 +603,7 @@
   "date": "2026-12-20",
   "type": "reel",
   "caption": "What happens if we capsize in the middle of the Atlantic Ocean? 🌊",
-  "likes": 52,
+  "likes": 55,
   "comments": 2,
   "image": "posts/DhLr_W6s2Xz.jpg"
  },
