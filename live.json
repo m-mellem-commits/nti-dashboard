@@ -2,16 +2,16 @@
  "weather": {
   "lat": 25.149,
   "lon": -22.068,
-  "fetched": "2026-12-21T06:17:47Z",
+  "fetched": "2026-12-21T07:25:51Z",
   "current": {
-   "temp": 22.1,
-   "wind": 9.51,
-   "gust": 13.0,
-   "windDir": 68,
+   "temp": 22.0,
+   "wind": 9.8,
+   "gust": 13.6,
+   "windDir": 72,
    "code": 0,
-   "cloud": 78,
-   "wave": 2.8,
-   "swell": 2.12
+   "cloud": 68,
+   "wave": 2.84,
+   "swell": 2.16
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 25.1°N 22.1°W",
   "location_hi": "अटलांटिक के बीच, 25.1°N 22.1°W"
  },
- "updated": "2026-12-21T06:17:48Z",
+ "updated": "2026-12-21T07:25:51Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 2441.3,
-   "km24": 86.1,
+   "dtf_nm": 2440.0,
+   "km24": 86.4,
    "rankYB": 40,
-   "lat": 26.594,
-   "lon": -18.9552
+   "lat": 26.5874,
+   "lon": -18.9782
   },
   {
    "name": "Firefly",
@@ -461,7 +461,7 @@
  ],
  "race": {
   "trackerUrl": "https://pro.yb.tl/wtrotlprhu26/",
-  "courseKm": 4521.3,
+  "courseKm": 4519.0,
   "actualStart": "2026-12-16T08:30:00Z"
  },
  "status": "racing",
@@ -511,13 +511,6 @@
     "file": "gallery/gxjWtLV.jpg"
    },
    {
-    "id": "mXn9VHp",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-mXn9VHp/0/LGp3fhw3BKGDRXhxvT4jh5BHTW2jVsJVzdSFhtWq2/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A0597-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-mXn9VHp/0/KgdxF37Wn6c4DDLSmSWQ4dpcr2PRX4cz8GrQGxqP5/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A0597-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 1",
-    "file": "gallery/mXn9VHp.jpg"
-   },
-   {
     "id": "kc7BVB2",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-kc7BVB2/0/Ngx7k6RcqRbThzVBSr5Vk97m8dLGLRTg876NDjS3r/XL/Worlds_Toughest_Row_2026_1068-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-kc7BVB2/0/KxWrdJGpxnq84SzjKwgMbFJSKKC5pkLz82fFqLfGm/X3/Worlds_Toughest_Row_2026_1068-X3.jpg",
@@ -528,7 +521,7 @@
     "id": "VqmRWKf",
     "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LS9xjT9kgtPk9NjrHTvwmFxPV5dmj8XK525crDRXM/XL/Worlds_Toughest_Row_Atlantic_20264E3A9365-XL.jpg",
     "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-VqmRWKf/0/LnzH8Vrwsn6f9zBkBPBVb4VFTFq8jf3R27HWJSRXD/X3/Worlds_Toughest_Row_Atlantic_20264E3A9365-X3.jpg",
-    "alt": "Norwegian Team India at sea, photo 2",
+    "alt": "Norwegian Team India at sea, photo 1",
     "file": "gallery/VqmRWKf.jpg"
    },
    {
@@ -546,23 +539,54 @@
     "file": "gallery/VhmQJbR.jpg"
    },
    {
-    "id": "X9dmCNT",
-    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-X9dmCNT/0/K7x3D6DKjcc9dVN4QbJm6vN7CPfmVqBVSNnQMrRtv/XL/Worlds_Toughest_Row_Atlantic_2026_1D9A3544-XL.jpg",
-    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-X9dmCNT/0/NT2XQ3Tc8bLb7VPWnJf96jXK6FqgJ6Mt4gPDMJ7dn/X3/Worlds_Toughest_Row_Atlantic_2026_1D9A3544-X3.jpg",
+    "id": "t8Kd5qK",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-t8Kd5qK/0/KJZrMrWwXdZ367BqJvw4HDKBZrrtHGSds7wzBNxg3/XL/Worlds_Toughest_Row_2118-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-t8Kd5qK/0/LJ2j7TGRfX8ZJ2fpzvk7sT4MZdL3kvBkGqjJCnvtG/X3/Worlds_Toughest_Row_2118-X3.jpg",
+    "alt": "Norwegian Team India at sea, photo 2",
+    "file": "gallery/t8Kd5qK.jpg"
+   },
+   {
+    "id": "mXn9VHp",
+    "src": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-mXn9VHp/0/LGp3fhw3BKGDRXhxvT4jh5BHTW2jVsJVzdSFhtWq2/XL/Worlds_Toughest_Row_Atlantic_2026_4E3A0597-XL.jpg",
+    "href": "https://photos.smugmug.com/Atlantic/ATLANTIC-26/ALL-PHOTOS/i-mXn9VHp/0/KgdxF37Wn6c4DDLSmSWQ4dpcr2PRX4cz8GrQGxqP5/X3/Worlds_Toughest_Row_Atlantic_2026_4E3A0597-X3.jpg",
     "alt": "Norwegian Team India at sea, photo 3",
-    "file": "gallery/X9dmCNT.jpg"
+    "file": "gallery/mXn9VHp.jpg"
    }
   ],
   "videos": [],
-  "crew": [],
-  "teamPhoto": null,
-  "fetched": "2026-12-21T06:17:47Z"
+  "crew": [
+   {
+    "name": "Rakesh Patel",
+    "file": "gallery/crew-rakesh-patel.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9434-819x1024.webp"
+   },
+   {
+    "name": "Kim Gulbrandsen",
+    "file": "gallery/crew-kim-gulbrandsen.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9437-819x1024.webp"
+   },
+   {
+    "name": "Dipesh Aasbø-Patel",
+    "file": "gallery/crew-dipesh-aasbo-patel.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9445-819x1024.webp"
+   },
+   {
+    "name": "OddBjørn Rundtom",
+    "file": "gallery/crew-oddbjorn-rundtom.webp",
+    "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-headshot-worlds_toughest_row_atlantic_2026_before_headshots1d9a9442-819x1024.webp"
+   }
+  ],
+  "teamPhoto": {
+   "file": "gallery/team-official.webp",
+   "src": "https://www.worldstoughestrow.com/wp-content/uploads/2026/12/wtr-official-worlds_toughest_row_atlantic_2026_official_team_photos4e3a9793.webp"
+  },
+  "fetched": "2026-12-21T07:25:50Z"
  },
  "team": {
   "dtf_nm": 2266.9,
   "km24": 150.4,
   "rank": 15,
-  "fetched": "2026-12-21T06:17:46Z"
+  "fetched": "2026-12-21T07:25:49Z"
  },
  "positions": [
   {
