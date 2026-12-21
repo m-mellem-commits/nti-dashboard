@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:26:42Z",
+ "updated": "2026-12-21T19:30:29Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,14 +295,14 @@
   "location_hi": "अटलांटिक के बीच, 24.8°N 22.7°W",
   "lat": 24.7846,
   "lon": -22.743,
-  "fetched": "2026-12-21T19:26:42Z",
+  "fetched": "2026-12-21T19:30:29Z",
   "current": {
    "temp": 22,
-   "wind": 10.14,
-   "gust": 13.5,
-   "windDir": 61,
+   "wind": 10.17,
+   "gust": 13.6,
+   "windDir": 60,
    "code": 0,
-   "cloud": 4,
+   "cloud": 1,
    "wave": 3.04,
    "swell": 2
   },
@@ -603,8 +603,8 @@
   "date": "2026-12-21",
   "type": "reel",
   "caption": "A flying fish hit Kim right in the face during the night watch🤣🤣",
-  "likes": 9,
-  "comments": 0,
+  "likes": 11,
+  "comments": 1,
   "image": "posts/DhOM8fZMklI.jpg"
  },
  "notes_en": [
