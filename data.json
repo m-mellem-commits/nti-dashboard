@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:41:17Z",
+ "updated": "2026-12-21T16:41:11Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,14 +295,14 @@
   "location_hi": "अटलांटिक के बीच, 25.1°N 22.1°W",
   "lat": 25.1493,
   "lon": -22.0682,
-  "fetched": "2026-12-21T14:41:17Z",
+  "fetched": "2026-12-21T16:41:11Z",
   "current": {
-   "temp": 22.3,
-   "wind": 9.49,
-   "gust": 13.2,
-   "windDir": 73,
+   "temp": 21.9,
+   "wind": 8.81,
+   "gust": 12.4,
+   "windDir": 62,
    "code": 0,
-   "cloud": 69,
+   "cloud": 55,
    "wave": 3.1,
    "swell": 2.1
   },
@@ -310,19 +310,19 @@
    {
     "date": "2026-12-21",
     "code": 0,
-    "tmax": 22.6,
+    "tmax": 22.5,
     "tmin": 21.2,
-    "windMax": 10.46,
-    "windDir": 68,
+    "windMax": 10.28,
+    "windDir": 69,
     "waveMax": 3.12
    },
    {
     "date": "2026-12-22",
     "code": 0,
-    "tmax": 23.1,
-    "tmin": 22.2,
-    "windMax": 9.98,
-    "windDir": 63,
+    "tmax": 22.9,
+    "tmin": 21.7,
+    "windMax": 10.16,
+    "windDir": 64,
     "waveMax": 3
    },
    {
@@ -330,7 +330,7 @@
     "code": 0,
     "tmax": 22.9,
     "tmin": 22.1,
-    "windMax": 10.37,
+    "windMax": 9.88,
     "windDir": 75,
     "waveMax": 2.92
    },
@@ -338,9 +338,9 @@
     "date": "2026-12-24",
     "code": 0,
     "tmax": 23.1,
-    "tmin": 22.3,
-    "windMax": 8.34,
-    "windDir": 75,
+    "tmin": 22.1,
+    "windMax": 8.22,
+    "windDir": 70,
     "waveMax": 2.3
    }
   ]
@@ -603,7 +603,7 @@
   "date": "2026-12-20",
   "type": "reel",
   "caption": "What happens if we capsize in the middle of the Atlantic Ocean? 🌊",
-  "likes": 55,
+  "likes": 61,
   "comments": 2,
   "image": "posts/DhLr_W6s2Xz.jpg"
  },
