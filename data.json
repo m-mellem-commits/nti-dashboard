@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:41:11Z",
+ "updated": "2026-12-21T19:26:42Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 25,1°N 22,1°V",
-  "location_en": "Mid-Atlantic, 25.1°N 22.1°W",
-  "location_hi": "अटलांटिक के बीच, 25.1°N 22.1°W",
-  "lat": 25.1493,
-  "lon": -22.0682,
-  "fetched": "2026-12-21T16:41:11Z",
+  "location": "Midt i Atlanterhavet, 24,8°N 22,7°V",
+  "location_en": "Mid-Atlantic, 24.8°N 22.7°W",
+  "location_hi": "अटलांटिक के बीच, 24.8°N 22.7°W",
+  "lat": 24.7846,
+  "lon": -22.743,
+  "fetched": "2026-12-21T19:26:42Z",
   "current": {
-   "temp": 21.9,
-   "wind": 8.81,
-   "gust": 12.4,
-   "windDir": 62,
+   "temp": 22,
+   "wind": 10.14,
+   "gust": 13.5,
+   "windDir": 61,
    "code": 0,
-   "cloud": 55,
-   "wave": 3.1,
-   "swell": 2.1
+   "cloud": 4,
+   "wave": 3.04,
+   "swell": 2
   },
   "daily": [
    {
     "date": "2026-12-21",
-    "code": 0,
-    "tmax": 22.5,
-    "tmin": 21.2,
-    "windMax": 10.28,
-    "windDir": 69,
-    "waveMax": 3.12
+    "code": 51,
+    "tmax": 22.8,
+    "tmin": 21.5,
+    "windMax": 10.87,
+    "windDir": 71,
+    "waveMax": 3.06
    },
    {
     "date": "2026-12-22",
-    "code": 0,
-    "tmax": 22.9,
-    "tmin": 21.7,
-    "windMax": 10.16,
-    "windDir": 64,
-    "waveMax": 3
+    "code": 51,
+    "tmax": 22.3,
+    "tmin": 21.4,
+    "windMax": 10.13,
+    "windDir": 68,
+    "waveMax": 2.98
    },
    {
     "date": "2026-12-23",
-    "code": 0,
-    "tmax": 22.9,
-    "tmin": 22.1,
-    "windMax": 9.88,
-    "windDir": 75,
-    "waveMax": 2.92
+    "code": 51,
+    "tmax": 22.1,
+    "tmin": 21.1,
+    "windMax": 10.48,
+    "windDir": 73,
+    "waveMax": 2.88
    },
    {
     "date": "2026-12-24",
-    "code": 0,
-    "tmax": 23.1,
-    "tmin": 22.1,
-    "windMax": 8.22,
-    "windDir": 70,
-    "waveMax": 2.3
+    "code": 51,
+    "tmax": 22.3,
+    "tmin": 21.1,
+    "windMax": 8.27,
+    "windDir": 72,
+    "waveMax": 2.32
    }
   ]
  },
@@ -430,6 +430,22 @@
   ],
   "team": [
    {
+    "date": "2026-12-21",
+    "text": "En flygefisk traff Kim rett i ansiktet under nattevakten på dag 5 og slo ham nesten av setet.",
+    "text_en": "A flying fish hit Kim right in the face during the night watch on day 5 and nearly knocked him off his seat.",
+    "text_hi": "पाँचवें दिन रात की पहरेदारी के दौरान एक उड़ने वाली मछली सीधे Kim के चेहरे पर आ लगी और उन्हें लगभग सीट से गिरा दिया।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhOM8fZMklI/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-21",
+    "text": "Morgenkaffe med Oddbjørn og soloppgang over Atlanteren – mannskapets morgenritual på dag 5.",
+    "text_en": "Morning coffee with Oddbjørn and a sunrise over the Atlantic – the crew's morning ritual on day 5.",
+    "text_hi": "Oddbjørn के साथ सुबह की कॉफ़ी और अटलांटिक पर सूर्योदय – पाँचवें दिन दल की सुबह की रस्म।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhOMGZQsTRc/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-20",
     "text": "Hva skjer om båten kantrer midt på Atlanteren? Laget forklarer at robåten retter seg opp av seg selv – men at én åpen luke kan endre alt.",
     "text_en": "What happens if the boat capsizes mid-Atlantic? The team explains that the rowing boat rights itself – but a single open hatch could change everything.",
@@ -491,22 +507,6 @@
     "text_en": "An honest Day 2 update: Kim tried both seasickness patches and wristbands but still threw up twice during the night.",
     "text_hi": "दूसरे दिन का ईमानदार अपडेट: Kim ने समुद्री बीमारी के पैच और रिस्टबैंड दोनों आज़माए, फिर भी रात में दो बार उल्टी हो गई।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIbSH_oBy8/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Laget er endelig ute av sidevinden og gjør god fart sørvestover, forteller kaptein Rakesh i en oppdatering fra havet.",
-    "text_en": "The crew is finally out of the crosswind and making good progress southwest, captain Rakesh reports from the ocean.",
-    "text_hi": "टीम आख़िरकार तिरछी हवा से बाहर निकल आई है और दक्षिण-पश्चिम की ओर अच्छी प्रगति कर रही है, कप्तान Rakesh समुद्र से बताते हैं।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIIURRI8rt/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-18",
-    "text": "Dag 3 på Atlanteren: en bølge slår over roeren midt i takten, og Oddbjørn gjør seg klar til å gå av nattskiftet – rundt dem er det bare hav.",
-    "text_en": "Day 3 on the Atlantic: a wave crashes over the rower mid-stroke as Oddbjørn gets ready to finish the night shift – nothing but ocean around them.",
-    "text_hi": "अटलांटिक पर तीसरा दिन: चप्पू चलाते समय एक लहर नाविक पर टूटती है, और Oddbjørn रात की पाली ख़त्म करने की तैयारी करते हैं – चारों ओर सिर्फ़ समुद्र है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhG-JRRMTPX/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLr_W6s2Xz/",
-  "date": "2026-12-20",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhOM8fZMklI/",
+  "date": "2026-12-21",
   "type": "reel",
-  "caption": "What happens if we capsize in the middle of the Atlantic Ocean? 🌊",
-  "likes": 61,
-  "comments": 2,
-  "image": "posts/DhLr_W6s2Xz.jpg"
+  "caption": "A flying fish hit Kim right in the face during the night watch🤣🤣",
+  "likes": 9,
+  "comments": 0,
+  "image": "posts/DhOM8fZMklI.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
