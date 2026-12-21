@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:41:00Z",
+ "updated": "2026-12-21T10:41:46Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "अटलांटिक के बीच, 25.1°N 22.1°W",
   "lat": 25.1493,
   "lon": -22.0682,
-  "fetched": "2026-12-21T08:41:00Z",
+  "fetched": "2026-12-21T10:41:46Z",
   "current": {
-   "temp": 21.8,
-   "wind": 10.28,
-   "gust": 13.8,
-   "windDir": 72,
+   "temp": 22.4,
+   "wind": 9.85,
+   "gust": 13.3,
+   "windDir": 75,
    "code": 0,
-   "cloud": 79,
-   "wave": 2.9,
-   "swell": 2.2
+   "cloud": 76,
+   "wave": 3,
+   "swell": 2.24
   },
   "daily": [
    {
     "date": "2026-12-21",
     "code": 0,
     "tmax": 22.8,
-    "tmin": 21.6,
-    "windMax": 10.31,
-    "windDir": 68,
+    "tmin": 21.4,
+    "windMax": 10.26,
+    "windDir": 69,
     "waveMax": 3.16
    },
    {
     "date": "2026-12-22",
     "code": 0,
-    "tmax": 23.1,
-    "tmin": 22.3,
-    "windMax": 10.5,
-    "windDir": 66,
+    "tmax": 23,
+    "tmin": 22.1,
+    "windMax": 10.06,
+    "windDir": 65,
     "waveMax": 3.1
    },
    {
     "date": "2026-12-23",
     "code": 0,
     "tmax": 22.9,
-    "tmin": 22,
-    "windMax": 10.32,
+    "tmin": 22.1,
+    "windMax": 10.37,
     "windDir": 75,
     "waveMax": 2.88
    },
    {
     "date": "2026-12-24",
     "code": 0,
-    "tmax": 22.9,
-    "tmin": 22.2,
-    "windMax": 7.93,
-    "windDir": 76,
+    "tmax": 23.1,
+    "tmin": 22.3,
+    "windMax": 8.34,
+    "windDir": 75,
     "waveMax": 2.26
    }
   ]
@@ -512,6 +512,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-21",
+    "text": "Delphi viser Rakesh som «trimmer porteføljen» om bord – mindre vekt gir raskere båt på den 4800 km lange turen, og Delphi kaller det å vekte seg ned.",
+    "text_en": "Delphi shows Rakesh 'trimming the portfolio' on board – less weight means a faster boat over the 4,800 km crossing, which Delphi calls reducing its weighting.",
+    "text_hi": "Delphi दिखाता है कि Rakesh नाव पर 'पोर्टफोलियो ट्रिम' कर रहे हैं – 4800 किमी की यात्रा में कम वज़न का मतलब तेज़ नाव है, और Delphi इसे वज़न घटाना कहता है।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhNEU2rNCEM/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-19",
     "text": "Delphi forteller at Kim har vært sjøsyk men fortsetter å ro, og at de første dagene handler om å venne seg til et nytt liv på havet.",
     "text_en": "Delphi says Kim has been seasick but keeps rowing, and that the first days are about getting used to a new life at sea.",
@@ -582,14 +590,6 @@
     "text_hi": "Jotron गर्व से टीम को EPIRB, AIS-SART और पर्सनल लोकेटर बीकन (PLB) देकर किनारे से दूर अतिरिक्त सुरक्षा प्रदान कर रहा है।",
     "url": "https://www.instagram.com/jotron1967/p/Dgxl4ceCBPX/",
     "source": "Instagram @jotron1967"
-   },
-   {
-    "date": "2026-12-10",
-    "text": "MSO Studio er på plass på La Gomera for å heie fram laget som sponsor – dag 2 på øya.",
-    "text_en": "MSO Studio is on La Gomera to cheer the team on as a sponsor – day 2 on the island.",
-    "text_hi": "MSO Studio प्रायोजक के रूप में टीम का उत्साह बढ़ाने के लिए ला गोमेरा में मौजूद है – द्वीप पर दूसरा दिन।",
-    "url": "https://www.instagram.com/mso_studio_as/p/Dgx1XxDjndr/",
-    "source": "Instagram @mso_studio_as"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-20",
   "type": "reel",
   "caption": "What happens if we capsize in the middle of the Atlantic Ocean? 🌊",
-  "likes": 43,
+  "likes": 50,
   "comments": 2,
   "image": "posts/DhLr_W6s2Xz.jpg"
  },
