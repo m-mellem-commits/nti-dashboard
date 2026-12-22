@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:52:00Z",
+ "updated": "2026-12-22T15:05:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 24.2°N 23.6°W",
   "lat": 24.2233,
   "lon": -23.5791,
-  "fetched": "2026-12-22T13:50:00Z",
+  "fetched": "2026-12-22T14:30:00Z",
   "current": {
-   "temp": 22.5,
-   "wind": 9.26,
+   "temp": 22.3,
+   "wind": 9.37,
    "gust": 12.3,
-   "windDir": 81,
-   "code": 3,
-   "cloud": 85,
+   "windDir": 79,
+   "code": 2,
+   "cloud": 65,
    "wave": 2.98,
-   "swell": 1.92
+   "swell": 1.9
   },
   "daily": [
    {
@@ -347,6 +347,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-22",
+    "text": "Arrangøren forteller hvordan man følger løpet dag for dag, og melder at de 40 lagene til sammen har rodd 16 679 nautiske mil i 17–22 knop vind og 2–3 meter høye bølger.",
+    "text_en": "The organiser explains how to follow the race day by day and reports that the 40 crews have rowed 16,679 nautical miles between them in 17–22 knot winds and 2–3 metre waves.",
+    "text_hi": "आयोजक बताते हैं कि दौड़ को रोज़ाना कैसे फ़ॉलो करें, और बताते हैं कि 40 टीमें मिलकर 17–22 नॉट की हवा और 2–3 मीटर ऊँची लहरों में 16,679 नॉटिकल मील चप्पू चला चुकी हैं।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DhQSXMdiNO2/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-22",
     "text": "Dag 7: Atlantx har tatt ledelsen med 2094 nautiske mil igjen, The Racing Mos var raskest siste døgn (84 nm), gROW klatret tre plasser, og feltet har til sammen rodd 16 679 nm.",
@@ -418,14 +426,6 @@
     "text": "Mens alle venter på ny startdato og -tid, deler arrangøren stemningsbilder fra La Gomera og minner om daglige oppdateringer i stories.",
     "text_en": "While everyone waits for the new start date and time, the organiser shares atmosphere shots from La Gomera and points to daily updates in its stories.",
     "text_hi": "नई शुरुआती तारीख़ और समय के इंतज़ार में आयोजक ला गोमेरा के माहौल की तस्वीरें साझा करते हैं और स्टोरीज़ में रोज़ाना अपडेट की याद दिलाते हैं।"
-   },
-   {
-    "date": "2026-12-10",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/DgxufrYIEhC/",
-    "source": "Instagram @worlds.toughest.row",
-    "text": "Arrangøren minner om 121 roere, 40 lag og 18 nasjoner klare på La Gomera – starttidspunktet er fortsatt ikke bekreftet.",
-    "text_en": "The organiser highlights 121 rowers, 40 teams and 18 nations ready on La Gomera – the start time is still to be confirmed.",
-    "text_hi": "आयोजक बताते हैं कि ला गोमेरा पर 121 रोअर, 40 टीमें और 18 देश तैयार हैं – शुरुआत का समय अभी तय नहीं है।"
    }
   ],
   "team": [
