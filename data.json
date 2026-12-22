@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:41:03Z",
+ "updated": "2026-12-22T06:41:17Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,68 +290,68 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 24,8°N 22,7°V",
-  "location_en": "Mid-Atlantic, 24.8°N 22.7°W",
-  "location_hi": "अटलांटिक के बीच, 24.8°N 22.7°W",
-  "lat": 24.7846,
-  "lon": -22.743,
-  "fetched": "2026-12-21T22:41:03Z",
+  "location": "Midt i Atlanterhavet, 24,4°N 23,4°V",
+  "location_en": "Mid-Atlantic, 24.4°N 23.4°W",
+  "location_hi": "अटलांटिक के बीच, 24.4°N 23.4°W",
+  "lat": 24.374,
+  "lon": -23.3675,
+  "fetched": "2026-12-22T06:41:17Z",
   "current": {
-   "temp": 22,
-   "wind": 9.62,
-   "gust": 12.6,
-   "windDir": 69,
-   "code": 3,
-   "cloud": 100,
-   "wave": 3,
-   "swell": 1.98
+   "temp": 21.3,
+   "wind": 9.9,
+   "gust": 13.3,
+   "windDir": 71,
+   "code": 1,
+   "cloud": 42,
+   "wave": 3.04,
+   "swell": 1.72
   },
   "daily": [
    {
-    "date": "2026-12-21",
-    "code": 51,
-    "tmax": 22.8,
-    "tmin": 21.5,
-    "windMax": 10.87,
-    "windDir": 71,
-    "waveMax": 3.06
-   },
-   {
     "date": "2026-12-22",
     "code": 51,
-    "tmax": 22.3,
-    "tmin": 21.4,
-    "windMax": 10.13,
-    "windDir": 68,
-    "waveMax": 2.98
+    "tmax": 22.7,
+    "tmin": 20.8,
+    "windMax": 11.18,
+    "windDir": 70,
+    "waveMax": 3.16
    },
    {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.1,
-    "tmin": 21.1,
-    "windMax": 10.48,
-    "windDir": 73,
-    "waveMax": 2.88
+    "tmax": 22.3,
+    "tmin": 21.3,
+    "windMax": 11.65,
+    "windDir": 75,
+    "waveMax": 2.92
    },
    {
     "date": "2026-12-24",
+    "code": 3,
+    "tmax": 22.1,
+    "tmin": 21.2,
+    "windMax": 8.37,
+    "windDir": 78,
+    "waveMax": 2.42
+   },
+   {
+    "date": "2026-12-25",
     "code": 51,
-    "tmax": 22.3,
-    "tmin": 21.1,
-    "windMax": 8.27,
-    "windDir": 72,
-    "waveMax": 2.32
+    "tmax": 22.8,
+    "tmin": 21.5,
+    "windMax": 6.74,
+    "windDir": 92,
+    "waveMax": 2.22
    }
   ]
  },
  "news": {
   "organizer": [
    {
-    "date": "2026-12-21",
-    "text": "Arrangøren melder at Norwegian Team India er døgnets største klatrer med fire plasser opp; Atlantic Rowmance leder med 2191 nautiske mil igjen, og feltet har til sammen rodd 12 529 nm.",
-    "text_en": "The organiser reports that Norwegian Team India is the day's biggest climber, up four places; Atlantic Rowmance leads with 2,191 nautical miles to go, and the fleet has rowed 12,529 nm in total.",
-    "text_hi": "आयोजक के अनुसार Norwegian Team India दिन की सबसे बड़ी छलांग लगाने वाली टीम है, जो चार स्थान ऊपर आई है; Atlantic Rowmance 2,191 समुद्री मील शेष के साथ आगे है, और पूरे बेड़े ने कुल 12,529 समुद्री मील तय किए हैं।",
+    "date": "2026-12-22",
+    "text": "Dag 6: Atlantx har tatt ledelsen med 2117 nautiske mil igjen og var raskest siste døgn (83 nm), mens feltet til sammen har rodd 15 598 nm.",
+    "text_en": "Day 6: Atlantx have taken the lead with 2,117 nautical miles to go and were fastest over the last 24 hours (83 nm), while the fleet has rowed 15,598 nm in total.",
+    "text_hi": "दिन 6: Atlantx 2,117 समुद्री मील शेष के साथ आगे निकल गई है और पिछले 24 घंटों में सबसे तेज़ रही (83 समुद्री मील), जबकि पूरे बेड़े ने कुल 15,598 समुद्री मील तय किए हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-21",
   "type": "reel",
   "caption": "A flying fish hit Kim right in the face during the night watch🤣🤣",
-  "likes": 114,
+  "likes": 144,
   "comments": 7,
   "image": "posts/DhOM8fZMklI.jpg"
  },
