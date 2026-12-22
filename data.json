@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:41:17Z",
+ "updated": "2026-12-22T08:42:09Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 24.4°N 23.4°W",
   "lat": 24.374,
   "lon": -23.3675,
-  "fetched": "2026-12-22T06:41:17Z",
+  "fetched": "2026-12-22T08:42:09Z",
   "current": {
-   "temp": 21.3,
-   "wind": 9.9,
-   "gust": 13.3,
-   "windDir": 71,
-   "code": 1,
-   "cloud": 42,
-   "wave": 3.04,
-   "swell": 1.72
+   "temp": 21.5,
+   "wind": 9.85,
+   "gust": 13.4,
+   "windDir": 73,
+   "code": 51,
+   "cloud": 100,
+   "wave": 3,
+   "swell": 1.92
   },
   "daily": [
    {
@@ -327,19 +327,19 @@
    },
    {
     "date": "2026-12-24",
-    "code": 3,
-    "tmax": 22.1,
-    "tmin": 21.2,
-    "windMax": 8.37,
-    "windDir": 78,
+    "code": 51,
+    "tmax": 22.5,
+    "tmin": 21.1,
+    "windMax": 7.92,
+    "windDir": 77,
     "waveMax": 2.42
    },
    {
     "date": "2026-12-25",
     "code": 51,
-    "tmax": 22.8,
-    "tmin": 21.5,
-    "windMax": 6.74,
+    "tmax": 22.4,
+    "tmin": 21.4,
+    "windMax": 7.27,
     "windDir": 92,
     "waveMax": 2.22
    }
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-22",
-    "text": "Dag 6: Atlantx har tatt ledelsen med 2117 nautiske mil igjen og var raskest siste døgn (83 nm), mens feltet til sammen har rodd 15 598 nm.",
-    "text_en": "Day 6: Atlantx have taken the lead with 2,117 nautical miles to go and were fastest over the last 24 hours (83 nm), while the fleet has rowed 15,598 nm in total.",
-    "text_hi": "दिन 6: Atlantx 2,117 समुद्री मील शेष के साथ आगे निकल गई है और पिछले 24 घंटों में सबसे तेज़ रही (83 समुद्री मील), जबकि पूरे बेड़े ने कुल 15,598 समुद्री मील तय किए हैं।",
+    "text": "Dag 7: Atlantx leder fortsatt med 2105 nautiske mil igjen, The Racing Mos var raskest siste døgn (84 nm), og feltet har til sammen rodd 16 134 nm.",
+    "text_en": "Day 7: Atlantx still lead with 2,105 nautical miles to go, The Racing Mos were fastest over the last 24 hours (84 nm), and the fleet has rowed 16,134 nm in total.",
+    "text_hi": "दिन 7: Atlantx 2,105 समुद्री मील शेष के साथ अब भी आगे है, The Racing Mos पिछले 24 घंटों में सबसे तेज़ रही (84 समुद्री मील), और पूरे बेड़े ने कुल 16,134 समुद्री मील तय किए हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,8 +603,8 @@
   "date": "2026-12-21",
   "type": "reel",
   "caption": "A flying fish hit Kim right in the face during the night watch🤣🤣",
-  "likes": 144,
-  "comments": 7,
+  "likes": 151,
+  "comments": 8,
   "image": "posts/DhOM8fZMklI.jpg"
  },
  "notes_en": [
