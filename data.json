@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:50:00Z",
+ "updated": "2026-12-23T06:54:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 24,2°N 23,6°V",
-  "location_en": "Mid-Atlantic, 24.2°N 23.6°W",
-  "location_hi": "अटलांटिक के बीच, 24.2°N 23.6°W",
-  "lat": 24.2233,
-  "lon": -23.5791,
-  "fetched": "2026-12-22T19:45:00Z",
+  "location": "Midt i Atlanterhavet, 23,7°N 24,8°V",
+  "location_en": "Mid-Atlantic, 23.7°N 24.8°W",
+  "location_hi": "अटलांटिक के बीच, 23.7°N 24.8°W",
+  "lat": 23.6671,
+  "lon": -24.7784,
+  "fetched": "2026-12-23T06:55:00Z",
   "current": {
-   "temp": 22.3,
-   "wind": 10.87,
-   "gust": 14.3,
-   "windDir": 69,
-   "code": 3,
-   "cloud": 86,
-   "wave": 3,
-   "swell": 1.82
+   "temp": 22.1,
+   "wind": 9.21,
+   "gust": 13.7,
+   "windDir": 78,
+   "code": 1,
+   "cloud": 35,
+   "wave": 2.9,
+   "swell": 2.04
   },
   "daily": [
    {
-    "date": "2026-12-22",
-    "code": 51,
-    "tmax": 22.6,
-    "tmin": 21.3,
-    "windMax": 11.42,
-    "windDir": 72,
-    "waveMax": 3.12
-   },
-   {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.2,
-    "tmin": 21.2,
-    "windMax": 11.45,
-    "windDir": 75,
+    "tmax": 22.8,
+    "tmin": 20.9,
+    "windMax": 10.66,
+    "windDir": 77,
     "waveMax": 3
    },
    {
     "date": "2026-12-24",
-    "code": 3,
-    "tmax": 22.3,
+    "code": 51,
+    "tmax": 22.6,
     "tmin": 21.5,
-    "windMax": 7.74,
-    "windDir": 76,
-    "waveMax": 2.52
+    "windMax": 7.89,
+    "windDir": 78,
+    "waveMax": 2.74
    },
    {
     "date": "2026-12-25",
-    "code": 51,
-    "tmax": 22.8,
-    "tmin": 21.5,
-    "windMax": 7.42,
-    "windDir": 106,
-    "waveMax": 2.32
+    "code": 3,
+    "tmax": 23.1,
+    "tmin": 21.9,
+    "windMax": 6.39,
+    "windDir": 102,
+    "waveMax": 2.42
+   },
+   {
+    "date": "2026-12-26",
+    "code": 3,
+    "tmax": 23.3,
+    "tmin": 22.3,
+    "windMax": 10.76,
+    "windDir": 110,
+    "waveMax": 2.38
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-23",
+    "text": "Dag 7: Atlantx leder med 2051 nautiske mil igjen, gROW var raskest siste døgn (83 nm), og Norwegian Team India er dagens største klatrer med tre plasser opp.",
+    "text_en": "Day 7: Atlantx lead with 2,051 nautical miles to go, gROW were fastest over the last 24 hours (83 nm), and Norwegian Team India are the day's biggest climbers, up three places.",
+    "text_hi": "दिन 7: Atlantx 2,051 समुद्री मील शेष के साथ आगे है, gROW पिछले 24 घंटों में सबसे तेज़ रही (83 समुद्री मील), और Norwegian Team India तीन स्थान ऊपर चढ़कर दिन की सबसे बड़ी छलांग लगाने वाली टीम बनी।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
    {
     "date": "2026-12-22",
     "text": "Arrangøren forteller hvordan man følger løpet dag for dag, og melder at de 40 lagene til sammen har rodd 16 679 nautiske mil i 17–22 knop vind og 2–3 meter høye bølger.",
@@ -354,14 +362,6 @@
     "text_hi": "आयोजक बताते हैं कि दौड़ को रोज़ाना कैसे फ़ॉलो करें, और बताते हैं कि 40 टीमें मिलकर 17–22 नॉट की हवा और 2–3 मीटर ऊँची लहरों में 16,679 नॉटिकल मील चप्पू चला चुकी हैं।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DhQSXMdiNO2/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Dag 7: Atlantx leder med 2082 nautiske mil igjen, The Racing Mos var raskest siste døgn (84 nm) og klatret to plasser, og feltet har til sammen rodd 17 210 nm.",
-    "text_en": "Day 7: Atlantx lead with 2,082 nautical miles to go, The Racing Mos were fastest over the last 24 hours (84 nm) and climbed two places, and the fleet has rowed 17,210 nm in total.",
-    "text_hi": "दिन 7: Atlantx 2,082 समुद्री मील शेष के साथ आगे है, The Racing Mos पिछले 24 घंटों में सबसे तेज़ रही (84 समुद्री मील) और दो स्थान ऊपर चढ़ी, और पूरे बेड़े ने कुल 17,210 समुद्री मील तय किए हैं।",
-    "url": "https://www.worldstoughestrow.com/live/",
-    "source": "worldstoughestrow.com"
    },
    {
     "date": "2026-12-17",
@@ -429,6 +429,14 @@
    }
   ],
   "team": [
+   {
+    "date": "2026-12-22",
+    "text": "Hvordan går fire roere på do midt på Atlanteren? En humoristisk animasjon viser at bøtta blir en del av hverdagen om bord.",
+    "text_en": "How do four rowers go to the toilet in the middle of the Atlantic? A humorous animation shows how the bucket becomes part of daily life on board.",
+    "text_hi": "अटलांटिक के बीच चार रोअर शौचालय कैसे जाते हैं? एक मज़ेदार एनीमेशन दिखाता है कि नाव पर बाल्टी रोज़मर्रा की ज़िंदगी का हिस्सा बन जाती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhQx50-sKMU/",
+    "source": "Instagram"
+   },
    {
     "date": "2026-12-21",
     "text": "En flygefisk traff Kim rett i ansiktet under nattevakten på dag 5 og slo ham nesten av setet.",
@@ -499,14 +507,6 @@
     "text_en": "A wave breaks over the side and washes across the deck – the video shows the crew simply keep on rowing.",
     "text_hi": "एक लहर नाव के किनारे से टकराकर डेक पर बह जाती है – वीडियो में दिखता है कि दल फिर भी रोइंग जारी रखता है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhI5L-Ko3Jp/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Ærlig oppdatering fra dag 2: Kim prøvde både plaster og armbånd mot sjøsyke, men kastet likevel opp to ganger i løpet av natta.",
-    "text_en": "An honest Day 2 update: Kim tried both seasickness patches and wristbands but still threw up twice during the night.",
-    "text_hi": "दूसरे दिन का ईमानदार अपडेट: Kim ने समुद्री बीमारी के पैच और रिस्टबैंड दोनों आज़माए, फिर भी रात में दो बार उल्टी हो गई।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhIbSH_oBy8/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhOM8fZMklI/",
-  "date": "2026-12-21",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhQx50-sKMU/",
+  "date": "2026-12-22",
   "type": "reel",
-  "caption": "A flying fish hit Kim right in the face during the night watch🤣🤣",
-  "likes": 177,
-  "comments": 9,
-  "image": "posts/DhOM8fZMklI.jpg"
+  "caption": "How do four rowers go to the toilet in the middle of the Atlantic? 🪣🌊",
+  "likes": 15,
+  "comments": 0,
+  "image": "posts/DhQx50-sKMU.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
