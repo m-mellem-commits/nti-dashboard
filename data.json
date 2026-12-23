@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:42:00Z",
+ "updated": "2026-12-23T10:41:23Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,29 +290,29 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 23,7°N 24,8°V",
-  "location_en": "Mid-Atlantic, 23.7°N 24.8°W",
-  "location_hi": "अटलांटिक के बीच, 23.7°N 24.8°W",
-  "lat": 23.6671,
-  "lon": -24.7784,
-  "fetched": "2026-12-23T08:40:00Z",
+  "location": "Midt i Atlanterhavet, 23,6°N 25,0°V",
+  "location_en": "Mid-Atlantic, 23.6°N 25.0°W",
+  "location_hi": "अटलांटिक के बीच, 23.6°N 25.0°W",
+  "lat": 23.5805,
+  "lon": -24.9859,
+  "fetched": "2026-12-23T10:41:23Z",
   "current": {
-   "temp": 21.3,
-   "wind": 9.37,
-   "gust": 12.4,
-   "windDir": 81,
+   "temp": 21.5,
+   "wind": 9.14,
+   "gust": 12.2,
+   "windDir": 82,
    "code": 51,
-   "cloud": 64,
-   "wave": 2.82,
-   "swell": 1.9
+   "cloud": 58,
+   "wave": 2.74,
+   "swell": 2.1
   },
   "daily": [
    {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.8,
-    "tmin": 20.9,
-    "windMax": 10.66,
+    "tmax": 22.9,
+    "tmin": 21.3,
+    "windMax": 11.07,
     "windDir": 77,
     "waveMax": 3.0
    },
@@ -321,27 +321,27 @@
     "code": 51,
     "tmax": 22.6,
     "tmin": 21.5,
-    "windMax": 7.89,
+    "windMax": 8.08,
     "windDir": 78,
     "waveMax": 2.74
    },
    {
     "date": "2026-12-25",
     "code": 3,
-    "tmax": 23.1,
-    "tmin": 21.9,
-    "windMax": 6.39,
-    "windDir": 102,
+    "tmax": 23.2,
+    "tmin": 22.0,
+    "windMax": 6.45,
+    "windDir": 100,
     "waveMax": 2.42
    },
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 23.3,
-    "tmin": 22.3,
-    "windMax": 10.76,
-    "windDir": 110,
-    "waveMax": 2.38
+    "tmax": 23.5,
+    "tmin": 22.5,
+    "windMax": 10.92,
+    "windDir": 111,
+    "waveMax": 2.32
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-22",
   "type": "reel",
   "caption": "How do four rowers go to the toilet in the middle of the Atlantic? 🪣🌊",
-  "likes": 15,
+  "likes": 16,
   "comments": 0,
   "image": "posts/DhQx50-sKMU.jpg"
  },
