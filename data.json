@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:42:05Z",
+ "updated": "2026-12-23T20:41:10Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 23,5°N 25,2°V",
-  "location_en": "Mid-Atlantic, 23.5°N 25.2°W",
-  "location_hi": "अटलांटिक के बीच, 23.5°N 25.2°W",
-  "lat": 23.4613,
-  "lon": -25.1802,
-  "fetched": "2026-12-23T18:42:05Z",
+  "location": "Midt i Atlanterhavet, 23,3°N 25,4°V",
+  "location_en": "Mid-Atlantic, 23.3°N 25.4°W",
+  "location_hi": "अटलांटिक के बीच, 23.3°N 25.4°W",
+  "lat": 23.341,
+  "lon": -25.388,
+  "fetched": "2026-12-23T20:41:10Z",
   "current": {
-   "temp": 22.4,
-   "wind": 7,
-   "gust": 9.8,
-   "windDir": 75,
+   "temp": 22.6,
+   "wind": 6.27,
+   "gust": 8.4,
+   "windDir": 67,
    "code": 0,
-   "cloud": 13,
-   "wave": 2.38,
-   "swell": 2.02
+   "cloud": 10,
+   "wave": 2.34,
+   "swell": 1.96
   },
   "daily": [
    {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.6,
+    "tmax": 22.8,
     "tmin": 21.3,
-    "windMax": 11.83,
-    "windDir": 78,
-    "waveMax": 2.88
+    "windMax": 11.86,
+    "windDir": 79,
+    "waveMax": 2.86
    },
    {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 22.5,
+    "tmax": 23,
     "tmin": 21.7,
-    "windMax": 7.5,
+    "windMax": 8.14,
     "windDir": 75,
     "waveMax": 2.78
    },
    {
     "date": "2026-12-25",
-    "code": 3,
-    "tmax": 23.3,
-    "tmin": 22.1,
-    "windMax": 5.1,
-    "windDir": 100,
-    "waveMax": 2.44
+    "code": 51,
+    "tmax": 22.7,
+    "tmin": 21.2,
+    "windMax": 6.4,
+    "windDir": 97,
+    "waveMax": 2.42
    },
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 24,
-    "tmin": 22.3,
-    "windMax": 10.4,
-    "windDir": 118,
-    "waveMax": 2.32
+    "tmax": 24.1,
+    "tmin": 22.4,
+    "windMax": 9.74,
+    "windDir": 124,
+    "waveMax": 2.28
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-23",
+    "text": "Arrangøren har lagt ut en kort «Unfiltered»-video sendt fra Norwegian Team India på dag 8 midt på havet.",
+    "text_en": "The organiser has posted a short 'Unfiltered' video sent in by Norwegian Team India from day 8 at sea.",
+    "text_hi": "आयोजक ने समुद्र में दिन 8 से Norwegian Team India द्वारा भेजा गया एक छोटा 'Unfiltered' वीडियो साझा किया है।",
+    "url": "https://www.youtube.com/watch?v=rXxf_56WrLQ",
+    "source": "worldstoughestrow.com (YouTube)"
+   },
    {
     "date": "2026-12-23",
     "text": "Arrangøren viser en marlin som besøkte The Daisy Voyage, og forklarer at marlinangrep kan sende nebbet rett gjennom skroget – derfor har alle båter utstyr for å tette hull.",
@@ -357,9 +365,9 @@
    },
    {
     "date": "2026-12-23",
-    "text": "Dag 8: Atlantx leder med 2026 nautiske mil igjen, Claverdon Lions var raskest siste døgn (77 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
-    "text_en": "Day 8: Atlantx lead with 2,026 nautical miles to go, Claverdon Lions were fastest over the last 24 hours (77 nm), and Norwegian Team India are again the biggest climbers, up three places.",
-    "text_hi": "दिन 8: Atlantx 2,026 समुद्री मील शेष के साथ आगे है, Claverdon Lions पिछले 24 घंटों में सबसे तेज़ रही (77 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
+    "text": "Dag 8: Atlantx leder med 2015 nautiske mil igjen, Claverdon Lions var raskest siste døgn (75 nm), og Norwegian Team India er dagens største klatrer med tre plasser fram.",
+    "text_en": "Day 8: Atlantx leads with 2,015 nautical miles to go, Claverdon Lions were fastest over the last 24 hours (75 nm), and Norwegian Team India is the day's biggest climber, up three places.",
+    "text_hi": "दिन 8: Atlantx 2,015 नॉटिकल मील शेष के साथ आगे है, Claverdon Lions पिछले 24 घंटों में सबसे तेज़ रही (75 nm), और Norwegian Team India तीन स्थान ऊपर चढ़कर आज की सबसे बड़ी छलांग लगाने वाली टीम है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -418,14 +426,6 @@
     "text_hi": "शुरुआत टलने के कारण कई परिवारों और दोस्तों को ला गोमेरा छोड़ना पड़ा और उन्होंने फ़ेरी टर्मिनल पर विदा ली – शुरुआत बुधवार 16 दिसंबर को 08:00 UTC पर YouTube पर लाइव दिखाई जाएगी।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/Dg7c-svCM-_/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-13",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/Dg5iOESoxNl/",
-    "source": "Instagram @worlds.toughest.row",
-    "text": "Ny start bekreftet: løpsleder Carsten Heron melder at Atlantic 2026 starter onsdag 16.12. kl. 08.00 UTC, med direktesending på YouTube.",
-    "text_en": "New start confirmed: race director Carsten Heron announces that Atlantic 2026 starts on Wednesday 16 December at 08:00 UTC, streamed live on YouTube.",
-    "text_hi": "नई शुरुआत की पुष्टि: रेस डायरेक्टर Carsten Heron ने घोषणा की कि Atlantic 2026 बुधवार 16 दिसंबर को 08:00 UTC पर शुरू होगी, YouTube पर लाइव प्रसारण के साथ।"
    }
   ],
   "team": [
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 11,
+  "likes": 30,
   "comments": 0,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
