@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:41:21Z",
+ "updated": "2026-12-23T16:41:59Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "अटलांटिक के बीच, 23.5°N 25.2°W",
   "lat": 23.4613,
   "lon": -25.1802,
-  "fetched": "2026-12-23T14:41:21Z",
+  "fetched": "2026-12-23T16:41:59Z",
   "current": {
-   "temp": 21.9,
-   "wind": 7.98,
-   "gust": 11.2,
-   "windDir": 78,
+   "temp": 22.1,
+   "wind": 7.83,
+   "gust": 10.5,
+   "windDir": 82,
    "code": 51,
-   "cloud": 67,
-   "wave": 2.58,
+   "cloud": 38,
+   "wave": 2.48,
    "swell": 2.06
   },
   "daily": [
@@ -337,7 +337,7 @@
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 24,
+    "tmax": 24.0,
     "tmin": 22.3,
     "windMax": 10.4,
     "windDir": 118,
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-23",
-    "text": "Dag 8: Atlantx leder med 2033 nautiske mil igjen, The Daisy Voyage var raskest siste døgn (79 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
-    "text_en": "Day 8: Atlantx lead with 2,033 nautical miles to go, The Daisy Voyage were fastest over the last 24 hours (79 nm), and Norwegian Team India are again the biggest climbers, up three places.",
-    "text_hi": "दिन 8: Atlantx 2,033 समुद्री मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (79 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
+    "text": "Dag 8: Atlantx leder med 2026 nautiske mil igjen, Claverdon Lions var raskest siste døgn (77 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
+    "text_en": "Day 8: Atlantx lead with 2,026 nautical miles to go, Claverdon Lions were fastest over the last 24 hours (77 nm), and Norwegian Team India are again the biggest climbers, up three places.",
+    "text_hi": "दिन 8: Atlantx 2,026 समुद्री मील शेष के साथ आगे है, Claverdon Lions पिछले 24 घंटों में सबसे तेज़ रही (77 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-23",
+    "text": "Julebord på Atlanteren: dresskoden er regnjakke, dansegulvet gynger kraftig, og festen varer helt til Antigua.",
+    "text_en": "A Christmas party on the Atlantic: the dress code is a rain jacket, the dance floor rocks a lot, and the party lasts all the way to Antigua.",
+    "text_hi": "अटलांटिक पर क्रिसमस पार्टी: ड्रेस कोड रेन जैकेट है, डांस फ़्लोर ख़ूब हिलता है, और पार्टी एंटीगुआ तक चलेगी।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTCaKhsSek/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-22",
     "text": "Hvordan går fire roere på do midt på Atlanteren? En humoristisk animasjon viser at bøtta blir en del av hverdagen om bord.",
     "text_en": "How do four rowers go to the toilet in the middle of the Atlantic? A humorous animation shows how the bucket becomes part of daily life on board.",
@@ -499,14 +507,6 @@
     "text_en": "Kim turns the camera on the crew on Day 3: after a rough start with seasickness they are still rowing, and morale on board is high.",
     "text_hi": "तीसरे दिन किम ने कैमरा दल की ओर घुमाया: समुद्री बीमारी के साथ कठिन शुरुआत के बाद भी वे नाव खे रहे हैं और नाव पर सबका हौसला बुलंद है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhJPWxvsAYA/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-19",
-    "text": "En bølge bryter over siden og skyller over dekk – videoen viser hvordan mannskapet bare fortsetter å ro.",
-    "text_en": "A wave breaks over the side and washes across the deck – the video shows the crew simply keep on rowing.",
-    "text_hi": "एक लहर नाव के किनारे से टकराकर डेक पर बह जाती है – वीडियो में दिखता है कि दल फिर भी रोइंग जारी रखता है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhI5L-Ko3Jp/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhQx50-sKMU/",
-  "date": "2026-12-22",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTCaKhsSek/",
+  "date": "2026-12-23",
   "type": "reel",
-  "caption": "How do four rowers go to the toilet in the middle of the Atlantic? 🪣🌊",
-  "likes": 19,
-  "comments": 0,
-  "image": "posts/DhQx50-sKMU.jpg"
+  "caption": "Christmas party? We’re on a boat🎄🎉",
+  "likes": 11,
+  "comments": 1,
+  "image": "posts/DhTCaKhsSek.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
