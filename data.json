@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:41:23Z",
+ "updated": "2026-12-23T12:41:32Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,53 +295,53 @@
   "location_hi": "अटलांटिक के बीच, 23.6°N 25.0°W",
   "lat": 23.5805,
   "lon": -24.9859,
-  "fetched": "2026-12-23T10:41:23Z",
+  "fetched": "2026-12-23T12:41:32Z",
   "current": {
-   "temp": 21.5,
-   "wind": 9.14,
-   "gust": 12.2,
-   "windDir": 82,
+   "temp": 21.6,
+   "wind": 9.62,
+   "gust": 12.7,
+   "windDir": 76,
    "code": 51,
-   "cloud": 58,
-   "wave": 2.74,
-   "swell": 2.1
+   "cloud": 72,
+   "wave": 2.68,
+   "swell": 2
   },
   "daily": [
    {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.9,
-    "tmin": 21.3,
+    "tmax": 22.7,
+    "tmin": 21.1,
     "windMax": 11.07,
-    "windDir": 77,
-    "waveMax": 3.0
+    "windDir": 76,
+    "waveMax": 2.86
    },
    {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 22.6,
-    "tmin": 21.5,
-    "windMax": 8.08,
-    "windDir": 78,
-    "waveMax": 2.74
+    "tmax": 22.4,
+    "tmin": 21.4,
+    "windMax": 7.35,
+    "windDir": 74,
+    "waveMax": 2.76
    },
    {
     "date": "2026-12-25",
     "code": 3,
     "tmax": 23.2,
-    "tmin": 22.0,
-    "windMax": 6.45,
-    "windDir": 100,
-    "waveMax": 2.42
+    "tmin": 22.1,
+    "windMax": 5.18,
+    "windDir": 98,
+    "waveMax": 2.44
    },
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 23.5,
-    "tmin": 22.5,
-    "windMax": 10.92,
-    "windDir": 111,
-    "waveMax": 2.32
+    "tmax": 23.6,
+    "tmin": 22.4,
+    "windMax": 10.57,
+    "windDir": 117,
+    "waveMax": 2.34
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-23",
-    "text": "Dag 8: Atlantx leder med 2042 nautiske mil igjen, The Daisy Voyage var raskest siste døgn (82 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
-    "text_en": "Day 8: Atlantx lead with 2,042 nautical miles to go, The Daisy Voyage were fastest over the last 24 hours (82 nm), and Norwegian Team India are again the biggest climbers, up three places.",
-    "text_hi": "दिन 8: Atlantx 2,042 समुद्री मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (82 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
+    "text": "Dag 8: Atlantx leder med 2033 nautiske mil igjen, The Daisy Voyage var raskest siste døgn (79 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
+    "text_en": "Day 8: Atlantx lead with 2,033 nautical miles to go, The Daisy Voyage were fastest over the last 24 hours (79 nm), and Norwegian Team India are again the biggest climbers, up three places.",
+    "text_hi": "दिन 8: Atlantx 2,033 समुद्री मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (79 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-22",
   "type": "reel",
   "caption": "How do four rowers go to the toilet in the middle of the Atlantic? 🪣🌊",
-  "likes": 16,
+  "likes": 18,
   "comments": 0,
   "image": "posts/DhQx50-sKMU.jpg"
  },
