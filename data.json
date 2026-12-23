@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:50:00Z",
+ "updated": "2026-12-23T08:42:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,7 +295,7 @@
   "location_hi": "अटलांटिक के बीच, 23.7°N 24.8°W",
   "lat": 23.6671,
   "lon": -24.7784,
-  "fetched": "2026-12-23T09:45:00Z",
+  "fetched": "2026-12-23T08:40:00Z",
   "current": {
    "temp": 21.3,
    "wind": 9.37,
