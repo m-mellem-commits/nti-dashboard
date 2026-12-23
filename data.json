@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:41:32Z",
+ "updated": "2026-12-23T14:41:21Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 23,6°N 25,0°V",
-  "location_en": "Mid-Atlantic, 23.6°N 25.0°W",
-  "location_hi": "अटलांटिक के बीच, 23.6°N 25.0°W",
-  "lat": 23.5805,
-  "lon": -24.9859,
-  "fetched": "2026-12-23T12:41:32Z",
+  "location": "Midt i Atlanterhavet, 23,5°N 25,2°V",
+  "location_en": "Mid-Atlantic, 23.5°N 25.2°W",
+  "location_hi": "अटलांटिक के बीच, 23.5°N 25.2°W",
+  "lat": 23.4613,
+  "lon": -25.1802,
+  "fetched": "2026-12-23T14:41:21Z",
   "current": {
-   "temp": 21.6,
-   "wind": 9.62,
-   "gust": 12.7,
-   "windDir": 76,
+   "temp": 21.9,
+   "wind": 7.98,
+   "gust": 11.2,
+   "windDir": 78,
    "code": 51,
-   "cloud": 72,
-   "wave": 2.68,
-   "swell": 2
+   "cloud": 67,
+   "wave": 2.58,
+   "swell": 2.06
   },
   "daily": [
    {
     "date": "2026-12-23",
     "code": 51,
-    "tmax": 22.7,
-    "tmin": 21.1,
-    "windMax": 11.07,
-    "windDir": 76,
-    "waveMax": 2.86
+    "tmax": 22.6,
+    "tmin": 21.3,
+    "windMax": 11.83,
+    "windDir": 78,
+    "waveMax": 2.88
    },
    {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 22.4,
-    "tmin": 21.4,
-    "windMax": 7.35,
-    "windDir": 74,
-    "waveMax": 2.76
+    "tmax": 22.5,
+    "tmin": 21.7,
+    "windMax": 7.5,
+    "windDir": 75,
+    "waveMax": 2.78
    },
    {
     "date": "2026-12-25",
     "code": 3,
-    "tmax": 23.2,
+    "tmax": 23.3,
     "tmin": 22.1,
-    "windMax": 5.18,
-    "windDir": 98,
+    "windMax": 5.1,
+    "windDir": 100,
     "waveMax": 2.44
    },
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 23.6,
-    "tmin": 22.4,
-    "windMax": 10.57,
-    "windDir": 117,
-    "waveMax": 2.34
+    "tmax": 24,
+    "tmin": 22.3,
+    "windMax": 10.4,
+    "windDir": 118,
+    "waveMax": 2.32
    }
   ]
  },
@@ -512,6 +512,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-23",
+    "text": "Delphi presenterer seg som «aksjeplukkere med sans for ekstremsport», takker byråene bak kampanjen rundt laget og forteller at Kampanje har omtalt den.",
+    "text_en": "Delphi calls itself 'stock pickers with a taste for extreme sports', thanks the agencies behind its campaign around the crew and notes that Kampanje has covered it.",
+    "text_hi": "Delphi खुद को 'एक्सट्रीम स्पोर्ट्स के शौकीन स्टॉक पिकर' बताता है, टीम से जुड़े अपने अभियान के पीछे की एजेंसियों का धन्यवाद करता है और बताता है कि Kampanje ने इसके बारे में लिखा है।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhStJrTN3Ld/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-22",
     "text": "Delphi sammenligner været på Atlanterhavet med svingningene i aksjemarkedet og viser til en Finansavisen-sak om å ta kalkulert risiko, med laget som eksempel.",
     "text_en": "Delphi compares the weather on the Atlantic with swings in the stock market and points to a Finansavisen feature on taking calculated risks, using the crew as an example.",
@@ -582,14 +590,6 @@
     "text": "Delphi viser fram «Delphi-båten» som er klar for seks uker på havet med neste stopp Antigua – «lang tidshorisont, bokstavelig talt».",
     "text_en": "Delphi shows off the \"Delphi boat\", ready for six weeks at sea with Antigua as the next stop – \"a long time horizon, literally\".",
     "text_hi": "Delphi अपनी \"Delphi नाव\" दिखाता है, जो समुद्र में छह हफ़्तों के लिए तैयार है और अगला पड़ाव Antigua है – \"सचमुच लंबी समय-सीमा\"।"
-   },
-   {
-    "date": "2026-12-11",
-    "text": "MSO Studio forteller at de som stolt sponsor har levert profilbekledningen til Norwegian Team India, og gleder seg til å følge gutta over Atlanteren.",
-    "text_en": "MSO Studio says that, as a proud sponsor, it supplied Norwegian Team India's branded clothing and looks forward to following the crew across the Atlantic.",
-    "text_hi": "MSO Studio बताता है कि गर्वित प्रायोजक के रूप में उसने Norwegian Team India के ब्रांडेड कपड़े दिए हैं और वह टीम को अटलांटिक पार करते देखने के लिए उत्सुक है।",
-    "url": "https://www.instagram.com/mso_studio_as/p/Dgz9-lNCejd/",
-    "source": "Instagram @mso_studio_as"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-22",
   "type": "reel",
   "caption": "How do four rowers go to the toilet in the middle of the Atlantic? 🪣🌊",
-  "likes": 18,
+  "likes": 19,
   "comments": 0,
   "image": "posts/DhQx50-sKMU.jpg"
  },
