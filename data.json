@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:41:10Z",
+ "updated": "2026-12-23T22:41:37Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -293,18 +293,18 @@
   "location": "Midt i Atlanterhavet, 23,3°N 25,4°V",
   "location_en": "Mid-Atlantic, 23.3°N 25.4°W",
   "location_hi": "अटलांटिक के बीच, 23.3°N 25.4°W",
-  "lat": 23.341,
-  "lon": -25.388,
-  "fetched": "2026-12-23T20:41:10Z",
+  "lat": 23.3407,
+  "lon": -25.3881,
+  "fetched": "2026-12-23T22:41:37Z",
   "current": {
-   "temp": 22.6,
-   "wind": 6.27,
-   "gust": 8.4,
-   "windDir": 67,
-   "code": 0,
-   "cloud": 10,
+   "temp": 22.4,
+   "wind": 7.36,
+   "gust": 10,
+   "windDir": 73,
+   "code": 1,
+   "cloud": 21,
    "wave": 2.34,
-   "swell": 1.96
+   "swell": 1.9
   },
   "daily": [
    {
@@ -513,6 +513,14 @@
   "sponsor": [
    {
     "date": "2026-12-23",
+    "text": "Delphi trekker fram flygefisken som nesten slo Kim ut, og sammenligner det med finansmarkedene: ikke alt kan forutses, og man må holde roen når det uventede skjer.",
+    "text_en": "Delphi highlights the flying fish that nearly knocked Kim out and compares it with financial markets: not everything can be foreseen, and you have to stay calm when the unexpected happens.",
+    "text_hi": "Delphi उस उड़ने वाली मछली का ज़िक्र करता है जिसने Kim को लगभग गिरा दिया था, और इसकी तुलना वित्तीय बाज़ारों से करता है: हर चीज़ का अनुमान नहीं लगाया जा सकता, और अप्रत्याशित होने पर शांत रहना ज़रूरी है।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhTijFfCXcZ/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
+    "date": "2026-12-23",
     "text": "Delphi presenterer seg som «aksjeplukkere med sans for ekstremsport», takker byråene bak kampanjen rundt laget og forteller at Kampanje har omtalt den.",
     "text_en": "Delphi calls itself 'stock pickers with a taste for extreme sports', thanks the agencies behind its campaign around the crew and notes that Kampanje has covered it.",
     "text_hi": "Delphi खुद को 'एक्सट्रीम स्पोर्ट्स के शौकीन स्टॉक पिकर' बताता है, टीम से जुड़े अपने अभियान के पीछे की एजेंसियों का धन्यवाद करता है और बताता है कि Kampanje ने इसके बारे में लिखा है।",
@@ -582,14 +590,6 @@
     "text_hi": "Delphi ने एक वीडियो के साथ रेस की शुरुआत का जश्न मनाया और फ़ॉलोअर्स से Instagram और Finansavisen पर टीम की यात्रा को फ़ॉलो करने को कहा।",
     "url": "https://www.instagram.com/delphi_fondene/reel/Dg_3gSXt_BT/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-11",
-    "url": "https://www.instagram.com/delphi_fondene/reel/Dg0UPbDtraQ/",
-    "source": "Instagram @delphi_fondene (samarbeid / collab)",
-    "text": "Delphi viser fram «Delphi-båten» som er klar for seks uker på havet med neste stopp Antigua – «lang tidshorisont, bokstavelig talt».",
-    "text_en": "Delphi shows off the \"Delphi boat\", ready for six weeks at sea with Antigua as the next stop – \"a long time horizon, literally\".",
-    "text_hi": "Delphi अपनी \"Delphi नाव\" दिखाता है, जो समुद्र में छह हफ़्तों के लिए तैयार है और अगला पड़ाव Antigua है – \"सचमुच लंबी समय-सीमा\"।"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 30,
+  "likes": 51,
   "comments": 0,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
