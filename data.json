@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:54:00Z",
+ "updated": "2026-12-23T09:50:00Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 23.7°N 24.8°W",
   "lat": 23.6671,
   "lon": -24.7784,
-  "fetched": "2026-12-23T06:55:00Z",
+  "fetched": "2026-12-23T09:45:00Z",
   "current": {
-   "temp": 22.1,
-   "wind": 9.21,
-   "gust": 13.7,
-   "windDir": 78,
-   "code": 1,
-   "cloud": 35,
-   "wave": 2.9,
-   "swell": 2.04
+   "temp": 21.3,
+   "wind": 9.37,
+   "gust": 12.4,
+   "windDir": 81,
+   "code": 51,
+   "cloud": 64,
+   "wave": 2.82,
+   "swell": 1.9
   },
   "daily": [
    {
@@ -314,7 +314,7 @@
     "tmin": 20.9,
     "windMax": 10.66,
     "windDir": 77,
-    "waveMax": 3
+    "waveMax": 3.0
    },
    {
     "date": "2026-12-24",
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-23",
-    "text": "Dag 7: Atlantx leder med 2051 nautiske mil igjen, gROW var raskest siste døgn (83 nm), og Norwegian Team India er dagens største klatrer med tre plasser opp.",
-    "text_en": "Day 7: Atlantx lead with 2,051 nautical miles to go, gROW were fastest over the last 24 hours (83 nm), and Norwegian Team India are the day's biggest climbers, up three places.",
-    "text_hi": "दिन 7: Atlantx 2,051 समुद्री मील शेष के साथ आगे है, gROW पिछले 24 घंटों में सबसे तेज़ रही (83 समुद्री मील), और Norwegian Team India तीन स्थान ऊपर चढ़कर दिन की सबसे बड़ी छलांग लगाने वाली टीम बनी।",
+    "text": "Dag 8: Atlantx leder med 2042 nautiske mil igjen, The Daisy Voyage var raskest siste døgn (82 nm), og Norwegian Team India er igjen største klatrer med tre plasser opp.",
+    "text_en": "Day 8: Atlantx lead with 2,042 nautical miles to go, The Daisy Voyage were fastest over the last 24 hours (82 nm), and Norwegian Team India are again the biggest climbers, up three places.",
+    "text_hi": "दिन 8: Atlantx 2,042 समुद्री मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (82 समुद्री मील), और Norwegian Team India फिर से तीन स्थान ऊपर चढ़कर सबसे बड़ी छलांग लगाने वाली टीम बनी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
