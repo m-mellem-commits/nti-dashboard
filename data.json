@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:41:37Z",
+ "updated": "2026-12-24T06:41:33Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 23,3°N 25,4°V",
-  "location_en": "Mid-Atlantic, 23.3°N 25.4°W",
-  "location_hi": "अटलांटिक के बीच, 23.3°N 25.4°W",
-  "lat": 23.3407,
-  "lon": -25.3881,
-  "fetched": "2026-12-23T22:41:37Z",
+  "location": "Midt i Atlanterhavet, 23,0°N 26,0°V",
+  "location_en": "Mid-Atlantic, 23.0°N 26.0°W",
+  "location_hi": "अटलांटिक के बीच, 23.0°N 26.0°W",
+  "lat": 23.0458,
+  "lon": -25.9897,
+  "fetched": "2026-12-24T06:40:03Z",
   "current": {
-   "temp": 22.4,
-   "wind": 7.36,
-   "gust": 10,
-   "windDir": 73,
-   "code": 1,
-   "cloud": 21,
-   "wave": 2.34,
-   "swell": 1.9
+   "temp": 21.9,
+   "wind": 6.62,
+   "gust": 9.2,
+   "windDir": 79,
+   "code": 0,
+   "cloud": 13,
+   "wave": 2.58,
+   "swell": 1.74
   },
   "daily": [
    {
-    "date": "2026-12-23",
-    "code": 51,
-    "tmax": 22.8,
-    "tmin": 21.3,
-    "windMax": 11.86,
-    "windDir": 79,
-    "waveMax": 2.86
-   },
-   {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 23,
-    "tmin": 21.7,
-    "windMax": 8.14,
-    "windDir": 75,
-    "waveMax": 2.78
+    "tmax": 23.2,
+    "tmin": 21.6,
+    "windMax": 7.47,
+    "windDir": 76,
+    "waveMax": 2.82
    },
    {
     "date": "2026-12-25",
     "code": 51,
-    "tmax": 22.7,
-    "tmin": 21.2,
-    "windMax": 6.4,
-    "windDir": 97,
-    "waveMax": 2.42
+    "tmax": 23.1,
+    "tmin": 21.6,
+    "windMax": 6.26,
+    "windDir": 104,
+    "waveMax": 2.52
    },
    {
     "date": "2026-12-26",
+    "code": 51,
+    "tmax": 24.5,
+    "tmin": 22.1,
+    "windMax": 9.77,
+    "windDir": 127,
+    "waveMax": 1.96
+   },
+   {
+    "date": "2026-12-27",
     "code": 3,
-    "tmax": 24.1,
-    "tmin": 22.4,
-    "windMax": 9.74,
-    "windDir": 124,
-    "waveMax": 2.28
+    "tmax": 23.3,
+    "tmin": 22.1,
+    "windMax": 10.95,
+    "windDir": 98,
+    "waveMax": 2.84
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-24",
+    "text": "Dag 8: Norwegian Team India var raskest av alle 40 lag siste døgn med 69 nautiske mil, mens Atlantx leder med 1992 nautiske mil igjen.",
+    "text_en": "Day 8: Norwegian Team India was the fastest of all 40 crews over the last 24 hours with 69 nautical miles, while Atlantx leads with 1,992 nautical miles to go.",
+    "text_hi": "दिन 8: Norwegian Team India पिछले 24 घंटों में 69 समुद्री मील के साथ सभी 40 टीमों में सबसे तेज़ रही, जबकि Atlantx 1,992 समुद्री मील शेष रहते हुए आगे है।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
    {
     "date": "2026-12-23",
     "text": "Arrangøren har lagt ut en kort «Unfiltered»-video sendt fra Norwegian Team India på dag 8 midt på havet.",
@@ -362,14 +370,6 @@
     "text_hi": "आयोजक The Daisy Voyage के पास आई एक मार्लिन मछली दिखाते हैं और बताते हैं कि मार्लिन का हमला उसकी चोंच को सीधे पतवार के आर-पार कर सकता है – इसीलिए हर नाव में छेद बंद करने का सामान होता है।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/DhTMJ1FI9m-/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "Dag 8: Atlantx leder med 2015 nautiske mil igjen, Claverdon Lions var raskest siste døgn (75 nm), og Norwegian Team India er dagens største klatrer med tre plasser fram.",
-    "text_en": "Day 8: Atlantx leads with 2,015 nautical miles to go, Claverdon Lions were fastest over the last 24 hours (75 nm), and Norwegian Team India is the day's biggest climber, up three places.",
-    "text_hi": "दिन 8: Atlantx 2,015 नॉटिकल मील शेष के साथ आगे है, Claverdon Lions पिछले 24 घंटों में सबसे तेज़ रही (75 nm), और Norwegian Team India तीन स्थान ऊपर चढ़कर आज की सबसे बड़ी छलांग लगाने वाली टीम है।",
-    "url": "https://www.worldstoughestrow.com/live/",
-    "source": "worldstoughestrow.com"
    },
    {
     "date": "2026-12-22",
@@ -603,8 +603,8 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 51,
-  "comments": 0,
+  "likes": 73,
+  "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
  "notes_en": [
