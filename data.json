@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:41:59Z",
+ "updated": "2026-12-24T10:41:24Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 23.0°N 26.0°W",
   "lat": 23.0458,
   "lon": -25.9897,
-  "fetched": "2026-12-24T08:41:59Z",
+  "fetched": "2026-12-24T10:41:24Z",
   "current": {
-   "temp": 22,
-   "wind": 6.62,
-   "gust": 9,
-   "windDir": 86,
-   "code": 0,
-   "cloud": 3,
-   "wave": 2.68,
-   "swell": 1.9
+   "temp": 21.9,
+   "wind": 6.95,
+   "gust": 9.2,
+   "windDir": 80,
+   "code": 1,
+   "cloud": 38,
+   "wave": 2.76,
+   "swell": 2.04
   },
   "daily": [
    {
@@ -512,6 +512,22 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-24",
+    "text": "Delphi forteller at laget var direkte på God morgen Norge på TV 2 på julaften: Atlanterhavet har vært tøffere enn ventet, men motet er på topp.",
+    "text_en": "Delphi says the team appeared live on TV 2's God morgen Norge on Christmas Eve: the Atlantic has been tougher than expected, but spirits are high.",
+    "text_hi": "Delphi बताता है कि टीम क्रिसमस की पूर्व संध्या पर TV 2 के God morgen Norge में सीधे समुद्र से जुड़ी: अटलांटिक उम्मीद से ज़्यादा कठिन रहा है, लेकिन हौसला बुलंद है।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhU86I7jdHk/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Delphi og Norwegian Team India ønsker alle følgere god jul og godt nytt år i et felles innlegg.",
+    "text_en": "Delphi and Norwegian Team India wish all their followers a merry Christmas and a happy new year in a joint post.",
+    "text_hi": "Delphi और Norwegian Team India एक साझा पोस्ट में सभी फ़ॉलोअर्स को क्रिसमस और नए साल की शुभकामनाएँ देते हैं।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhU6XTstdaM/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-23",
     "text": "Delphi trekker fram flygefisken som nesten slo Kim ut, og sammenligner det med finansmarkedene: ikke alt kan forutses, og man må holde roen når det uventede skjer.",
     "text_en": "Delphi highlights the flying fish that nearly knocked Kim out and compares it with financial markets: not everything can be foreseen, and you have to stay calm when the unexpected happens.",
@@ -574,22 +590,6 @@
     "text_hi": "Delphi बताता है कि «Delphi नाव» रवाना हो गई है और नया नॉर्वेजियन रिकॉर्ड बनाने निकली टीम का हौसला बढ़ाता है।",
     "url": "https://www.instagram.com/delphi_fondene/p/DhDSWnAjWr3/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "MSO Studio ønsker laget god tur etter at de rodde ut fra La Gomera i morges, og er stolte av å sponse dem.",
-    "text_en": "MSO Studio wishes the team a good trip after they rowed out of La Gomera this morning, and says it is proud to sponsor them.",
-    "text_hi": "MSO Studio ने आज सुबह ला गोमेरा से रवाना हुई टीम को शुभ यात्रा की कामना की और कहा कि उन्हें टीम को स्पॉन्सर करने पर गर्व है।",
-    "url": "https://www.instagram.com/mso_studio_as/p/DhA81gyglZm/",
-    "source": "Instagram @mso_studio_as"
-   },
-   {
-    "date": "2026-12-15",
-    "text": "Delphi markerer startskuddet med en video og oppfordrer følgerne til å følge lagets reise på Instagram og i Finansavisen.",
-    "text_en": "Delphi marks the start with a video and invites followers to follow the team's journey on Instagram and in Finansavisen.",
-    "text_hi": "Delphi ने एक वीडियो के साथ रेस की शुरुआत का जश्न मनाया और फ़ॉलोअर्स से Instagram और Finansavisen पर टीम की यात्रा को फ़ॉलो करने को कहा।",
-    "url": "https://www.instagram.com/delphi_fondene/reel/Dg_3gSXt_BT/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 78,
+  "likes": 85,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
