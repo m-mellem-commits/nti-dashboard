@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:41:24Z",
+ "updated": "2026-12-24T12:41:33Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "अटलांटिक के बीच, 23.0°N 26.0°W",
   "lat": 23.0458,
   "lon": -25.9897,
-  "fetched": "2026-12-24T10:41:24Z",
+  "fetched": "2026-12-24T12:41:33Z",
   "current": {
    "temp": 21.9,
-   "wind": 6.95,
-   "gust": 9.2,
-   "windDir": 80,
+   "wind": 6.55,
+   "gust": 9.8,
+   "windDir": 88,
    "code": 1,
-   "cloud": 38,
+   "cloud": 37,
    "wave": 2.76,
-   "swell": 2.04
+   "swell": 2.1
   },
   "daily": [
    {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 23.2,
-    "tmin": 21.6,
-    "windMax": 7.47,
+    "tmax": 23,
+    "tmin": 21.5,
+    "windMax": 7.3,
     "windDir": 76,
-    "waveMax": 2.82
+    "waveMax": 2.8
    },
    {
     "date": "2026-12-25",
     "code": 51,
-    "tmax": 23.1,
-    "tmin": 21.6,
-    "windMax": 6.26,
-    "windDir": 104,
-    "waveMax": 2.52
+    "tmax": 23,
+    "tmin": 21.4,
+    "windMax": 6.05,
+    "windDir": 103,
+    "waveMax": 2.56
    },
    {
     "date": "2026-12-26",
-    "code": 51,
-    "tmax": 24.5,
-    "tmin": 22.1,
-    "windMax": 9.77,
-    "windDir": 127,
-    "waveMax": 1.96
+    "code": 3,
+    "tmax": 24.6,
+    "tmin": 22.3,
+    "windMax": 9.4,
+    "windDir": 131,
+    "waveMax": 1.98
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 23.3,
+    "tmax": 23.4,
     "tmin": 22.1,
-    "windMax": 10.95,
-    "windDir": 98,
+    "windMax": 11.32,
+    "windDir": 99,
     "waveMax": 2.84
    }
   ]
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-24",
-    "text": "Dag 9: Atlantx leder fortsatt med 1981 nautiske mil igjen, Remiges V var raskest siste døgn med 68 nautiske mil, og de 40 lagene har til sammen rodd nesten 22 000 nautiske mil.",
-    "text_en": "Day 9: Atlantx still leads with 1,981 nautical miles to go, Remiges V was fastest over the last 24 hours with 68 nautical miles, and the 40 crews have rowed almost 22,000 nautical miles between them.",
-    "text_hi": "दिन 9: Atlantx 1,981 समुद्री मील शेष रहते हुए अब भी आगे है, Remiges V पिछले 24 घंटों में 68 समुद्री मील के साथ सबसे तेज़ रही, और 40 टीमें मिलकर लगभग 22,000 समुद्री मील चप्पू चला चुकी हैं।",
+    "text": "Dag 9: Norwegian Team India var raskest av alle lagene siste døgn med 67 nautiske mil, mens Atlantx fortsatt leder med 1973 nautiske mil igjen og feltet til sammen har rodd over 22 000 nautiske mil.",
+    "text_en": "Day 9: Norwegian Team India was the fastest crew in the fleet over the last 24 hours with 67 nautical miles, while Atlantx still leads with 1,973 nautical miles to go and the fleet has rowed over 22,000 nautical miles in total.",
+    "text_hi": "दिन 9: Norwegian Team India पिछले 24 घंटों में 67 समुद्री मील के साथ पूरे बेड़े में सबसे तेज़ टीम रही, जबकि Atlantx 1,973 समुद्री मील शेष रहते हुए अब भी आगे है और बेड़ा कुल मिलाकर 22,000 से अधिक समुद्री मील चप्पू चला चुका है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 85,
+  "likes": 90,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
