@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:41:04Z",
+ "updated": "2026-12-24T16:41:38Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.8°N 26.4°W",
   "lat": 22.8428,
   "lon": -26.3583,
-  "fetched": "2026-12-24T14:41:04Z",
+  "fetched": "2026-12-24T16:41:38Z",
   "current": {
-   "temp": 21.6,
-   "wind": 5.81,
-   "gust": 7.9,
-   "windDir": 82,
-   "code": 51,
-   "cloud": 69,
-   "wave": 2.82,
-   "swell": 2.22
+   "temp": 22.3,
+   "wind": 5.04,
+   "gust": 7.6,
+   "windDir": 79,
+   "code": 1,
+   "cloud": 30,
+   "wave": 2.8,
+   "swell": 2.26
   },
   "daily": [
    {
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-24",
-    "text": "Dag 9: Norwegian Team India var raskest av alle lagene siste døgn med 67 nautiske mil, mens Atlantx fortsatt leder med 1973 nautiske mil igjen og feltet til sammen har rodd over 22 000 nautiske mil.",
-    "text_en": "Day 9: Norwegian Team India was the fastest crew in the fleet over the last 24 hours with 67 nautical miles, while Atlantx still leads with 1,973 nautical miles to go and the fleet has rowed over 22,000 nautical miles in total.",
-    "text_hi": "दिन 9: Norwegian Team India पिछले 24 घंटों में 67 समुद्री मील के साथ पूरे बेड़े में सबसे तेज़ टीम रही, जबकि Atlantx 1,973 समुद्री मील शेष रहते हुए अब भी आगे है और बेड़ा कुल मिलाकर 22,000 से अधिक समुद्री मील चप्पू चला चुका है।",
+    "text": "Dag 9: Norwegian Team India var raskest av alle lagene siste døgn med 64 nautiske mil, mens Atlantx fortsatt leder med 1964 nautiske mil igjen og feltet til sammen har rodd 22 793 nautiske mil.",
+    "text_en": "Day 9: Norwegian Team India was the fastest crew in the fleet over the last 24 hours with 64 nautical miles, while Atlantx still leads with 1,964 nautical miles to go and the fleet has rowed 22,793 nautical miles in total.",
+    "text_hi": "दिन 9: Norwegian Team India पिछले 24 घंटों में 64 समुद्री मील के साथ पूरे बेड़े में सबसे तेज़ टीम रही, जबकि Atlantx 1,964 समुद्री मील शेष रहते हुए अब भी आगे है और बेड़ा कुल मिलाकर 22,793 समुद्री मील चप्पू चला चुका है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
