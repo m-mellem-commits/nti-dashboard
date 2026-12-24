@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:41:33Z",
+ "updated": "2026-12-24T14:41:04Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 23,0°N 26,0°V",
-  "location_en": "Mid-Atlantic, 23.0°N 26.0°W",
-  "location_hi": "अटलांटिक के बीच, 23.0°N 26.0°W",
-  "lat": 23.0458,
-  "lon": -25.9897,
-  "fetched": "2026-12-24T12:41:33Z",
+  "location": "Midt i Atlanterhavet, 22,8°N 26,4°V",
+  "location_en": "Mid-Atlantic, 22.8°N 26.4°W",
+  "location_hi": "अटलांटिक के बीच, 22.8°N 26.4°W",
+  "lat": 22.8428,
+  "lon": -26.3583,
+  "fetched": "2026-12-24T14:41:04Z",
   "current": {
-   "temp": 21.9,
-   "wind": 6.55,
-   "gust": 9.8,
-   "windDir": 88,
-   "code": 1,
-   "cloud": 37,
-   "wave": 2.76,
-   "swell": 2.1
+   "temp": 21.6,
+   "wind": 5.81,
+   "gust": 7.9,
+   "windDir": 82,
+   "code": 51,
+   "cloud": 69,
+   "wave": 2.82,
+   "swell": 2.22
   },
   "daily": [
    {
     "date": "2026-12-24",
     "code": 51,
-    "tmax": 23,
-    "tmin": 21.5,
-    "windMax": 7.3,
+    "tmax": 22.6,
+    "tmin": 21.1,
+    "windMax": 7.02,
     "windDir": 76,
-    "waveMax": 2.8
+    "waveMax": 2.82
    },
    {
     "date": "2026-12-25",
     "code": 51,
-    "tmax": 23,
-    "tmin": 21.4,
-    "windMax": 6.05,
-    "windDir": 103,
+    "tmax": 23.2,
+    "tmin": 21.6,
+    "windMax": 5.89,
+    "windDir": 109,
     "waveMax": 2.56
    },
    {
     "date": "2026-12-26",
     "code": 3,
-    "tmax": 24.6,
-    "tmin": 22.3,
-    "windMax": 9.4,
+    "tmax": 24.5,
+    "tmin": 22.2,
+    "windMax": 9.37,
     "windDir": 131,
-    "waveMax": 1.98
+    "waveMax": 1.92
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 23.4,
-    "tmin": 22.1,
-    "windMax": 11.32,
-    "windDir": 99,
-    "waveMax": 2.84
+    "tmax": 23.8,
+    "tmin": 22.2,
+    "windMax": 11.65,
+    "windDir": 100,
+    "waveMax": 2.86
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 90,
+  "likes": 92,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
