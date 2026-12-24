@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:41:33Z",
+ "updated": "2026-12-24T08:41:59Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 23.0°N 26.0°W",
   "lat": 23.0458,
   "lon": -25.9897,
-  "fetched": "2026-12-24T06:40:03Z",
+  "fetched": "2026-12-24T08:41:59Z",
   "current": {
-   "temp": 21.9,
+   "temp": 22,
    "wind": 6.62,
-   "gust": 9.2,
-   "windDir": 79,
+   "gust": 9,
+   "windDir": 86,
    "code": 0,
-   "cloud": 13,
-   "wave": 2.58,
-   "swell": 1.74
+   "cloud": 3,
+   "wave": 2.68,
+   "swell": 1.9
   },
   "daily": [
    {
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-24",
-    "text": "Dag 8: Norwegian Team India var raskest av alle 40 lag siste døgn med 69 nautiske mil, mens Atlantx leder med 1992 nautiske mil igjen.",
-    "text_en": "Day 8: Norwegian Team India was the fastest of all 40 crews over the last 24 hours with 69 nautical miles, while Atlantx leads with 1,992 nautical miles to go.",
-    "text_hi": "दिन 8: Norwegian Team India पिछले 24 घंटों में 69 समुद्री मील के साथ सभी 40 टीमों में सबसे तेज़ रही, जबकि Atlantx 1,992 समुद्री मील शेष रहते हुए आगे है।",
+    "text": "Dag 9: Atlantx leder fortsatt med 1981 nautiske mil igjen, Remiges V var raskest siste døgn med 68 nautiske mil, og de 40 lagene har til sammen rodd nesten 22 000 nautiske mil.",
+    "text_en": "Day 9: Atlantx still leads with 1,981 nautical miles to go, Remiges V was fastest over the last 24 hours with 68 nautical miles, and the 40 crews have rowed almost 22,000 nautical miles between them.",
+    "text_hi": "दिन 9: Atlantx 1,981 समुद्री मील शेष रहते हुए अब भी आगे है, Remiges V पिछले 24 घंटों में 68 समुद्री मील के साथ सबसे तेज़ रही, और 40 टीमें मिलकर लगभग 22,000 समुद्री मील चप्पू चला चुकी हैं।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 73,
+  "likes": 78,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
