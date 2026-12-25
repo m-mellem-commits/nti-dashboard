@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:40:51Z",
+ "updated": "2026-12-25T18:41:08Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.1°N 27.2°W",
   "lat": 22.0928,
   "lon": -27.2351,
-  "fetched": "2026-12-25T16:40:51Z",
+  "fetched": "2026-12-25T18:41:08Z",
   "current": {
-   "temp": 22.2,
-   "wind": 3.22,
-   "gust": 4.7,
-   "windDir": 137,
-   "code": 51,
-   "cloud": 63,
-   "wave": 2.02,
-   "swell": 1.68
+   "temp": 22,
+   "wind": 2.66,
+   "gust": 4.6,
+   "windDir": 110,
+   "code": 3,
+   "cloud": 100,
+   "wave": 1.98,
+   "swell": 1.64
   },
   "daily": [
    {
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-25",
-    "text": "Dag 10: Atlantx leder fortsatt med 1917 nautiske mil igjen, Atlantic Rowmance var raskest siste døgn med 64 nautiske mil, og feltet har til sammen rodd 24 756 nautiske mil.",
-    "text_en": "Day 10: Atlantx still leads with 1,917 nautical miles to go, Atlantic Rowmance was fastest over the last 24 hours with 64 nautical miles, and the fleet has rowed 24,756 nautical miles in total.",
-    "text_hi": "दिन 10: Atlantx 1,917 समुद्री मील शेष रहते हुए अब भी आगे है, Atlantic Rowmance पिछले 24 घंटों में 64 समुद्री मील के साथ सबसे तेज़ रही, और बेड़ा कुल मिलाकर 24,756 समुद्री मील चप्पू चला चुका है।",
+    "text": "Dag 10: Atlantx leder fortsatt med 1905 nautiske mil igjen, The Racing Mos var raskest siste døgn med 61 nautiske mil, og feltet har til sammen rodd 25 076 nautiske mil.",
+    "text_en": "Day 10: Atlantx still leads with 1,905 nautical miles to go, The Racing Mos was fastest over the last 24 hours with 61 nautical miles, and the fleet has rowed 25,076 nautical miles in total.",
+    "text_hi": "दिन 10: Atlantx 1,905 समुद्री मील शेष रहते हुए अब भी आगे है, The Racing Mos पिछले 24 घंटों में 61 समुद्री मील के साथ सबसे तेज़ रही, और बेड़ा कुल मिलाकर 25,076 समुद्री मील चप्पू चला चुका है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,8 +603,8 @@
   "date": "2026-12-25",
   "type": "photo",
   "caption": "Merry Christmas from four Santas in the middle of the Atlantic🎅🎅🎅🎅🌊",
-  "likes": 148,
-  "comments": 12,
+  "likes": 179,
+  "comments": 13,
   "image": "posts/DhX0gT2ssSs.jpg"
  },
  "notes_en": [
