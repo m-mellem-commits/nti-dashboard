@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:41:38Z",
+ "updated": "2026-12-25T07:06:21Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,8°N 26,4°V",
-  "location_en": "Mid-Atlantic, 22.8°N 26.4°W",
-  "location_hi": "अटलांटिक के बीच, 22.8°N 26.4°W",
-  "lat": 22.8428,
-  "lon": -26.3583,
-  "fetched": "2026-12-24T16:41:38Z",
+  "location": "Midt i Atlanterhavet, 22,3°N 26,9°V",
+  "location_en": "Mid-Atlantic, 22.3°N 26.9°W",
+  "location_hi": "अटलांटिक के बीच, 22.3°N 26.9°W",
+  "lat": 22.258,
+  "lon": -26.895,
+  "fetched": "2026-12-25T07:06:21Z",
   "current": {
-   "temp": 22.3,
-   "wind": 5.04,
-   "gust": 7.6,
-   "windDir": 79,
-   "code": 1,
-   "cloud": 30,
-   "wave": 2.8,
-   "swell": 2.26
+   "temp": 22.4,
+   "wind": 4.44,
+   "gust": 6.2,
+   "windDir": 98,
+   "code": 3,
+   "cloud": 95,
+   "wave": 2.2,
+   "swell": 1.82
   },
   "daily": [
    {
-    "date": "2026-12-24",
-    "code": 51,
-    "tmax": 22.6,
-    "tmin": 21.1,
-    "windMax": 7.02,
-    "windDir": 76,
-    "waveMax": 2.82
-   },
-   {
     "date": "2026-12-25",
     "code": 51,
-    "tmax": 23.2,
-    "tmin": 21.6,
-    "windMax": 5.89,
-    "windDir": 109,
-    "waveMax": 2.56
+    "tmax": 22.6,
+    "tmin": 21.9,
+    "windMax": 5.6,
+    "windDir": 106,
+    "waveMax": 2.54
    },
    {
     "date": "2026-12-26",
-    "code": 3,
-    "tmax": 24.5,
-    "tmin": 22.2,
-    "windMax": 9.37,
-    "windDir": 131,
-    "waveMax": 1.92
+    "code": 51,
+    "tmax": 24.4,
+    "tmin": 22.1,
+    "windMax": 8.69,
+    "windDir": 137,
+    "waveMax": 1.9
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 23.8,
-    "tmin": 22.2,
-    "windMax": 11.65,
-    "windDir": 100,
+    "tmax": 24.0,
+    "tmin": 22.8,
+    "windMax": 11.08,
+    "windDir": 105,
     "waveMax": 2.86
+   },
+   {
+    "date": "2026-12-28",
+    "code": 3,
+    "tmax": 22.8,
+    "tmin": 22.1,
+    "windMax": 11.7,
+    "windDir": 92,
+    "waveMax": 2.92
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-24",
+    "text": "Arrangøren markerer julaften om bord for blant andre Norwegian Team India og seks andre lag, og ber følgerne sende julehilsener i kommentarfeltet.",
+    "text_en": "The organiser marks Christmas Eve on board for Norwegian Team India and six other crews, and invites followers to send Christmas greetings in the comments.",
+    "text_hi": "आयोजक ने Norwegian Team India और छह अन्य टीमों के लिए नाव पर क्रिसमस की पूर्व संध्या मनाई और फ़ॉलोअर्स से कमेंट में क्रिसमस की शुभकामनाएँ भेजने को कहा।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DhV6J6dipMm/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-24",
     "text": "Dag 9: Norwegian Team India var raskest av alle lagene siste døgn med 64 nautiske mil, mens Atlantx fortsatt leder med 1964 nautiske mil igjen og feltet til sammen har rodd 22 793 nautiske mil.",
@@ -417,14 +425,6 @@
     "text_en": "Last night on dry land: the organiser reminds everyone that the start for 121 rowers, 40 teams and 18 nations is streamed live on YouTube on Wednesday 16 December at 08:00 UTC.",
     "text_hi": "ज़मीन पर आख़िरी रात: आयोजक याद दिलाते हैं कि 121 रोअर, 40 टीमों और 18 देशों की शुरुआत बुधवार 16 दिसंबर को 08:00 UTC पर YouTube पर लाइव दिखाई जाएगी।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/Dg-tFA0IO4V/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-14",
-    "text": "Mange familier og venner har måttet reise hjem etter utsettelsen og tok farvel på fergeterminalen – starten sendes direkte på YouTube onsdag 16.12. kl. 08.00 UTC.",
-    "text_en": "With the start postponed, many families and friends have had to leave La Gomera and said goodbye at the ferry terminal – the start is streamed live on YouTube on Wednesday 16 December at 08:00 UTC.",
-    "text_hi": "शुरुआत टलने के कारण कई परिवारों और दोस्तों को ला गोमेरा छोड़ना पड़ा और उन्होंने फ़ेरी टर्मिनल पर विदा ली – शुरुआत बुधवार 16 दिसंबर को 08:00 UTC पर YouTube पर लाइव दिखाई जाएगी।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/Dg7c-svCM-_/",
     "source": "Instagram @worlds.toughest.row"
    }
   ],
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 92,
+  "likes": 96,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
