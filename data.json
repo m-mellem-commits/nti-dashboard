@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:06:21Z",
+ "updated": "2026-12-25T08:41:29Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.3°N 26.9°W",
   "lat": 22.258,
   "lon": -26.895,
-  "fetched": "2026-12-25T07:06:21Z",
+  "fetched": "2026-12-25T08:41:29Z",
   "current": {
-   "temp": 22.4,
-   "wind": 4.44,
-   "gust": 6.2,
-   "windDir": 98,
+   "temp": 22.2,
+   "wind": 4.55,
+   "gust": 6.5,
+   "windDir": 109,
    "code": 3,
-   "cloud": 95,
-   "wave": 2.2,
-   "swell": 1.82
+   "cloud": 94,
+   "wave": 2.16,
+   "swell": 1.78
   },
   "daily": [
    {
@@ -348,20 +348,20 @@
  "news": {
   "organizer": [
    {
+    "date": "2026-12-25",
+    "text": "Dag 10: Atlantx leder fortsatt med 1925 nautiske mil igjen, Atlantic Rowmance var raskest siste døgn med 65 nautiske mil, og feltet har til sammen rodd 24 410 nautiske mil.",
+    "text_en": "Day 10: Atlantx still leads with 1,925 nautical miles to go, Atlantic Rowmance was fastest over the last 24 hours with 65 nautical miles, and the fleet has rowed 24,410 nautical miles in total.",
+    "text_hi": "दिन 10: Atlantx 1,925 समुद्री मील शेष रहते हुए अब भी आगे है, Atlantic Rowmance पिछले 24 घंटों में 65 समुद्री मील के साथ सबसे तेज़ रही, और बेड़ा कुल मिलाकर 24,410 समुद्री मील चप्पू चला चुका है।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
+   {
     "date": "2026-12-24",
     "text": "Arrangøren markerer julaften om bord for blant andre Norwegian Team India og seks andre lag, og ber følgerne sende julehilsener i kommentarfeltet.",
     "text_en": "The organiser marks Christmas Eve on board for Norwegian Team India and six other crews, and invites followers to send Christmas greetings in the comments.",
     "text_hi": "आयोजक ने Norwegian Team India और छह अन्य टीमों के लिए नाव पर क्रिसमस की पूर्व संध्या मनाई और फ़ॉलोअर्स से कमेंट में क्रिसमस की शुभकामनाएँ भेजने को कहा।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DhV6J6dipMm/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-24",
-    "text": "Dag 9: Norwegian Team India var raskest av alle lagene siste døgn med 64 nautiske mil, mens Atlantx fortsatt leder med 1964 nautiske mil igjen og feltet til sammen har rodd 22 793 nautiske mil.",
-    "text_en": "Day 9: Norwegian Team India was the fastest crew in the fleet over the last 24 hours with 64 nautical miles, while Atlantx still leads with 1,964 nautical miles to go and the fleet has rowed 22,793 nautical miles in total.",
-    "text_hi": "दिन 9: Norwegian Team India पिछले 24 घंटों में 64 समुद्री मील के साथ पूरे बेड़े में सबसे तेज़ टीम रही, जबकि Atlantx 1,964 समुद्री मील शेष रहते हुए अब भी आगे है और बेड़ा कुल मिलाकर 22,793 समुद्री मील चप्पू चला चुका है।",
-    "url": "https://www.worldstoughestrow.com/live/",
-    "source": "worldstoughestrow.com"
    },
    {
     "date": "2026-12-23",
@@ -603,7 +603,7 @@
   "date": "2026-12-23",
   "type": "reel",
   "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 96,
+  "likes": 99,
   "comments": 1,
   "image": "posts/DhTNzcuMvuN.jpg"
  },
