@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:41:32Z",
+ "updated": "2026-12-25T14:41:30Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.1°N 27.2°W",
   "lat": 22.0928,
   "lon": -27.2351,
-  "fetched": "2026-12-25T12:41:32Z",
+  "fetched": "2026-12-25T14:41:30Z",
   "current": {
-   "temp": 21.8,
-   "wind": 3.63,
-   "gust": 5.8,
-   "windDir": 113,
-   "code": 0,
-   "cloud": 0,
-   "wave": 2.1,
-   "swell": 1.76
+   "temp": 22.2,
+   "wind": 3.01,
+   "gust": 5.2,
+   "windDir": 137,
+   "code": 1,
+   "cloud": 38,
+   "wave": 2.06,
+   "swell": 1.72
   },
   "daily": [
    {
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-25",
+    "text": "Fire nisser midt på Atlanteren: laget ønsker god jul, sender tanker hjem til familie og venner og takker for all støtte.",
+    "text_en": "Four Santas in the middle of the Atlantic: the crew wishes everyone a merry Christmas, sends their thoughts home to family and friends and thanks everyone for their support.",
+    "text_hi": "अटलांटिक के बीच चार सांता: टीम सभी को क्रिसमस की शुभकामनाएँ देती है, घर पर परिवार और दोस्तों को याद करती है और सभी के समर्थन के लिए धन्यवाद कहती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhX0gT2ssSs/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-23",
     "text": "«Live fra Atlanteren»: laget inviterer alle båtene til konsert midt på havet – gratis billetter, men man må ro dit selv og ta med egen åre.",
     "text_en": "\"Live from the Atlantic\": the crew invites every boat to a concert in the middle of the ocean – tickets are free, but you have to row there and bring your own oar.",
@@ -500,17 +508,17 @@
     "text_hi": "अटलांटिक पर दिन 4: राकेश बेहतर महसूस करने लगे हैं, दल फिर से खाना खा पा रहा है, और उनकी वॉच शुरू होने से पहले नाव 3.2 नॉट की रफ़्तार से चल रही है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhK2zoWMGt8/",
     "source": "Instagram"
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Dag 4 på havet: laget sender en god morgen fra første lørdag på Atlanteren, med en flammende soloppgang og «ikke det verste kontoret».",
-    "text_en": "Day 4 at sea: the crew sends a good morning from their first Saturday on the Atlantic, with a blazing sunrise and \"not the worst office\".",
-    "text_hi": "समुद्र में चौथा दिन: टीम अटलांटिक पर अपने पहले शनिवार से सुप्रभात भेजती है – दहकता सूर्योदय और \"सबसे बुरा दफ़्तर नहीं\"।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhJcOEvsxf4/",
-    "source": "Instagram"
    }
   ],
   "sponsor": [
+   {
+    "date": "2026-12-25",
+    "text": "Delphi tar følgerne med om bord i «Delphi-båten» og viser hvordan hver centimeter er utnyttet og setene er tilpasset hver roer.",
+    "text_en": "Delphi takes followers on board the \"Delphi boat\", showing how every centimetre is used and how the seats are fitted to each rower.",
+    "text_hi": "Delphi फ़ॉलोअर्स को «Delphi नाव» पर ले जाता है और दिखाता है कि हर सेंटीमीटर का इस्तेमाल कैसे हुआ है और सीटें हर नाविक के हिसाब से बनाई गई हैं।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhX8zE3glhO/",
+    "source": "Instagram @delphi_fondene"
+   },
    {
     "date": "2026-12-24",
     "text": "Delphi forteller at laget var direkte på God morgen Norge på TV 2 på julaften: Atlanterhavet har vært tøffere enn ventet, men motet er på topp.",
@@ -582,14 +590,6 @@
     "text_hi": "MSO Studio ने बताया कि उसने टीम के लोगो वाली टी-शर्ट, कैप, वेस्ट और Devold जैकेट दी हैं – किनारे से हौसला बढ़ा रहे परिवारों को भी – और वह हर स्ट्रोक पर नज़र रखेगा।",
     "url": "https://www.instagram.com/mso_studio_as/p/DhD5yDMkUI6/",
     "source": "Instagram @mso_studio_as"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "Delphi melder at «Delphi-båten» har kastet loss, og heier på laget som går for ny norsk rekord.",
-    "text_en": "Delphi reports that the «Delphi boat» has set off and cheers on the team going for a new Norwegian record.",
-    "text_hi": "Delphi बताता है कि «Delphi नाव» रवाना हो गई है और नया नॉर्वेजियन रिकॉर्ड बनाने निकली टीम का हौसला बढ़ाता है।",
-    "url": "https://www.instagram.com/delphi_fondene/p/DhDSWnAjWr3/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTNzcuMvuN/",
-  "date": "2026-12-23",
-  "type": "reel",
-  "caption": "LIVE from the Atlantic 🎸🌊",
-  "likes": 99,
-  "comments": 1,
-  "image": "posts/DhTNzcuMvuN.jpg"
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhX0gT2ssSs/",
+  "date": "2026-12-25",
+  "type": "photo",
+  "caption": "Merry Christmas from four Santas in the middle of the Atlantic🎅🎅🎅🎅🌊",
+  "likes": 101,
+  "comments": 11,
+  "image": "posts/DhX0gT2ssSs.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
