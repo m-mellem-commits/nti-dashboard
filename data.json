@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:41:38Z",
+ "updated": "2026-12-26T10:41:39Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 21,9°N 27,6°V",
-  "location_en": "Mid-Atlantic, 21.9°N 27.6°W",
-  "location_hi": "अटलांटिक के बीच, 21.9°N 27.6°W",
-  "lat": 21.8972,
-  "lon": -27.6284,
-  "fetched": "2026-12-26T08:39:55Z",
+  "location": "Midt i Atlanterhavet, 22,0°N 28,1°V",
+  "location_en": "Mid-Atlantic, 22.0°N 28.1°W",
+  "location_hi": "अटलांटिक के बीच, 22.0°N 28.1°W",
+  "lat": 21.9651,
+  "lon": -28.0566,
+  "fetched": "2026-12-26T10:41:39Z",
   "current": {
-   "temp": 22.5,
-   "wind": 7.6,
-   "gust": 10.2,
-   "windDir": 136,
-   "code": 51,
-   "cloud": 96,
-   "wave": 1.86,
-   "swell": 1.54
+   "temp": 22.8,
+   "wind": 8.23,
+   "gust": 10.8,
+   "windDir": 148,
+   "code": 3,
+   "cloud": 98,
+   "wave": 1.88,
+   "swell": 1.52
   },
   "daily": [
    {
     "date": "2026-12-26",
     "code": 51,
-    "tmax": 24.9,
+    "tmax": 24.8,
     "tmin": 22.4,
-    "windMax": 8.71,
-    "windDir": 140,
-    "waveMax": 1.92
+    "windMax": 8.85,
+    "windDir": 145,
+    "waveMax": 1.9
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 24.5,
+    "tmax": 24.6,
     "tmin": 23.3,
-    "windMax": 10.43,
-    "windDir": 108,
+    "windMax": 10.41,
+    "windDir": 112,
     "waveMax": 2.9
    },
    {
     "date": "2026-12-28",
     "code": 3,
     "tmax": 23.3,
-    "tmin": 22.3,
-    "windMax": 11.67,
-    "windDir": 94,
-    "waveMax": 3.02
+    "tmin": 22.5,
+    "windMax": 12.11,
+    "windDir": 97,
+    "waveMax": 2.98
    },
    {
     "date": "2026-12-29",
     "code": 3,
-    "tmax": 23.1,
-    "tmin": 22.2,
-    "windMax": 10.35,
-    "windDir": 86,
-    "waveMax": 2.66
+    "tmax": 23,
+    "tmin": 22.3,
+    "windMax": 10.21,
+    "windDir": 89,
+    "waveMax": 2.62
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-25",
   "type": "reel",
   "caption": "Land ahoy? 🦜🏴‍☠️",
-  "likes": 82,
+  "likes": 89,
   "comments": 0,
   "image": "posts/DhYgNfCMNU9.jpg"
  },
