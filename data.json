@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:41:07Z",
+ "updated": "2026-12-26T08:41:38Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 21.9°N 27.6°W",
   "lat": 21.8972,
   "lon": -27.6284,
-  "fetched": "2026-12-26T06:41:07Z",
+  "fetched": "2026-12-26T08:39:55Z",
   "current": {
-   "temp": 22.7,
-   "wind": 6.98,
-   "gust": 9.2,
-   "windDir": 142,
-   "code": 3,
-   "cloud": 98,
+   "temp": 22.5,
+   "wind": 7.6,
+   "gust": 10.2,
+   "windDir": 136,
+   "code": 51,
+   "cloud": 96,
    "wave": 1.86,
-   "swell": 1.52
+   "swell": 1.54
   },
   "daily": [
    {
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-26",
-    "text": "Dag 10: Atlantx leder med 1868 nautiske mil igjen og var også raskest siste døgn med 67 nautiske mil, og feltet har til sammen rodd 26 153 nautiske mil.",
-    "text_en": "Day 10: Atlantx leads with 1,868 nautical miles to go and was also fastest over the last 24 hours with 67 nautical miles, and the fleet has rowed 26,153 nautical miles in total.",
-    "text_hi": "दिन 10: Atlantx 1,868 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में 67 समुद्री मील के साथ सबसे तेज़ भी रही, और बेड़ा कुल मिलाकर 26,153 समुद्री मील चप्पू चला चुका है।",
+    "text": "Dag 11: Atlantx leder med 1858 nautiske mil igjen og var raskest siste døgn med 66 nautiske mil, mens Blue Star Rowing har klatret tre plasser; feltet har til sammen rodd 26 531 nautiske mil.",
+    "text_en": "Day 11: Atlantx leads with 1,858 nautical miles to go and was fastest over the last day with 66 nautical miles, while Blue Star Rowing climbed three places; the fleet has rowed 26,531 nautical miles in total.",
+    "text_hi": "दिन 11: Atlantx 1,858 समुद्री मील शेष के साथ आगे है और पिछले दिन 66 समुद्री मील के साथ सबसे तेज़ रहा, जबकि Blue Star Rowing तीन स्थान ऊपर चढ़ा; पूरे बेड़े ने कुल 26,531 समुद्री मील की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-25",
   "type": "reel",
   "caption": "Land ahoy? 🦜🏴‍☠️",
-  "likes": 79,
+  "likes": 82,
   "comments": 0,
   "image": "posts/DhYgNfCMNU9.jpg"
  },
