@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:41:46Z",
+ "updated": "2026-12-26T06:41:07Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,0°N 27,4°V",
-  "location_en": "Mid-Atlantic, 22.0°N 27.4°W",
-  "location_hi": "अटलांटिक के बीच, 22.0°N 27.4°W",
-  "lat": 22.04,
-  "lon": -27.3646,
-  "fetched": "2026-12-25T22:41:46Z",
+  "location": "Midt i Atlanterhavet, 21,9°N 27,6°V",
+  "location_en": "Mid-Atlantic, 21.9°N 27.6°W",
+  "location_hi": "अटलांटिक के बीच, 21.9°N 27.6°W",
+  "lat": 21.8972,
+  "lon": -27.6284,
+  "fetched": "2026-12-26T06:41:07Z",
   "current": {
-   "temp": 23,
-   "wind": 3.72,
-   "gust": 5.2,
-   "windDir": 123,
+   "temp": 22.7,
+   "wind": 6.98,
+   "gust": 9.2,
+   "windDir": 142,
    "code": 3,
-   "cloud": 86,
-   "wave": 1.94,
-   "swell": 1.62
+   "cloud": 98,
+   "wave": 1.86,
+   "swell": 1.52
   },
   "daily": [
    {
-    "date": "2026-12-25",
-    "code": 51,
-    "tmax": 23,
-    "tmin": 21.9,
-    "windMax": 5.17,
-    "windDir": 101,
-    "waveMax": 2.6
-   },
-   {
     "date": "2026-12-26",
     "code": 51,
-    "tmax": 24.4,
-    "tmin": 21.8,
-    "windMax": 8.05,
-    "windDir": 138,
+    "tmax": 24.9,
+    "tmin": 22.4,
+    "windMax": 8.71,
+    "windDir": 140,
     "waveMax": 1.92
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 24.2,
-    "tmin": 23.1,
-    "windMax": 10.55,
-    "windDir": 105,
+    "tmax": 24.5,
+    "tmin": 23.3,
+    "windMax": 10.43,
+    "windDir": 108,
     "waveMax": 2.9
    },
    {
     "date": "2026-12-28",
     "code": 3,
-    "tmax": 23.1,
+    "tmax": 23.3,
     "tmin": 22.3,
-    "windMax": 11.95,
-    "windDir": 92,
+    "windMax": 11.67,
+    "windDir": 94,
     "waveMax": 3.02
+   },
+   {
+    "date": "2026-12-29",
+    "code": 3,
+    "tmax": 23.1,
+    "tmin": 22.2,
+    "windMax": 10.35,
+    "windDir": 86,
+    "waveMax": 2.66
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-26",
+    "text": "Dag 10: Atlantx leder med 1868 nautiske mil igjen og var også raskest siste døgn med 67 nautiske mil, og feltet har til sammen rodd 26 153 nautiske mil.",
+    "text_en": "Day 10: Atlantx leads with 1,868 nautical miles to go and was also fastest over the last 24 hours with 67 nautical miles, and the fleet has rowed 26,153 nautical miles in total.",
+    "text_hi": "दिन 10: Atlantx 1,868 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में 67 समुद्री मील के साथ सबसे तेज़ भी रही, और बेड़ा कुल मिलाकर 26,153 समुद्री मील चप्पू चला चुका है।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
    {
     "date": "2026-12-25",
     "text": "Arrangøren ønsker god jul fra Atlanteren: resten av feltet åpner julegavene i dag, og følgerne oppfordres til å sende julehilsener til mannskapene.",
@@ -354,14 +362,6 @@
     "text_hi": "आयोजक अटलांटिक से क्रिसमस की शुभकामनाएँ देते हैं: बाकी बेड़ा आज अपने तोहफ़े खोल रहा है, और फ़ॉलोअर्स से टीमों को क्रिसमस संदेश भेजने को कहा गया है।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DhYhVAsimN4/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-25",
-    "text": "Dag 10: Atlantx leder med 1891 nautiske mil igjen og var også raskest siste døgn med 63 nautiske mil, og feltet har til sammen rodd 25 444 nautiske mil.",
-    "text_en": "Day 10: Atlantx leads with 1,891 nautical miles to go and was also fastest over the last 24 hours with 63 nautical miles, and the fleet has rowed 25,444 nautical miles in total.",
-    "text_hi": "दिन 10: Atlantx 1,891 समुद्री मील शेष रहते हुए आगे है और पिछले 24 घंटों में 63 समुद्री मील के साथ सबसे तेज़ भी रही, और बेड़ा कुल मिलाकर 25,444 समुद्री मील चप्पू चला चुका है।",
-    "url": "https://www.worldstoughestrow.com/live/",
-    "source": "worldstoughestrow.com"
    },
    {
     "date": "2026-12-24",
@@ -513,6 +513,14 @@
   "sponsor": [
    {
     "date": "2026-12-25",
+    "text": "Delphi viser julestemning med Queen på full guffe om bord, og poengterer at godt humør er en arbeidsoppgave som kan avgjøre resultatet.",
+    "text_en": "Delphi shows Christmas spirit with Queen at full volume on board, noting that good morale is a job in itself and can decide the result.",
+    "text_hi": "Delphi नाव पर पूरी आवाज़ में Queen के साथ क्रिसमस का माहौल दिखाता है और कहता है कि अच्छा मूड भी एक ज़िम्मेदारी है जो नतीजा तय कर सकता है।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhY3h0ft1mb/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
+    "date": "2026-12-25",
     "text": "Delphi tar følgerne med om bord i «Delphi-båten» og viser hvordan hver centimeter er utnyttet og setene er tilpasset hver roer.",
     "text_en": "Delphi takes followers on board the \"Delphi boat\", showing how every centimetre is used and how the seats are fitted to each rower.",
     "text_hi": "Delphi फ़ॉलोअर्स को «Delphi नाव» पर ले जाता है और दिखाता है कि हर सेंटीमीटर का इस्तेमाल कैसे हुआ है और सीटें हर नाविक के हिसाब से बनाई गई हैं।",
@@ -582,14 +590,6 @@
     "text_hi": "Delphi दिखाता है कि टीम बेड़े में कहाँ है, और अटलांटिक की हवाओं में दिशा बनाए रखने की तुलना एक फ़ंड मैनेजर के रुझान पढ़ने से करता है।",
     "url": "https://www.instagram.com/delphi_fondene/reel/DhGApKgCdfF/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "MSO Studio forteller at de har levert T-skjorter, capser, vester og Devold-jakker med lagets merke – også til familiene som heier fra land – og følger hvert åretak.",
-    "text_en": "MSO Studio says it supplied T-shirts, caps, vests and Devold jackets with the team's logo – also for the families cheering from shore – and will follow every stroke.",
-    "text_hi": "MSO Studio ने बताया कि उसने टीम के लोगो वाली टी-शर्ट, कैप, वेस्ट और Devold जैकेट दी हैं – किनारे से हौसला बढ़ा रहे परिवारों को भी – और वह हर स्ट्रोक पर नज़र रखेगा।",
-    "url": "https://www.instagram.com/mso_studio_as/p/DhD5yDMkUI6/",
-    "source": "Instagram @mso_studio_as"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-25",
   "type": "reel",
   "caption": "Land ahoy? 🦜🏴‍☠️",
-  "likes": 60,
+  "likes": 79,
   "comments": 0,
   "image": "posts/DhYgNfCMNU9.jpg"
  },
