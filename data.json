@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:41:00Z",
+ "updated": "2026-12-26T14:42:02Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.0°N 28.1°W",
   "lat": 21.9651,
   "lon": -28.0566,
-  "fetched": "2026-12-26T12:41:00Z",
+  "fetched": "2026-12-26T14:42:02Z",
   "current": {
-   "temp": 23.4,
-   "wind": 7.72,
-   "gust": 11,
-   "windDir": 149,
+   "temp": 23.5,
+   "wind": 7.6,
+   "gust": 10.2,
+   "windDir": 143,
    "code": 3,
-   "cloud": 98,
+   "cloud": 96,
    "wave": 2,
-   "swell": 1.5
+   "swell": 1.54
   },
   "daily": [
    {
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-26",
+    "text": "Laget presenterer mannskapet – Rakesh, Oddbjørn, Dippo og Kim – og melder at de etter 11 dager har rodd rundt 1 250 km, ligger på 11. plass av 40 båter og bare én nautisk mil bak 10. plass.",
+    "text_en": "The team introduces the crew – Rakesh, Oddbjørn, Dippo and Kim – and reports that after 11 days they have rowed about 1,250 km, sit 11th of 40 boats and are just one nautical mile behind 10th place.",
+    "text_hi": "टीम अपने दल – राकेश, ओडब्यॉर्न, डिप्पो और किम – का परिचय देती है और बताती है कि 11 दिनों में उन्होंने लगभग 1,250 किमी नाव चलाई है, वे 40 नावों में 11वें स्थान पर हैं और 10वें स्थान से सिर्फ एक समुद्री मील पीछे हैं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhacIFwJExj/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-25",
     "text": "«Land i sikte?» Oddbjørn har utkikksvakt sammen med en ny papegøye-mannskapsmann, men ser bare hav i alle retninger – neste stopp er Antigua, og følgerne bes foreslå navn på papegøyen.",
     "text_en": "\"Land ahoy?\" Oddbjørn is on lookout with a new parrot crew member but sees only ocean in every direction – next stop Antigua, and followers are asked to suggest a name for the parrot.",
@@ -499,14 +507,6 @@
     "text_en": "A quick tour from the rowing seat: Dippo is on the oars, the crew reckon the waves are three to four metres high, and luckily the wind is at their backs.",
     "text_hi": "रोइंग सीट से एक छोटा दौरा: Dippo चप्पू चला रहे हैं, दल के अनुमान से लहरें तीन से चार मीटर ऊँची हैं, और अच्छी बात यह है कि हवा पीछे से साथ दे रही है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLNKoEM25C/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-20",
-    "text": "Klokka er ni om morgenen på Atlanteren: etter tøffe første dager ved årene håper mannskapet på medvind nå som de svinger sørover.",
-    "text_en": "It's 9 a.m. on the Atlantic: after a tough first few days at the oars, the crew hope to get the wind at their backs as they turn south.",
-    "text_hi": "अटलांटिक पर सुबह के 9 बजे हैं: चप्पुओं पर शुरुआती कठिन दिनों के बाद, दक्षिण की ओर मुड़ते हुए दल को उम्मीद है कि अब हवा पीछे से साथ देगी।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhLBLX_MIM1/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhYgNfCMNU9/",
-  "date": "2026-12-25",
-  "type": "reel",
-  "caption": "Land ahoy? 🦜🏴‍☠️",
-  "likes": 93,
-  "comments": 0,
-  "image": "posts/DhYgNfCMNU9.jpg"
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhacIFwJExj/",
+  "date": "2026-12-26",
+  "type": "photo",
+  "caption": "Four good friends. One rowing boat. No engine 🚣‍♂️🌊",
+  "likes": 34,
+  "comments": 1,
+  "image": "posts/DhacIFwJExj.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
