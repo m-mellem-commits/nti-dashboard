@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:42:02Z",
+ "updated": "2026-12-26T16:41:49Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,0°N 28,1°V",
-  "location_en": "Mid-Atlantic, 22.0°N 28.1°W",
-  "location_hi": "अटलांटिक के बीच, 22.0°N 28.1°W",
-  "lat": 21.9651,
-  "lon": -28.0566,
-  "fetched": "2026-12-26T14:42:02Z",
+  "location": "Midt i Atlanterhavet, 22,1°N 28,6°V",
+  "location_en": "Mid-Atlantic, 22.1°N 28.6°W",
+  "location_hi": "अटलांटिक के बीच, 22.1°N 28.6°W",
+  "lat": 22.0634,
+  "lon": -28.5598,
+  "fetched": "2026-12-26T16:41:49Z",
   "current": {
-   "temp": 23.5,
-   "wind": 7.6,
-   "gust": 10.2,
-   "windDir": 143,
+   "temp": 24,
+   "wind": 8.45,
+   "gust": 11.2,
+   "windDir": 147,
    "code": 3,
-   "cloud": 96,
-   "wave": 2,
-   "swell": 1.54
+   "cloud": 100,
+   "wave": 2.04,
+   "swell": 1.5
   },
   "daily": [
    {
     "date": "2026-12-26",
-    "code": 51,
-    "tmax": 25.1,
-    "tmin": 22.4,
-    "windMax": 9.64,
-    "windDir": 142,
-    "waveMax": 2
+    "code": 3,
+    "tmax": 24.6,
+    "tmin": 22.8,
+    "windMax": 9.28,
+    "windDir": 148,
+    "waveMax": 2.04
    },
    {
     "date": "2026-12-27",
     "code": 3,
-    "tmax": 24.6,
+    "tmax": 24.7,
     "tmin": 23.4,
-    "windMax": 10.08,
-    "windDir": 113,
-    "waveMax": 2.88
+    "windMax": 10.47,
+    "windDir": 118,
+    "waveMax": 2.92
    },
    {
     "date": "2026-12-28",
     "code": 3,
     "tmax": 23.4,
-    "tmin": 22.4,
-    "windMax": 11.26,
-    "windDir": 95,
-    "waveMax": 2.96
+    "tmin": 22.5,
+    "windMax": 11.72,
+    "windDir": 97,
+    "waveMax": 3.06
    },
    {
     "date": "2026-12-29",
     "code": 3,
-    "tmax": 23,
-    "tmin": 22.3,
-    "windMax": 10.79,
-    "windDir": 89,
-    "waveMax": 2.66
+    "tmax": 23.1,
+    "tmin": 22.4,
+    "windMax": 10.78,
+    "windDir": 93,
+    "waveMax": 2.68
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-26",
-    "text": "Dag 11: Atlantx leder med 1 847 nautiske mil igjen og var raskest siste døgn med 70 nautiske mil, mens Row for Police Veterans har klatret fire plasser; feltet har til sammen rodd 26 953 nautiske mil.",
-    "text_en": "Day 11: Atlantx leads with 1,847 nautical miles to go and was fastest over the last day with 70 nautical miles, while Row for Police Veterans climbed four places; the fleet has rowed 26,953 nautical miles in total.",
-    "text_hi": "दिन 11: Atlantx 1,847 समुद्री मील शेष के साथ आगे है और पिछले दिन 70 समुद्री मील के साथ सबसे तेज़ रहा, जबकि Row for Police Veterans चार स्थान ऊपर चढ़ा; पूरे बेड़े ने कुल 26,953 समुद्री मील की दूरी तय की है।",
+    "text": "Dag 11: Atlantx leder med 1 834 nautiske mil igjen og var raskest siste døgn med 71 nautiske mil, mens Blue Star Rowing har klatret tre plasser; feltet har til sammen rodd 27 358 nautiske mil.",
+    "text_en": "Day 11: Atlantx leads with 1,834 nautical miles to go and was fastest over the last day with 71 nautical miles, while Blue Star Rowing climbed three places; the fleet has rowed 27,358 nautical miles in total.",
+    "text_hi": "दिन 11: Atlantx 1,834 समुद्री मील शेष के साथ आगे है और पिछले दिन 71 समुद्री मील के साथ सबसे तेज़ रहा, जबकि Blue Star Rowing तीन स्थान ऊपर चढ़ा; पूरे बेड़े ने कुल 27,358 समुद्री मील की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-26",
   "type": "photo",
   "caption": "Four good friends. One rowing boat. No engine 🚣‍♂️🌊",
-  "likes": 34,
+  "likes": 57,
   "comments": 1,
   "image": "posts/DhacIFwJExj.jpg"
  },
