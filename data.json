@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:33:12Z",
+ "updated": "2026-12-27T06:40:59Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,13 +295,13 @@
   "location_hi": "अटलांटिक के बीच, 22.4°N 29.3°W",
   "lat": 22.3588,
   "lon": -29.2608,
-  "fetched": "2026-12-27T06:33:12Z",
+  "fetched": "2026-12-27T06:40:59Z",
   "current": {
-   "temp": 23.9,
-   "wind": 8.19,
-   "gust": 10.4,
-   "windDir": 119,
-   "code": 3,
+   "temp": 23.8,
+   "wind": 7.66,
+   "gust": 10.1,
+   "windDir": 122,
+   "code": 51,
    "cloud": 100,
    "wave": 2.4,
    "swell": 1.7
@@ -311,18 +311,18 @@
     "date": "2026-12-27",
     "code": 95,
     "tmax": 24.5,
-    "tmin": 23.5,
-    "windMax": 11.34,
+    "tmin": 23.4,
+    "windMax": 12.02,
     "windDir": 122,
     "waveMax": 3.12
    },
    {
     "date": "2026-12-28",
     "code": 51,
-    "tmax": 23.6,
+    "tmax": 23.4,
     "tmin": 22.7,
-    "windMax": 14.46,
-    "windDir": 103,
+    "windMax": 12.44,
+    "windDir": 100,
     "waveMax": 3.18
    },
    {
@@ -330,17 +330,17 @@
     "code": 3,
     "tmax": 23.1,
     "tmin": 22.5,
-    "windMax": 10.27,
-    "windDir": 98,
+    "windMax": 10.38,
+    "windDir": 99,
     "waveMax": 2.8
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 23.2,
-    "tmin": 22.7,
-    "windMax": 10.04,
-    "windDir": 78,
+    "tmax": 23.3,
+    "tmin": 22.6,
+    "windMax": 9.94,
+    "windDir": 80,
     "waveMax": 2.24
    }
   ]
