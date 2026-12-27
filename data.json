@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:22:07Z",
+ "updated": "2026-12-27T18:42:12Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.4°N 29.9°W",
   "lat": 22.4431,
   "lon": -29.9363,
-  "fetched": "2026-12-27T18:22:07Z",
+  "fetched": "2026-12-27T18:42:12Z",
   "current": {
-   "temp": 24.1,
-   "wind": 10.76,
-   "gust": 14.3,
-   "windDir": 123,
+   "temp": 24,
+   "wind": 10.67,
+   "gust": 13.9,
+   "windDir": 122,
    "code": 3,
-   "cloud": 99,
+   "cloud": 100,
    "wave": 3.36,
-   "swell": 2.1
+   "swell": 2.08
   },
   "daily": [
    {
@@ -313,34 +313,34 @@
     "tmax": 24.5,
     "tmin": 23.6,
     "windMax": 11.96,
-    "windDir": 130,
+    "windDir": 128,
     "waveMax": 3.36
    },
    {
     "date": "2026-12-28",
-    "code": 51,
-    "tmax": 23.8,
-    "tmin": 23.0,
-    "windMax": 12.3,
-    "windDir": 103,
+    "code": 3,
+    "tmax": 23.7,
+    "tmin": 23,
+    "windMax": 13,
+    "windDir": 107,
     "waveMax": 3.3
    },
    {
     "date": "2026-12-29",
     "code": 3,
-    "tmax": 23.3,
+    "tmax": 23.2,
     "tmin": 22.7,
-    "windMax": 10.23,
-    "windDir": 103,
+    "windMax": 10.31,
+    "windDir": 101,
     "waveMax": 2.86
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 23.6,
-    "tmin": 22.8,
-    "windMax": 10.17,
-    "windDir": 84,
+    "tmax": 23.5,
+    "tmin": 22.7,
+    "windMax": 10.42,
+    "windDir": 85,
     "waveMax": 2.26
    }
   ]
@@ -603,7 +603,7 @@
   "date": "2026-12-27",
   "type": "reel",
   "caption": "Second fastest of all 40 boats last night 🚀",
-  "likes": 48,
+  "likes": 51,
   "comments": 4,
   "image": "posts/DhdO5KHO4qG.jpg"
  },
