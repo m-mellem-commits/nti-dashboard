@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:42:12Z",
+ "updated": "2026-12-27T20:40:52Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.4°N 29.9°W",
   "lat": 22.4431,
   "lon": -29.9363,
-  "fetched": "2026-12-27T18:42:12Z",
+  "fetched": "2026-12-27T20:40:52Z",
   "current": {
-   "temp": 24,
-   "wind": 10.67,
-   "gust": 13.9,
-   "windDir": 122,
+   "temp": 23.9,
+   "wind": 10.98,
+   "gust": 14.4,
+   "windDir": 117,
    "code": 3,
    "cloud": 100,
-   "wave": 3.36,
-   "swell": 2.08
+   "wave": 3.32,
+   "swell": 2.02
   },
   "daily": [
    {
@@ -349,11 +349,19 @@
   "organizer": [
    {
     "date": "2026-12-27",
-    "text": "Dag 12: Atlantx leder med 1 766 nautiske mil igjen, C’oar’nish Maid var raskest siste døgn med 89 nautiske mil, Blades of Oary har klatret fire plasser, og feltet har til sammen rodd 29 960 nautiske mil.",
-    "text_en": "Day 12: Atlantx leads with 1,766 nautical miles to go, C’oar’nish Maid was fastest over the last day with 89 nautical miles, Blades of Oary climbed four places, and the fleet has rowed 29,960 nautical miles in total.",
-    "text_hi": "दिन 12: Atlantx 1,766 समुद्री मील शेष के साथ आगे है, C’oar’nish Maid पिछले दिन 89 समुद्री मील के साथ सबसे तेज़ रही, Blades of Oary चार स्थान ऊपर चढ़ी, और पूरे बेड़े ने कुल 29,960 समुद्री मील की दूरी तय की है।",
+    "text": "Dag 12: Atlantx leder med 1 753 nautiske mil igjen, C’oar’nish Maid var raskest siste døgn med 88 nautiske mil, Blades of Oary har klatret tre plasser, og feltet har til sammen rodd 30 457 nautiske mil.",
+    "text_en": "Day 12: Atlantx leads with 1,753 nautical miles to go, C’oar’nish Maid was fastest over the last day with 88 nautical miles, Blades of Oary climbed three places, and the fleet has rowed 30,457 nautical miles in total.",
+    "text_hi": "दिन 12: Atlantx 1,753 समुद्री मील शेष के साथ आगे है, C’oar’nish Maid पिछले दिन 88 समुद्री मील के साथ सबसे तेज़ रही, Blades of Oary तीन स्थान ऊपर चढ़ी, और पूरे बेड़े ने कुल 30,457 समुद्री मील की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
+   },
+   {
+    "date": "2026-12-27",
+    "text": "Arrangøren har lagt ut en ny kort «Unfiltered»-video sendt fra Norwegian Team India på dag 12.",
+    "text_en": "The organiser has posted a new short 'Unfiltered' video sent in by Norwegian Team India on day 12.",
+    "text_hi": "आयोजक ने दिन 12 पर Norwegian Team India द्वारा भेजा गया एक नया छोटा 'Unfiltered' वीडियो साझा किया है।",
+    "url": "https://www.youtube.com/watch?v=lsEkWtW11a4",
+    "source": "worldstoughestrow.com (YouTube)"
    },
    {
     "date": "2026-12-26",
@@ -418,14 +426,6 @@
     "text_hi": "आयोजक ने बताया कि रेस शुरू हो गई है: 40 टीमें ला गोमेरा से रवाना हुईं, और सभी को लाइव पेज तथा YB Races ऐप पर फ़ॉलो किया जा सकता है।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DhBPb2PCPdP/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "Arrangøren har lagt ut opptaket av starten for Atlantic 2026 fra La Gomera på YouTube.",
-    "text_en": "The organiser has posted the recording of the Atlantic 2026 race start from La Gomera on YouTube.",
-    "text_hi": "आयोजक ने ला गोमेरा से Atlantic 2026 रेस की शुरुआत की रिकॉर्डिंग YouTube पर डाली है।",
-    "url": "https://www.youtube.com/watch?v=yQj_ozSpwXA",
-    "source": "YouTube @worldstoughestrow"
    }
   ],
   "team": [
@@ -603,7 +603,7 @@
   "date": "2026-12-27",
   "type": "reel",
   "caption": "Second fastest of all 40 boats last night 🚀",
-  "likes": 51,
+  "likes": 63,
   "comments": 4,
   "image": "posts/DhdO5KHO4qG.jpg"
  },
