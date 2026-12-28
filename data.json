@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:02:14Z",
+ "updated": "2026-12-28T12:40:54Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 31.0°W",
   "lat": 22.6961,
   "lon": -30.9965,
-  "fetched": "2026-12-28T11:02:14Z",
+  "fetched": "2026-12-28T12:40:54Z",
   "current": {
-   "temp": 23.7,
-   "wind": 11.74,
-   "gust": 15.5,
-   "windDir": 116,
+   "temp": 23.8,
+   "wind": 10.29,
+   "gust": 15,
+   "windDir": 122,
    "code": 3,
-   "cloud": 99,
-   "wave": 3.42,
-   "swell": 1.96
+   "cloud": 100,
+   "wave": 3.44,
+   "swell": 2
   },
   "daily": [
    {
@@ -313,35 +313,35 @@
     "tmax": 24.1,
     "tmin": 23.4,
     "windMax": 14.1,
-    "windDir": 117,
-    "waveMax": 3.56
+    "windDir": 116,
+    "waveMax": 3.52
    },
    {
     "date": "2026-12-29",
     "code": 3,
     "tmax": 23.5,
     "tmin": 23,
-    "windMax": 10.76,
-    "windDir": 113,
-    "waveMax": 2.86
+    "windMax": 10.72,
+    "windDir": 112,
+    "waveMax": 2.94
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 23.7,
-    "tmin": 23.1,
-    "windMax": 10.25,
-    "windDir": 93,
-    "waveMax": 2.28
+    "tmax": 23.8,
+    "tmin": 23.2,
+    "windMax": 10.01,
+    "windDir": 94,
+    "waveMax": 2.24
    },
    {
     "date": "2026-12-31",
     "code": 51,
-    "tmax": 23.8,
+    "tmax": 23.9,
     "tmin": 22.6,
-    "windMax": 9.81,
+    "windMax": 9.33,
     "windDir": 81,
-    "waveMax": 2.1
+    "waveMax": 2.08
    }
   ]
  },
@@ -357,9 +357,9 @@
    },
    {
     "date": "2026-12-28",
-    "text": "Dag 13: Atlantx leder med 1 704 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (89 nm) og klatret tre plasser.",
-    "text_en": "Day 13: Atlantx leads with 1,704 nautical miles to go, while The Daisy Voyage was fastest over the last 24 hours (89 nm) and climbed three places.",
-    "text_hi": "दिन 13: Atlantx 1,704 नॉटिकल मील शेष के साथ आगे है, जबकि The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (89 nm) और तीन स्थान ऊपर चढ़ी।",
+    "text": "Dag 13: Atlantx leder med 1 693 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (90 nm) og klatret tre plasser.",
+    "text_en": "Day 13: Atlantx leads with 1,693 nautical miles to go, while The Daisy Voyage was fastest over the last 24 hours (90 nm) and climbed three places.",
+    "text_hi": "दिन 13: Atlantx 1,693 नॉटिकल मील शेष के साथ आगे है, जबकि The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (90 nm) और तीन स्थान ऊपर चढ़ी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -512,6 +512,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-28",
+    "text": "Delphi forteller om lagets teamkontrakt RAUS – respekt, ansvar, utholdenhet og støtte – og sammenligner den med sin egen kultur for «krevende raushet».",
+    "text_en": "Delphi describes the crew's team contract RAUS – respect, responsibility, endurance and support – and compares it with its own culture of 'demanding generosity'.",
+    "text_hi": "Delphi टीम के आपसी समझौते RAUS – सम्मान, ज़िम्मेदारी, धैर्य और सहयोग – के बारे में बताता है और इसकी तुलना अपनी 'मांगपूर्ण उदारता' की संस्कृति से करता है।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhfYAuIgU8Z/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-27",
     "text": "Delphi sammenligner det å lese forholdene og justere kursen på Atlanterhavet med aktiv forvaltning, og minner om at de er stolte hovedsponsorer av laget.",
     "text_en": "Delphi compares reading the conditions and adjusting course on the Atlantic with active fund management, and notes it is the crew's proud main sponsor.",
@@ -582,14 +590,6 @@
     "text_hi": "Delphi दिखाता है कि Rakesh नाव पर 'पोर्टफोलियो ट्रिम' कर रहे हैं – 4800 किमी की यात्रा में कम वज़न का मतलब तेज़ नाव है, और Delphi इसे वज़न घटाना कहता है।",
     "url": "https://www.instagram.com/delphi_fondene/reel/DhNEU2rNCEM/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-19",
-    "text": "Delphi forteller at Kim har vært sjøsyk men fortsetter å ro, og at de første dagene handler om å venne seg til et nytt liv på havet.",
-    "text_en": "Delphi says Kim has been seasick but keeps rowing, and that the first days are about getting used to a new life at sea.",
-    "text_hi": "Delphi बताता है कि Kim समुद्री बीमारी से जूझ रहे हैं पर रोइंग जारी रखे हुए हैं, और शुरुआती दिन समुद्र पर नई ज़िंदगी की आदत डालने के बारे में हैं।",
-    "url": "https://www.instagram.com/delphi_fondene/reel/DhIcAg4tBFU/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -603,8 +603,8 @@
   "date": "2026-12-27",
   "type": "reel",
   "caption": "Second fastest of all 40 boats last night 🚀",
-  "likes": 101,
-  "comments": 5,
+  "likes": 102,
+  "comments": 6,
   "image": "posts/DhdO5KHO4qG.jpg"
  },
  "notes_en": [
