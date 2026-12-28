@@ -859,6 +859,7 @@
   @media (max-width:980px){.kpis{grid-template-columns:repeat(3,1fr)}.hero,.grid2,.grid2b{grid-template-columns:1fr}}
   @media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}.count b{font-size:34px}.wx-days{grid-template-columns:repeat(2,1fr)}}
 .kpi.hastip{cursor:help}.kpi .tipi{opacity:.6;font-size:.9em}.kpi.hastip{position:relative;overflow:visible}.kpi .kpitip{display:none;position:absolute;top:calc(100% + 6px);right:0;width:min(300px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400}.kpi.hastip:hover .kpitip,.kpi.hastip:focus-visible .kpitip,.kpi.tipopen .kpitip{display:block}
+.tipbox{position:relative;cursor:help}.tipbox .tipi{opacity:.6;font-size:.9em}.tipbox .kpitip{display:none;position:absolute;top:calc(100% + 6px);left:0;width:min(320px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400;font-style:normal}.tipbox:hover .kpitip,.tipbox:focus-visible .kpitip,.tipbox.tipopen .kpitip{display:block}
 </style>
 </head>
 <body>
@@ -993,6 +994,7 @@ const I18N = {
   timeAtSea:'Tid på havet', countdown:'Nedtelling til start · ', units:['dager','timer','min','sek'],
   progDone:(a,b,p)=>`${a} av ${b} km (${p} %)`, progTotal:b=>`${b} km i rett linje`,
   goalTitle:'Målet', goalPace:(d,rec,under)=>`Med farten siste døgn ligger de an til ca. ${d} døgn totalt – ${under?'under':'over'} rekordtiden på ${rec} døgn.`,
+  goalTip:'Distansen som er igjen hentes fra arrangørens tracker, som gir ny posisjon omtrent hvert fjerde time. Den deles på tiden som er igjen til rekordfristen. Tallet regnes ut på nytt hver gang siden henter nye data, så det går ned etter gode døgn og opp etter dårlige.',
   goalNeed:(need,cur,dl,ok)=>`For å slå rekorden må de være i mål innen ${dl}. Da må de ro ca. ${need} km i døgnet resten av veien.`,
   goalRec:(km,kn)=>`Rekordtempo betyr i snitt ca. ${km} km i døgnet, eller ${kn} knop i rett linje.`,
   daysLeft:d=>`${d} døgn igjen`, etaLater:'Beregnes etter første døgn', fromStart:'Fra start ',
@@ -1016,6 +1018,7 @@ const I18N = {
   timeAtSea:'Time at sea', countdown:'Countdown to start · ', units:['days','hours','min','sec'],
   progDone:(a,b,p)=>`${a} of ${b} km (${p}%)`, progTotal:b=>`${b} km in a straight line`,
   goalTitle:'The goal', goalPace:(d,rec,under)=>`At the last day's pace they are on track for about ${d} days in total – ${under?'under':'over'} the record of ${rec} days.`,
+  goalTip:"The distance left comes from the organiser's tracker, which gives a new position about every four hours. It is divided by the time left until the record deadline. The figure is recalculated every time the page fetches new data, so it goes down after good days and up after bad ones.",
   goalNeed:(need,cur,dl,ok)=>`To beat the record they must finish by ${dl}. That means about ${need} km per day for the rest of the way.`,
   goalRec:(km,kn)=>`Record pace means about ${km} km per day on average, or ${kn} knots in a straight line.`,
   daysLeft:d=>`${d} days to go`, etaLater:'Calculated after the first day', fromStart:'From start ',
@@ -1039,6 +1042,7 @@ const I18N = {
   timeAtSea:'समुद्र में समय', countdown:'शुरुआत तक उलटी गिनती · ', units:['दिन','घंटे','मिनट','सेकंड'],
   progDone:(a,b,p)=>`${b} में से ${a} किमी (${p}%)`, progTotal:b=>`सीधी रेखा में ${b} किमी`,
   goalTitle:'लक्ष्य', goalPace:(d,rec,under)=>`पिछले 24 घंटों की रफ़्तार से वे कुल लगभग ${d} दिन में पहुँचेंगे – ${rec} दिन के रिकॉर्ड से ${under?'कम':'ज़्यादा'}।`,
+  goalTip:'बची दूरी आयोजक के ट्रैकर से ली जाती है, जो लगभग हर चार घंटे में नई स्थिति देता है। इसे रिकॉर्ड की समय-सीमा तक बचे समय से भाग दिया जाता है। हर बार पेज नया डेटा लेने पर यह संख्या फिर से गणना होती है, इसलिए अच्छे दिनों के बाद यह घटती है और खराब दिनों के बाद बढ़ती है।',
   goalNeed:(need,cur,dl,ok)=>`रिकॉर्ड तोड़ने के लिए उन्हें ${dl} तक फिनिश करना होगा। इसके लिए बाकी रास्ते में लगभग ${need} किमी प्रतिदिन नाव चलानी होगी।`,
   goalRec:(km,kn)=>`रिकॉर्ड रफ़्तार का मतलब है औसतन लगभग ${km} किमी प्रतिदिन, या सीधी रेखा में ${kn} नॉट।`,
   daysLeft:d=>`${d} दिन बाकी`, etaLater:'पहले दिन के बाद गणना होगी', fromStart:'शुरुआत ',
@@ -1175,8 +1179,13 @@ function render(D){
   const t0 = M.last ? M.last.ts : now, dLeft = (dlMs - t0)/86400e3;
   if(live && !finished && M.dtf!=null && M.km24!=null && dLeft>0.5){
     const need = M.dtf/dLeft;
-    el('goalNote').textContent = L.goalNeed(nf(need), nf(M.km24), fdt(dlMs), M.km24>=need);
-  } else el('goalNote').textContent = L.goalRec(nf(M.total/recDays),nf(M.total/recDays/24/KN,1));
+    const gn=el('goalNote'); gn.textContent = L.goalNeed(nf(need), nf(M.km24), fdt(dlMs), M.km24>=need);
+    gn.classList.add('tipbox'); gn.tabIndex=0; gn.setAttribute('role','button'); gn.setAttribute('aria-expanded', gn.classList.contains('tipopen'));
+    const ic=document.createElement('span');ic.className='tipi';ic.textContent=' ⓘ';ic.setAttribute('aria-hidden','true');
+    const tp=document.createElement('div');tp.className='kpitip';tp.textContent=L.goalTip; gn.append(ic,tp);
+    const tg=()=>{const o=gn.classList.toggle('tipopen');gn.setAttribute('aria-expanded',o);};
+    gn.onclick=tg; gn.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}};
+  } else { const gn=el('goalNote'); gn.classList.remove('tipbox','tipopen'); gn.removeAttribute('tabindex'); gn.removeAttribute('role'); gn.onclick=null; gn.onkeydown=null; gn.textContent = L.goalRec(nf(M.total/recDays),nf(M.total/recDays/24/KN,1)); }
 
   // Fleet ranking
   const fleet = (D.fleet||[]).map(f=>{const g={...f}; if(g.dtf_nm!=null) g.dtf=g.dtf_nm*KN; else if(g.lat!=null) g.dtf=hav(g,D.race.finishPoint); return g;});
@@ -1423,7 +1432,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
-const APP_BUILD = '20261228080434';
+const APP_BUILD = '20261228080941';
 let DATA=null;
 async function load(){
   try{
