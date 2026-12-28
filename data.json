@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:41:11Z",
+ "updated": "2026-12-28T11:02:14Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 31.0°W",
   "lat": 22.6961,
   "lon": -30.9965,
-  "fetched": "2026-12-28T08:41:11Z",
+  "fetched": "2026-12-28T11:02:14Z",
   "current": {
-   "temp": 23.8,
-   "wind": 11.43,
-   "gust": 15.3,
+   "temp": 23.7,
+   "wind": 11.74,
+   "gust": 15.5,
    "windDir": 116,
    "code": 3,
-   "cloud": 100,
-   "wave": 3.48,
-   "swell": 1.88
+   "cloud": 99,
+   "wave": 3.42,
+   "swell": 1.96
   },
   "daily": [
    {
@@ -347,6 +347,14 @@
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-28",
+    "text": "Arrangøren melder om tøffe dager: sterk vind og store bølger fra sørøst presser feltet nordover, flere lag har satt ut drivanker, og noen båter har kantret – men alle roerne er i god behold.",
+    "text_en": "The organiser reports tough days: strong winds and big waves from the south-east are pushing the fleet north, several crews have deployed para-anchors, and a few boats were knocked down – but all rowers are OK.",
+    "text_hi": "आयोजक कठिन दिनों की जानकारी देते हैं: दक्षिण-पूर्व से तेज़ हवाएँ और ऊँची लहरें बेड़े को उत्तर की ओर धकेल रही हैं, कई टीमों ने पैरा-एंकर डाले हैं, और कुछ नावें लहरों से पलट गईं – लेकिन सभी नाविक सुरक्षित हैं।",
+    "url": "https://www.instagram.com/worlds.toughest.row/reel/DhfP1E2qljk/",
+    "source": "Instagram @worlds.toughest.row"
+   },
    {
     "date": "2026-12-28",
     "text": "Dag 13: Atlantx leder med 1 704 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (89 nm) og klatret tre plasser.",
@@ -417,14 +425,6 @@
     "text_en": "The organiser notes that 40 crews with 121 rowers from 18 nations are now heading for Antigua, and every boat can be followed on the live page.",
     "text_hi": "आयोजक बताते हैं कि 18 देशों के 121 रोअर वाली 40 टीमें अब एंटीगुआ की ओर बढ़ रही हैं, और हर नाव को लाइव पेज पर फ़ॉलो किया जा सकता है।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/DhDvtHfIz2Q/",
-    "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-16",
-    "text": "Arrangøren melder at løpet er i gang: 40 lag rodde ut fra La Gomera, og alle kan følges på live-siden og i YB Races-appen.",
-    "text_en": "The organiser reports the race is on: 40 teams rowed out of La Gomera, and all can be followed on the live page and in the YB Races app.",
-    "text_hi": "आयोजक ने बताया कि रेस शुरू हो गई है: 40 टीमें ला गोमेरा से रवाना हुईं, और सभी को लाइव पेज तथा YB Races ऐप पर फ़ॉलो किया जा सकता है।",
-    "url": "https://www.instagram.com/worlds.toughest.row/p/DhBPb2PCPdP/",
     "source": "Instagram @worlds.toughest.row"
    }
   ],
@@ -603,7 +603,7 @@
   "date": "2026-12-27",
   "type": "reel",
   "caption": "Second fastest of all 40 boats last night 🚀",
-  "likes": 93,
+  "likes": 101,
   "comments": 5,
   "image": "posts/DhdO5KHO4qG.jpg"
  },
