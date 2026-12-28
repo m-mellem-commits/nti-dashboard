@@ -186,7 +186,7 @@ def tracker(live, data):
 
     race = live.setdefault("race", {})
     race["trackerUrl"] = f"https://pro.yb.tl/{YB_KEY}/"
-    if course_m: race["courseKm"] = round(course_m / 1000, 1)
+    # courseKm settes ikke lenger: max(dtf) krymper når flåten ror. Siden bruker storsirkel start–mål.
     if me:
         # Planlagt starttid i tracker-dataene kan være en plassholder; den settes bare når laget faktisk har startet.
         r = rows.get(me["id"], {})
