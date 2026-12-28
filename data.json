@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:41:55Z",
+ "updated": "2026-12-28T20:41:33Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 31.0°W",
   "lat": 22.6961,
   "lon": -30.9965,
-  "fetched": "2026-12-28T18:41:55Z",
+  "fetched": "2026-12-28T20:41:33Z",
   "current": {
-   "temp": 23.5,
-   "wind": 9.37,
-   "gust": 12.3,
-   "windDir": 116,
+   "temp": 23.6,
+   "wind": 9.27,
+   "gust": 12.2,
+   "windDir": 120,
    "code": 3,
    "cloud": 100,
-   "wave": 3.28,
-   "swell": 2.08
+   "wave": 3.16,
+   "swell": 2.06
   },
   "daily": [
    {
@@ -357,9 +357,9 @@
    },
    {
     "date": "2026-12-28",
-    "text": "Dag 13: Atlantx leder med 1 681 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (88 nm) og klatret to plasser.",
-    "text_en": "Day 13: Atlantx leads with 1,681 nautical miles to go, while The Daisy Voyage was fastest over the last 24 hours (88 nm) and climbed two places.",
-    "text_hi": "दिन 13: Atlantx 1,681 नॉटिकल मील शेष के साथ आगे है, जबकि The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (88 nm) और दो स्थान ऊपर चढ़ी।",
+    "text": "Dag 13: Atlantx leder med 1 670 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (88 nm) og klatret to plasser.",
+    "text_en": "Day 13: Atlantx leads with 1,670 nautical miles to go, while The Daisy Voyage was fastest over the last 24 hours (88 nm) and climbed two places.",
+    "text_hi": "दिन 13: Atlantx 1,670 नॉटिकल मील शेष के साथ आगे है, जबकि The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (88 nm) और दो स्थान ऊपर चढ़ी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-28",
   "type": "reel",
   "caption": "Santa hats on. Oars in the water 🎅🌊",
-  "likes": 62,
+  "likes": 75,
   "comments": 4,
   "image": "posts/DhftSHms7cG.jpg"
  },
