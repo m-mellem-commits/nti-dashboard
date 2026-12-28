@@ -993,7 +993,7 @@ const I18N = {
   timeAtSea:'Tid på havet', countdown:'Nedtelling til start · ', units:['dager','timer','min','sek'],
   progDone:(a,b,p)=>`${a} av ${b} km (${p} %)`, progTotal:b=>`${b} km i rett linje`,
   goalTitle:'Målet', goalPace:(d,rec,under)=>`Med farten siste døgn ligger de an til ca. ${d} døgn totalt – ${under?'under':'over'} rekordtiden på ${rec} døgn.`,
-  goalNeed:(need,cur,dl,ok)=>`For å slå rekorden må de være i mål innen ${dl}. Da må de ro ca. ${need} km i døgnet resten av veien. Siste døgn rodde de ${cur} km, ${ok?'så de ligger an til ny rekord.':'så de må øke farten litt for å nå rekorden.'}`,
+  goalNeed:(need,cur,dl,ok)=>`For å slå rekorden må de være i mål innen ${dl}. Da må de ro ca. ${need} km i døgnet resten av veien.`,
   goalRec:(km,kn)=>`Rekordtempo betyr i snitt ca. ${km} km i døgnet, eller ${kn} knop i rett linje.`,
   daysLeft:d=>`${d} døgn igjen`, etaLater:'Beregnes etter første døgn', fromStart:'Fra start ',
   kKm:'Km rodd siste døgn', kAvg:'Snittfart siste døgn', kNow:'Fart akkurat nå', kRank:'Plassering totalt', kDtf:'Distanse til mål', kEta:'Estimert ankomst Antigua', etaTip:(d,k,n)=>`Slik er ankomsten estimert: Distansen som er igjen langs løypa (${d} km, fra arrangørens tracker) deles på farten siste døgn (${k} km/døgn). Det gir ca. ${n} døgn igjen, regnet fra siste posisjon. Estimatet antar at laget holder samme fart resten av veien, så datoen kan flytte seg flere dager når vind, strøm og bølger endrer seg.`, etaTipNone:'Ankomsten estimeres når laget har rodd minst et døgn: distansen igjen deles på farten siste døgn.',
@@ -1016,7 +1016,7 @@ const I18N = {
   timeAtSea:'Time at sea', countdown:'Countdown to start · ', units:['days','hours','min','sec'],
   progDone:(a,b,p)=>`${a} of ${b} km (${p}%)`, progTotal:b=>`${b} km in a straight line`,
   goalTitle:'The goal', goalPace:(d,rec,under)=>`At the last day's pace they are on track for about ${d} days in total – ${under?'under':'over'} the record of ${rec} days.`,
-  goalNeed:(need,cur,dl,ok)=>`To beat the record they must finish by ${dl}. That means about ${need} km per day for the rest of the way. Over the last 24 hours they rowed ${cur} km, ${ok?'so they are on course for a new record.':'so they need to speed up a little to reach the record.'}`,
+  goalNeed:(need,cur,dl,ok)=>`To beat the record they must finish by ${dl}. That means about ${need} km per day for the rest of the way.`,
   goalRec:(km,kn)=>`Record pace means about ${km} km per day on average, or ${kn} knots in a straight line.`,
   daysLeft:d=>`${d} days to go`, etaLater:'Calculated after the first day', fromStart:'From start ',
   kKm:'Distance rowed, last 24 h', kAvg:'Average speed, last 24 h', kNow:'Current speed', kRank:'Overall position', kDtf:'Distance to finish', kEta:'Estimated arrival in Antigua', etaTip:(d,k,n)=>`How the arrival is estimated: the distance left along the course (${d} km, from the organiser's tracker) is divided by the speed over the last 24 hours (${k} km/day). That gives about ${n} days to go, counted from the latest position. It assumes the crew keeps the same speed the rest of the way, so the date can move by several days as wind, currents and waves change.`, etaTipNone:'The arrival is estimated once the crew has rowed for at least a day: distance left divided by the speed over the last 24 hours.',
@@ -1039,7 +1039,7 @@ const I18N = {
   timeAtSea:'समुद्र में समय', countdown:'शुरुआत तक उलटी गिनती · ', units:['दिन','घंटे','मिनट','सेकंड'],
   progDone:(a,b,p)=>`${b} में से ${a} किमी (${p}%)`, progTotal:b=>`सीधी रेखा में ${b} किमी`,
   goalTitle:'लक्ष्य', goalPace:(d,rec,under)=>`पिछले 24 घंटों की रफ़्तार से वे कुल लगभग ${d} दिन में पहुँचेंगे – ${rec} दिन के रिकॉर्ड से ${under?'कम':'ज़्यादा'}।`,
-  goalNeed:(need,cur,dl,ok)=>`रिकॉर्ड तोड़ने के लिए उन्हें ${dl} तक फिनिश करना होगा। इसके लिए बाकी रास्ते में लगभग ${need} किमी प्रतिदिन नाव चलानी होगी। पिछले 24 घंटों में उन्होंने ${cur} किमी तय किए, ${ok?'इसलिए वे नए रिकॉर्ड की राह पर हैं।':'इसलिए रिकॉर्ड तक पहुँचने के लिए उन्हें थोड़ी रफ़्तार बढ़ानी होगी।'}`,
+  goalNeed:(need,cur,dl,ok)=>`रिकॉर्ड तोड़ने के लिए उन्हें ${dl} तक फिनिश करना होगा। इसके लिए बाकी रास्ते में लगभग ${need} किमी प्रतिदिन नाव चलानी होगी।`,
   goalRec:(km,kn)=>`रिकॉर्ड रफ़्तार का मतलब है औसतन लगभग ${km} किमी प्रतिदिन, या सीधी रेखा में ${kn} नॉट।`,
   daysLeft:d=>`${d} दिन बाकी`, etaLater:'पहले दिन के बाद गणना होगी', fromStart:'शुरुआत ',
   kKm:'पिछले 24 घंटों में तय दूरी', kAvg:'औसत गति, पिछले 24 घंटे', kNow:'वर्तमान गति', kRank:'कुल स्थान', kDtf:'फिनिश तक दूरी', kEta:'एंटीगुआ पहुँचने का अनुमान', etaTip:(d,k,n)=>`पहुँचने का अनुमान ऐसे लगाया जाता है: मार्ग के साथ बची दूरी (${d} किमी, आयोजक के ट्रैकर से) को पिछले 24 घंटों की गति (${k} किमी/दिन) से भाग दिया जाता है। इससे अंतिम स्थिति से लगभग ${n} दिन बाकी निकलते हैं। यह मानता है कि टीम बाकी रास्ते इसी गति से चलेगी, इसलिए हवा, धाराओं और लहरों के बदलने पर तारीख कई दिन आगे-पीछे हो सकती है।`, etaTipNone:'टीम के कम से कम एक दिन नाव चलाने के बाद अनुमान लगाया जाता है: बची दूरी ÷ पिछले 24 घंटों की गति।',
@@ -1423,7 +1423,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
-const APP_BUILD = '20261228080246';
+const APP_BUILD = '20261228080434';
 let DATA=null;
 async function load(){
   try{
