@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:41:32Z",
+ "updated": "2026-12-28T18:41:55Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 31.0°W",
   "lat": 22.6961,
   "lon": -30.9965,
-  "fetched": "2026-12-28T16:41:32Z",
+  "fetched": "2026-12-28T18:41:55Z",
   "current": {
    "temp": 23.5,
-   "wind": 11.62,
-   "gust": 15.5,
-   "windDir": 114,
+   "wind": 9.37,
+   "gust": 12.3,
+   "windDir": 116,
    "code": 3,
    "cloud": 100,
-   "wave": 3.38,
+   "wave": 3.28,
    "swell": 2.08
   },
   "daily": [
@@ -311,26 +311,26 @@
     "date": "2026-12-28",
     "code": 53,
     "tmax": 24.1,
-    "tmin": 23.4,
+    "tmin": 23.5,
     "windMax": 14.1,
-    "windDir": 116,
+    "windDir": 115,
     "waveMax": 3.52
    },
    {
     "date": "2026-12-29",
-    "code": 3,
+    "code": 51,
     "tmax": 23.5,
     "tmin": 23,
-    "windMax": 10.72,
-    "windDir": 112,
+    "windMax": 10.86,
+    "windDir": 111,
     "waveMax": 2.94
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 23.8,
-    "tmin": 23.2,
-    "windMax": 10.01,
+    "tmax": 23.7,
+    "tmin": 23,
+    "windMax": 10.71,
     "windDir": 94,
     "waveMax": 2.24
    },
@@ -338,8 +338,8 @@
     "date": "2026-12-31",
     "code": 51,
     "tmax": 23.9,
-    "tmin": 22.6,
-    "windMax": 9.33,
+    "tmin": 22.3,
+    "windMax": 10,
     "windDir": 81,
     "waveMax": 2.08
    }
@@ -603,7 +603,7 @@
   "date": "2026-12-28",
   "type": "reel",
   "caption": "Santa hats on. Oars in the water 🎅🌊",
-  "likes": 39,
+  "likes": 62,
   "comments": 4,
   "image": "posts/DhftSHms7cG.jpg"
  },
