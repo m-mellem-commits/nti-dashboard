@@ -858,6 +858,7 @@
   .empty{color:var(--muted);font-size:13px;padding:12px 0}
   @media (max-width:980px){.kpis{grid-template-columns:repeat(3,1fr)}.hero,.grid2,.grid2b{grid-template-columns:1fr}}
   @media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}.count b{font-size:34px}.wx-days{grid-template-columns:repeat(2,1fr)}}
+.kpi.hastip{cursor:help}.kpi .tipi{opacity:.6;font-size:.9em}.kpi.hastip{position:relative;overflow:visible}.kpi .kpitip{display:none;position:absolute;top:calc(100% + 6px);right:0;width:min(300px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400}.kpi.hastip:hover .kpitip,.kpi.hastip:focus-visible .kpitip,.kpi.tipopen .kpitip{display:block}
 </style>
 </head>
 <body>
@@ -994,7 +995,7 @@ const I18N = {
   goalTitle:'Målet', goalPace:(d,rec,under)=>`Med farten siste døgn ligger de an til ca. ${d} døgn totalt – ${under?'under':'over'} rekordtiden på ${rec} døgn.`,
   goalRec:(km,kn)=>`Rekordtempo betyr i snitt ca. ${km} km i døgnet, eller ${kn} knop i rett linje.`,
   daysLeft:d=>`${d} døgn igjen`, etaLater:'Beregnes etter første døgn', fromStart:'Fra start ',
-  kKm:'Km rodd siste døgn', kAvg:'Snittfart siste døgn', kNow:'Fart akkurat nå', kRank:'Plassering totalt', kDtf:'Distanse til mål', kEta:'Estimert ankomst Antigua',
+  kKm:'Km rodd siste døgn', kAvg:'Snittfart siste døgn', kNow:'Fart akkurat nå', kRank:'Plassering totalt', kDtf:'Distanse til mål', kEta:'Estimert ankomst Antigua', etaTip:(d,k,n)=>`Slik er ankomsten estimert: Distansen som er igjen langs løypa (${d} km, fra arrangørens tracker) deles på farten siste døgn (${k} km/døgn). Det gir ca. ${n} døgn igjen, regnet fra siste posisjon. Estimatet antar at laget holder samme fart resten av veien, så datoen kan flytte seg flere dager når vind, strøm og bølger endrer seg.`, etaTipNone:'Ankomsten estimeres når laget har rodd minst et døgn: distansen igjen deles på farten siste døgn.',
   kn:'knop', kmh:'km/t', alongTrack:h=>`Langs sporet, ${h} t målt`, lastAis:(v,d)=>`Siste AIS: ${v} kn (${d})`,
   of:n=>`av ${n}`, clsRank:n=>`${n}. plass blant firerne`, onList:n=>`${n} lag på startlisten`, nmLine:n=>`${n} nm i rett linje`, kmTotal:n=>`${n} km totalt`,
   all:'Alle', rankedYB:'Rangert etter distanse igjen til mål ifølge arrangørens tracker.', nmCourse:n=>`${n} nm langs løypa (tracker)`, ranked:'Rangert etter avstand til mål i rett linje (arrangørens offisielle rangering kan avvike).', unranked:'Startlisten fra arrangøren. Rangering vises når båtene har posisjoner.',
@@ -1016,7 +1017,7 @@ const I18N = {
   goalTitle:'The goal', goalPace:(d,rec,under)=>`At the last day's pace they are on track for about ${d} days in total – ${under?'under':'over'} the record of ${rec} days.`,
   goalRec:(km,kn)=>`Record pace means about ${km} km per day on average, or ${kn} knots in a straight line.`,
   daysLeft:d=>`${d} days to go`, etaLater:'Calculated after the first day', fromStart:'From start ',
-  kKm:'Distance rowed, last 24 h', kAvg:'Average speed, last 24 h', kNow:'Current speed', kRank:'Overall position', kDtf:'Distance to finish', kEta:'Estimated arrival in Antigua',
+  kKm:'Distance rowed, last 24 h', kAvg:'Average speed, last 24 h', kNow:'Current speed', kRank:'Overall position', kDtf:'Distance to finish', kEta:'Estimated arrival in Antigua', etaTip:(d,k,n)=>`How the arrival is estimated: the distance left along the course (${d} km, from the organiser's tracker) is divided by the speed over the last 24 hours (${k} km/day). That gives about ${n} days to go, counted from the latest position. It assumes the crew keeps the same speed the rest of the way, so the date can move by several days as wind, currents and waves change.`, etaTipNone:'The arrival is estimated once the crew has rowed for at least a day: distance left divided by the speed over the last 24 hours.',
   kn:'knots', kmh:'km/h', alongTrack:h=>`Along the track, ${h} h measured`, lastAis:(v,d)=>`Last AIS: ${v} kn (${d})`,
   of:n=>`of ${n}`, clsRank:n=>`${n}${['th','st','nd','rd'][(n%100>10&&n%100<14)?0:(n%10<4?n%10:0)]} among the fours`, onList:n=>`${n} teams on the start list`, nmLine:n=>`${n} nm in a straight line`, kmTotal:n=>`${n} km in total`,
   all:'All', rankedYB:"Ranked by distance to go according to the organiser's tracker.", nmCourse:n=>`${n} nm along the course (tracker)`, ranked:"Ranked by straight-line distance to the finish (the organiser's official ranking may differ).", unranked:'Start list from the organiser. Rankings appear once the boats have positions.',
@@ -1038,7 +1039,7 @@ const I18N = {
   goalTitle:'लक्ष्य', goalPace:(d,rec,under)=>`पिछले 24 घंटों की रफ़्तार से वे कुल लगभग ${d} दिन में पहुँचेंगे – ${rec} दिन के रिकॉर्ड से ${under?'कम':'ज़्यादा'}।`,
   goalRec:(km,kn)=>`रिकॉर्ड रफ़्तार का मतलब है औसतन लगभग ${km} किमी प्रतिदिन, या सीधी रेखा में ${kn} नॉट।`,
   daysLeft:d=>`${d} दिन बाकी`, etaLater:'पहले दिन के बाद गणना होगी', fromStart:'शुरुआत ',
-  kKm:'पिछले 24 घंटों में तय दूरी', kAvg:'औसत गति, पिछले 24 घंटे', kNow:'वर्तमान गति', kRank:'कुल स्थान', kDtf:'फिनिश तक दूरी', kEta:'एंटीगुआ पहुँचने का अनुमान',
+  kKm:'पिछले 24 घंटों में तय दूरी', kAvg:'औसत गति, पिछले 24 घंटे', kNow:'वर्तमान गति', kRank:'कुल स्थान', kDtf:'फिनिश तक दूरी', kEta:'एंटीगुआ पहुँचने का अनुमान', etaTip:(d,k,n)=>`पहुँचने का अनुमान ऐसे लगाया जाता है: मार्ग के साथ बची दूरी (${d} किमी, आयोजक के ट्रैकर से) को पिछले 24 घंटों की गति (${k} किमी/दिन) से भाग दिया जाता है। इससे अंतिम स्थिति से लगभग ${n} दिन बाकी निकलते हैं। यह मानता है कि टीम बाकी रास्ते इसी गति से चलेगी, इसलिए हवा, धाराओं और लहरों के बदलने पर तारीख कई दिन आगे-पीछे हो सकती है।`, etaTipNone:'टीम के कम से कम एक दिन नाव चलाने के बाद अनुमान लगाया जाता है: बची दूरी ÷ पिछले 24 घंटों की गति।',
   kn:'नॉट', kmh:'किमी/घं', alongTrack:h=>`मार्ग के अनुसार, ${h} घंटे मापे गए`, lastAis:(v,d)=>`अंतिम AIS: ${v} नॉट (${d})`,
   of:n=>`/ ${n}`, clsRank:n=>`फोर्स वर्ग में ${n}वाँ स्थान`, onList:n=>`स्टार्ट सूची में ${n} टीमें`, nmLine:n=>`सीधी रेखा में ${n} समुद्री मील`, kmTotal:n=>`कुल ${n} किमी`,
   all:'सभी', rankedYB:'आयोजक के ट्रैकर के अनुसार फिनिश तक बची दूरी के आधार पर क्रम।', nmCourse:n=>`मार्ग के अनुसार ${n} समुद्री मील (ट्रैकर)`, ranked:'फिनिश तक सीधी दूरी के आधार पर क्रम (आयोजक की आधिकारिक रैंकिंग अलग हो सकती है)।', unranked:'आयोजक की स्टार्ट सूची। नावों की स्थिति मिलने पर रैंकिंग दिखेगी।',
@@ -1190,14 +1191,16 @@ function render(D){
     {l:L.kNow, v:nf(M.nowKn,1), u:L.kn, h: M.nowKn!=null ? `${nf(M.nowKn*KN,1)} ${L.kmh} · ${fdt(M.last.t)}` : (D.lastKnown ? L.lastAis(nf(D.lastKnown.speedKn,0),fdate(D.lastKnown.time)) : pre)},
     {l:L.kRank, v: me&&me.rank ? me.rank : '—', u: ranked.length? L.of(ranked.length):'', h: meClsRank ? L.clsRank(meClsRank) : L.onList(fleet.length), a:true},
     {l:L.kDtf, v:nf(M.dtf), u:'km', h: M.dtf!=null ? (M.official ? L.nmCourse(nf(M.dtf/KN)) : L.nmLine(nf(M.dtf/KN))) : L.kmTotal(nf(M.total))},
-    {l:L.kEta, v:etaTxt, u:'', h:etaH, a:true},
+    {l:L.kEta, v:etaTxt, u:'', h:etaH, a:true, tip: M.etaMs ? L.etaTip(nf(M.dtf), nf(((M.vmgKn>0&&!M.official)?M.vmgKn:M.avgKn)*KN*24), nf((M.etaMs-now)/86400e3,1)) : L.etaTipNone},
   ];
   const kp = el('kpis'); kp.innerHTML='';
   K.forEach(k=>{const c=document.createElement('div');c.className='card kpi'+(k.a?' accent':'');
     const l=document.createElement('div');l.className='l';l.textContent=k.l;
     const v=document.createElement('div');v.className='v';v.textContent=k.v; if(k.u){const s=document.createElement('small');s.textContent=k.u;v.append(s);}
     const h=document.createElement('div');h.className='h';h.textContent=k.h;
-    c.append(l,v,h);kp.append(c);});
+    c.append(l,v,h);
+    if(k.tip){c.classList.add('hastip');const ic=document.createElement('span');ic.className='tipi';ic.textContent=' ⓘ';ic.setAttribute('aria-hidden','true');l.append(ic);const t=document.createElement('div');t.className='kpitip';t.textContent=k.tip;c.append(t);c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-expanded','false');const tg=()=>{const o=c.classList.toggle('tipopen');c.setAttribute('aria-expanded',o);};c.onclick=tg;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg();}};}
+    kp.append(c);});
 
   // Fleet table
   let curCls = window.__cls || 'Alle';
@@ -1412,7 +1415,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
-const APP_BUILD = '20261216201441';
+const APP_BUILD = '20261228074030';
 let DATA=null;
 async function load(){
   try{
