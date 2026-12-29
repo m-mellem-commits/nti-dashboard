@@ -296,7 +296,7 @@ def grid(live):
     now = datetime.datetime.now(datetime.timezone.utc)
     try:
         age = (now - datetime.datetime.fromisoformat(g["fetched"].replace("Z", "+00:00"))).total_seconds()
-        if age < 3 * 3600 - 600 and g.get("ws"):
+        if age < 3 * 3600 - 600 and g.get("ws") and g.get("t2"):
             return live
     except Exception:
         pass
@@ -314,11 +314,12 @@ def grid(live):
         return out, (res[0].get("current") or {}).get("time")
 
     w = get_json("https://api.open-meteo.com/v1/forecast?latitude=" + la_s + "&longitude=" + lo_s +
-                 "&current=wind_speed_10m,wind_direction_10m&wind_speed_unit=ms&timezone=UTC", timeout=90)
+                 "&current=wind_speed_10m,wind_direction_10m,temperature_2m&wind_speed_unit=ms&timezone=UTC", timeout=90)
     ws, t = col(w, "wind_speed_10m", 1)
     wd, _ = col(w, "wind_direction_10m", 0)
+    t2, _ = col(w, "temperature_2m", 1)
     out = {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "time": (t + ":00Z") if t else None,
-           "lats": GRID_LATS, "lons": GRID_LONS, "ws": ws, "wd": wd, "wh": None, "whd": None}
+           "lats": GRID_LATS, "lons": GRID_LONS, "ws": ws, "wd": wd, "t2": t2, "wh": None, "whd": None}
     try:
         m = get_json("https://marine-api.open-meteo.com/v1/marine?latitude=" + la_s + "&longitude=" + lo_s +
                      "&current=wave_height,wave_direction&timezone=UTC", timeout=90)
