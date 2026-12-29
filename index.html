@@ -861,6 +861,12 @@
 .kpi.hastip{cursor:help}.kpi .tipi{opacity:.6;font-size:.9em}.kpi.hastip{position:relative;overflow:visible}.kpi .kpitip{display:none;position:absolute;top:calc(100% + 6px);right:0;width:min(300px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400}.kpi.hastip:hover .kpitip,.kpi.hastip:focus-visible .kpitip,.kpi.tipopen .kpitip{display:block}
 .tipbox{position:relative;cursor:help}.tipbox .tipi{opacity:.6;font-size:.9em}.tipbox .kpitip{display:none;position:absolute;top:calc(100% + 6px);left:0;width:min(320px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400;font-style:normal}.tipbox:hover .kpitip,.tipbox:focus-visible .kpitip,.tipbox.tipopen .kpitip{display:block}
 #map .blab{display:none}#map.zoomlab .blab{display:inline}#map .blab text{font-size:11px;font-weight:600;fill:#fff;stroke:#0c2a42;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+.mapovl{position:absolute;top:8px;left:8px;display:flex;gap:0;border:1px solid rgba(255,255,255,.25);border-radius:8px;overflow:hidden;background:rgba(8,28,45,.85)}
+.mapovl button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:12px;font-weight:600;padding:7px 10px;cursor:pointer}
+.mapovl button+button{border-left:1px solid rgba(255,255,255,.18)}
+.mapovl button.on{background:var(--orange);color:#fff}
+.ovllg{position:absolute;left:8px;top:44px;background:rgba(8,28,45,.85);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:6px 8px;font-size:11px;color:var(--ink);width:150px}
+.ovllg .t{font-weight:600;margin-bottom:4px}.ovllg .g{height:8px;border-radius:4px}.ovllg .a{display:flex;justify-content:space-between;opacity:.8;margin-top:2px}.ovllg .s{opacity:.6;margin-top:3px}
 </style>
 </head>
 <body>
@@ -914,6 +920,8 @@
           <button type="button" id="zTeam" class="txt"></button>
           <button type="button" id="zAll" class="txt"></button>
         </div>
+        <div class="mapovl" id="mapOvl" role="group"><button type="button" data-ovl="off"></button><button type="button" data-ovl="wind"></button><button type="button" data-ovl="wave"></button></div>
+        <div class="ovllg" id="ovlLg" hidden></div>
         <div class="maphint" id="mapHint"></div>
       </div>
       <div class="legend">
@@ -1010,7 +1018,7 @@ const I18N = {
   waves:w=>`Bølger ${w} m`, swell:w=>` · dønning ${w} m`, fetched:'Hentet ',
   likes:(l,c)=>`♥ ${l} liker${c!=null?' · '+c+' kommentarer':''}`, noNews:'Ingen nyheter ennå.',
   dtfTip:n=>`${n} km til mål`, mStart:'Start: La Gomera', mFinish:'Mål: Antigua',
-  mapTitle:'Posisjon og flåten', zAll:'Hele ruten', zTeam:'NTI', zHint:'Dra for å flytte · Ctrl + rulle for å zoome', zHintTouch:'To fingre for å zoome og flytte', mapAria:'Kart over Atlanterhavet med rute og båtposisjoner', lgRoute:'Rett linje start–mål', lgTrack:'NTI sitt spor', lgNow:'NTI nå', lgOthers:'Andre båter',
+  mapTitle:'Posisjon og flåten', zAll:'Hele ruten', zTeam:'NTI', ovlOff:'Av', ovlWind:'Vind', ovlWave:'Bølger', ovlWindLg:'Vind (m/s)', ovlWaveLg:'Bølgehøyde (m)', ovlSrc:t=>`Open-Meteo · ${t}`, ovlNone:'Vær- og bølgedata kommer snart', zHint:'Dra for å flytte · Ctrl + rulle for å zoome', zHintTouch:'To fingre for å zoome og flytte', mapAria:'Kart over Atlanterhavet med rute og båtposisjoner', lgRoute:'Rett linje start–mål', lgTrack:'NTI sitt spor', lgNow:'NTI nå', lgOthers:'Andre båter',
   standTitle:'Stilling', thTeam:'Lag', thClass:'Klasse', thDtf:'Til mål', th24:'24 t',
   wxTitle:'Vær der de er', teamTitle:'Siste fra Norwegian Team India', igAlt:'Siste Instagram-innlegg', orgTitle:'Nyheter fra arrangøren', sponsorTitle:'Fra sponsorene', crewTitle:'Om laget', galTitle:'Bilder og video fra arrangøren', galCredit:'Foto: World’s Toughest Row', galMore:'Alle bilder av laget →', galVideo:n=>`▶ Video ${n}`, rowingFor:'Ror for', readBoat:'Les mer om båten →', captain:'kaptein', age:a=>`${a} år`, boat:(m,n)=>`Båt: AMPHITRITE · ${m} m · nr. ${n} i trackeren` },
  en:{ locale:'en-GB', title:"Norwegian Team India – World's Toughest Row 2026",
@@ -1034,7 +1042,7 @@ const I18N = {
   waves:w=>`Waves ${w} m`, swell:w=>` · swell ${w} m`, fetched:'Fetched ',
   likes:(l,c)=>`♥ ${l} likes${c!=null?' · '+c+' comments':''}`, noNews:'No news yet.',
   dtfTip:n=>`${n} km to finish`, mStart:'Start: La Gomera', mFinish:'Finish: Antigua',
-  mapTitle:'Position and fleet', zAll:'Whole route', zTeam:'NTI', zHint:'Drag to move · Ctrl + scroll to zoom', zHintTouch:'Two fingers to zoom and move', mapAria:'Map of the Atlantic with route and boat positions', lgRoute:'Straight line start–finish', lgTrack:'NTI track', lgNow:'NTI now', lgOthers:'Other boats',
+  mapTitle:'Position and fleet', zAll:'Whole route', zTeam:'NTI', ovlOff:'Off', ovlWind:'Wind', ovlWave:'Waves', ovlWindLg:'Wind (m/s)', ovlWaveLg:'Wave height (m)', ovlSrc:t=>`Open-Meteo · ${t}`, ovlNone:'Wind and wave data coming soon', zHint:'Drag to move · Ctrl + scroll to zoom', zHintTouch:'Two fingers to zoom and move', mapAria:'Map of the Atlantic with route and boat positions', lgRoute:'Straight line start–finish', lgTrack:'NTI track', lgNow:'NTI now', lgOthers:'Other boats',
   standTitle:'Standings', thTeam:'Team', thClass:'Class', thDtf:'To finish', th24:'24 h',
   wxTitle:'Weather where they are', teamTitle:'Latest from Norwegian Team India', igAlt:'Latest Instagram post', orgTitle:'News from the organiser', sponsorTitle:'From the sponsors', crewTitle:'About the team', galTitle:'Photos and video from the organiser', galCredit:'Photos: World’s Toughest Row', galMore:'All photos of the team →', galVideo:n=>`▶ Video ${n}`, rowingFor:'Rowing for', readBoat:'Read more about the boat →', captain:'captain', age:a=>`age ${a}`, boat:(m,n)=>`Boat: AMPHITRITE · ${m} m · no. ${n} on the tracker` },
  hi:{ locale:'hi-IN', title:"Norwegian Team India – World's Toughest Row 2026",
@@ -1058,7 +1066,7 @@ const I18N = {
   waves:w=>`लहरें ${w} मी`, swell:w=>` · स्वेल ${w} मी`, fetched:'प्राप्त: ',
   likes:(l,c)=>`♥ ${l} लाइक${c!=null?' · '+c+' कमेंट':''}`, noNews:'अभी कोई समाचार नहीं।',
   dtfTip:n=>`फिनिश तक ${n} किमी`, mStart:'शुरुआत: ला गोमेरा', mFinish:'फिनिश: एंटीगुआ',
-  mapTitle:'स्थिति और बेड़ा', zAll:'पूरा मार्ग', zTeam:'NTI', zHint:'खिसकाने के लिए खींचें · ज़ूम के लिए Ctrl + स्क्रॉल', zHintTouch:'ज़ूम और खिसकाने के लिए दो उँगलियाँ', mapAria:'अटलांटिक का नक्शा, मार्ग और नावों की स्थिति के साथ', lgRoute:'शुरुआत–फिनिश सीधी रेखा', lgTrack:'NTI का मार्ग', lgNow:'NTI अभी', lgOthers:'अन्य नावें',
+  mapTitle:'स्थिति और बेड़ा', zAll:'पूरा मार्ग', zTeam:'NTI', ovlOff:'बंद', ovlWind:'हवा', ovlWave:'लहरें', ovlWindLg:'हवा (मी/से)', ovlWaveLg:'लहरों की ऊँचाई (मी)', ovlSrc:t=>`Open-Meteo · ${t}`, ovlNone:'हवा और लहरों का डेटा जल्द आएगा', zHint:'खिसकाने के लिए खींचें · ज़ूम के लिए Ctrl + स्क्रॉल', zHintTouch:'ज़ूम और खिसकाने के लिए दो उँगलियाँ', mapAria:'अटलांटिक का नक्शा, मार्ग और नावों की स्थिति के साथ', lgRoute:'शुरुआत–फिनिश सीधी रेखा', lgTrack:'NTI का मार्ग', lgNow:'NTI अभी', lgOthers:'अन्य नावें',
   standTitle:'स्थिति तालिका', thTeam:'टीम', thClass:'वर्ग', thDtf:'फिनिश तक', th24:'24 घं',
   wxTitle:'जहाँ वे हैं, वहाँ का मौसम', teamTitle:'Norwegian Team India से ताज़ा', igAlt:'नवीनतम Instagram पोस्ट', orgTitle:'आयोजक से समाचार', sponsorTitle:'प्रायोजकों से', crewTitle:'टीम के बारे में', galTitle:'आयोजक की तस्वीरें और वीडियो', galCredit:'फ़ोटो: World’s Toughest Row', galMore:'टीम की सभी तस्वीरें →', galVideo:n=>`▶ वीडियो ${n}`, rowingFor:'किसके लिए रो रहे हैं', readBoat:'नाव के बारे में और पढ़ें →', captain:'कप्तान', age:a=>`उम्र ${a}`, boat:(m,n)=>`नाव: AMPHITRITE · ${m} मी · ट्रैकर पर नंबर ${n}` }
 };
@@ -1365,6 +1373,34 @@ async function drawMap(D,M,fleet){
   const proj=d3.geoMercator().fitExtent([[pad,pad*0.8],[W-pad,H-pad*0.8]],ext);
   const path=d3.geoPath(proj);
   root.append('path').datum(d3.geoGraticule().step([10,10])()).attr('d',path).attr('fill','none').attr('stroke','#235a80').attr('stroke-width',1);
+  window.__mapArgs=[D,M,fleet];
+  if(window.__ovl===undefined){ try{ window.__ovl=localStorage.getItem('ntiOvl')||'off'; }catch(e){ window.__ovl='off'; } }
+  const OV=window.__ovl, G=D.grid, lg=el('ovlLg');
+  lg.hidden = OV==='off';
+  if(OV!=='off'){
+    const wind=OV==='wind', val=G&&(wind?G.ws:G.wh), dir=G&&(wind?G.wd:G.whd);
+    if(val && val.some(v=>v!=null)){
+      const dom=wind?[0,14]:[0,5], col=d3.scaleSequential(wind?d3.interpolateViridis:d3.interpolateYlOrRd).domain(dom).clamp(true);
+      const og=root.append('g').attr('class','ovl').style('pointer-events','none'), h=1.5;
+      G.lats.forEach((la,i)=>G.lons.forEach((lo,j)=>{ const k=i*G.lons.length+j, v=val[k]; if(v==null) return;
+        const [x0,y0]=proj([lo-h,la+h]), [x1,y1]=proj([lo+h,la-h]);
+        og.append('rect').attr('x',x0).attr('y',y0).attr('width',x1-x0).attr('height',y1-y0).attr('fill',col(v)).attr('opacity',.42);
+        const d=dir&&dir[k]; if(d==null) return;
+        const [cx,cy]=proj([lo,la]), cell=Math.min(x1-x0,y1-y0), len=wind? cell*(0.3+0.4*Math.min(v,14)/14) : cell*0.45, a=len/2, hd=Math.max(2.5,len*0.22);
+        og.append('g').attr('class','pin').attr('data-x',cx).attr('data-y',cy).attr('transform',`translate(${cx},${cy})`)
+          .append('path').attr('d',`M0,${a}L0,${-a}M${-hd},${-a+hd}L0,${-a}L${hd},${-a+hd}`).attr('transform',`rotate(${(d+180)%360})`)
+          .attr('fill','none').attr('stroke','rgba(255,255,255,.85)').attr('stroke-width',1.4).attr('stroke-linecap','round').attr('vector-effect','non-scaling-stroke');
+      }));
+      const stops=d3.range(0,1.01,0.1).map(t=>col(dom[0]+t*(dom[1]-dom[0]))).join(',');
+      const tt=G.time? new Date(G.time).toLocaleTimeString(NB,{hour:'2-digit',minute:'2-digit'}) : '';
+      lg.innerHTML='';
+      const ti=document.createElement('div'); ti.className='t'; ti.textContent=wind?L.ovlWindLg:L.ovlWaveLg;
+      const bar=document.createElement('div'); bar.className='g'; bar.style.background=`linear-gradient(90deg,${stops})`;
+      const ax=document.createElement('div'); ax.className='a'; ax.innerHTML=`<span>${dom[0]}</span><span>${dom[1]/2}</span><span>${dom[1]}+</span>`;
+      const sr=document.createElement('div'); sr.className='s'; sr.textContent=L.ovlSrc(tt);
+      lg.append(ti,bar,ax,sr);
+    } else { lg.textContent=L.ovlNone; }
+  }
   root.append('path').datum(LAND).attr('d',path).attr('fill','var(--land)').attr('stroke','#b9bdb5').attr('stroke-width',.6);
   root.append('path').datum({type:'LineString',coordinates:[[S.lon,S.lat],[F.lon,F.lat]]}).attr('d',path).attr('fill','none').attr('stroke','var(--route)').attr('stroke-width',2).attr('stroke-dasharray','6 6').attr('opacity',.8);
   const tip=el('tip');
@@ -1412,6 +1448,9 @@ async function drawMap(D,M,fleet){
   el('zAll').textContent=L.zAll; el('zTeam').textContent=L.zTeam;
   el('zTeam').onclick=()=>{ const me=(M.last)||fleet.find(f=>f.isTeam&&f.lat!=null)||S; focus(me.lon,me.lat,12); };
   el('mapHint').textContent = matchMedia('(pointer:coarse)').matches ? L.zHintTouch : L.zHint;
+  document.querySelectorAll('#mapOvl button').forEach(b=>{ const k=b.dataset.ovl; b.textContent=k==='off'?L.ovlOff:k==='wind'?L.ovlWind:L.ovlWave;
+    b.classList.toggle('on', k===window.__ovl); b.setAttribute('aria-pressed', k===window.__ovl);
+    b.onclick=()=>{ window.__ovl=k; try{localStorage.setItem('ntiOvl',k);}catch(e){} drawMap(...window.__mapArgs); }; });
 }
 
 (async()=>{try{const b=await (await fetch('team.jpg?t='+Date.now())).blob();el('bannerImg').style.backgroundImage='url('+URL.createObjectURL(b)+')';}catch(e){}})();
@@ -1422,6 +1461,7 @@ function mergeLive(D, Lv){
   if(Lv.weather && newer(Lv.weather.fetched, D.weather && D.weather.fetched)) D.weather=Lv.weather;
   if(!(D.race && D.race.postponed) && Array.isArray(Lv.positions) && Lv.positions.length >= (D.positions||[]).length) D.positions=Lv.positions;
   if(Array.isArray(Lv.fleet) && Lv.fleet.length) D.fleet=Lv.fleet;
+  if(Lv.grid && Lv.grid.lats) D.grid=Lv.grid;
   if(Lv.gallery && Lv.gallery.photos && Lv.gallery.photos.length) D.gallery=Lv.gallery;
   // Trackerdata regnes bare som «i gang» når starttiden faktisk er passert
   const begun = !(D.race && D.race.postponed) && Lv.race && Lv.race.actualStart && new Date(Lv.race.actualStart).getTime() <= Date.now();
@@ -1435,7 +1475,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
-const APP_BUILD = '20261229065603';
+const APP_BUILD = '20261229071035';
 let DATA=null;
 async function load(){
   try{
