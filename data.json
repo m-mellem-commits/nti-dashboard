@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:41:26Z",
+ "updated": "2026-12-29T06:41:59Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,63 +290,71 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,7°N 31,7°V",
-  "location_en": "Mid-Atlantic, 22.7°N 31.7°W",
-  "location_hi": "अटलांटिक के बीच, 22.7°N 31.7°W",
-  "lat": 22.707,
-  "lon": -31.6702,
-  "fetched": "2026-12-28T22:41:26Z",
+  "location": "Midt i Atlanterhavet, 22,7°N 31,9°V",
+  "location_en": "Mid-Atlantic, 22.7°N 31.9°W",
+  "location_hi": "अटलांटिक के बीच, 22.7°N 31.9°W",
+  "lat": 22.734,
+  "lon": -31.9126,
+  "fetched": "2026-12-29T06:41:59Z",
   "current": {
-   "temp": 23.7,
-   "wind": 10.07,
-   "gust": 14.1,
-   "windDir": 118,
-   "code": 3,
-   "cloud": 100,
-   "wave": 3.16,
-   "swell": 2.2
+   "temp": 23.5,
+   "wind": 9.98,
+   "gust": 13.2,
+   "windDir": 124,
+   "code": 1,
+   "cloud": 35,
+   "wave": 2.86,
+   "swell": 1.74
   },
   "daily": [
    {
-    "date": "2026-12-28",
-    "code": 51,
-    "tmax": 24.6,
-    "tmin": 23.6,
-    "windMax": 12.58,
-    "windDir": 122,
-    "waveMax": 3.6
-   },
-   {
     "date": "2026-12-29",
     "code": 3,
-    "tmax": 23.7,
-    "tmin": 23.3,
-    "windMax": 10.92,
-    "windDir": 116,
-    "waveMax": 3.06
+    "tmax": 23.8,
+    "tmin": 23.4,
+    "windMax": 10.63,
+    "windDir": 118,
+    "waveMax": 3.04
    },
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 23.9,
-    "tmin": 23.2,
-    "windMax": 10.36,
-    "windDir": 98,
-    "waveMax": 2.26
+    "tmax": 24.1,
+    "tmin": 23.3,
+    "windMax": 9.96,
+    "windDir": 101,
+    "waveMax": 2.32
    },
    {
     "date": "2026-12-31",
-    "code": 3,
-    "tmax": 23.8,
-    "tmin": 22.3,
-    "windMax": 9.67,
-    "windDir": 84,
+    "code": 51,
+    "tmax": 23.9,
+    "tmin": 22.1,
+    "windMax": 9.73,
+    "windDir": 88,
     "waveMax": 2.1
+   },
+   {
+    "date": "2027-01-01",
+    "code": 51,
+    "tmax": 23.7,
+    "tmin": 22.3,
+    "windMax": 9.4,
+    "windDir": 80,
+    "waveMax": 2.14
    }
   ]
  },
  "news": {
   "organizer": [
+   {
+    "date": "2026-12-29",
+    "text": "Dag 13: Atlantx leder med 1 641 nautiske mil igjen, Remiges V var raskest siste døgn (82 nm), og Trasna na dTonnta klatret tre plasser.",
+    "text_en": "Day 13: Atlantx leads with 1,641 nautical miles to go, Remiges V was fastest over the last 24 hours (82 nm), and Trasna na dTonnta climbed three places.",
+    "text_hi": "दिन 13: Atlantx 1,641 नॉटिकल मील शेष के साथ आगे है, Remiges V पिछले 24 घंटों में सबसे तेज़ रही (82 nm), और Trasna na dTonnta तीन स्थान ऊपर चढ़ी।",
+    "url": "https://www.worldstoughestrow.com/live/",
+    "source": "worldstoughestrow.com"
+   },
    {
     "date": "2026-12-28",
     "text": "Arrangøren melder om tøffe dager: sterk vind og store bølger fra sørøst presser feltet nordover, flere lag har satt ut drivanker, og noen båter har kantret – men alle roerne er i god behold.",
@@ -354,14 +362,6 @@
     "text_hi": "आयोजक कठिन दिनों की जानकारी देते हैं: दक्षिण-पूर्व से तेज़ हवाएँ और ऊँची लहरें बेड़े को उत्तर की ओर धकेल रही हैं, कई टीमों ने पैरा-एंकर डाले हैं, और कुछ नावें लहरों से पलट गईं – लेकिन सभी नाविक सुरक्षित हैं।",
     "url": "https://www.instagram.com/worlds.toughest.row/reel/DhfP1E2qljk/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Dag 13: Atlantx leder med 1 670 nautiske mil igjen, mens The Daisy Voyage var raskest siste døgn (88 nm) og klatret to plasser.",
-    "text_en": "Day 13: Atlantx leads with 1,670 nautical miles to go, while The Daisy Voyage was fastest over the last 24 hours (88 nm) and climbed two places.",
-    "text_hi": "दिन 13: Atlantx 1,670 नॉटिकल मील शेष के साथ आगे है, जबकि The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (88 nm) और दो स्थान ऊपर चढ़ी।",
-    "url": "https://www.worldstoughestrow.com/live/",
-    "source": "worldstoughestrow.com"
    },
    {
     "date": "2026-12-27",
@@ -603,7 +603,7 @@
   "date": "2026-12-28",
   "type": "reel",
   "caption": "Santa hats on. Oars in the water 🎅🌊",
-  "likes": 80,
+  "likes": 93,
   "comments": 4,
   "image": "posts/DhftSHms7cG.jpg"
  },
