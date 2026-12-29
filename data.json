@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:41:51Z",
+ "updated": "2026-12-29T20:40:50Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,21 +290,21 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,7°N 32,8°V",
-  "location_en": "Mid-Atlantic, 22.7°N 32.8°W",
-  "location_hi": "अटलांटिक के बीच, 22.7°N 32.8°W",
-  "lat": 22.7345,
-  "lon": -32.8179,
-  "fetched": "2026-12-29T18:41:51Z",
+  "location": "Midt i Atlanterhavet, 22,7°N 33,0°V",
+  "location_en": "Mid-Atlantic, 22.7°N 33.0°W",
+  "location_hi": "अटलांटिक के बीच, 22.7°N 33.0°W",
+  "lat": 22.7426,
+  "lon": -32.9877,
+  "fetched": "2026-12-29T20:40:50Z",
   "current": {
-   "temp": 24.2,
-   "wind": 8.79,
-   "gust": 11.7,
+   "temp": 24.4,
+   "wind": 8.4,
+   "gust": 11.3,
    "windDir": 128,
    "code": 3,
    "cloud": 99,
-   "wave": 2.66,
-   "swell": 1.88
+   "wave": 2.6,
+   "swell": 1.78
   },
   "daily": [
    {
@@ -312,35 +312,35 @@
     "code": 3,
     "tmax": 24.4,
     "tmin": 23.6,
-    "windMax": 11.79,
-    "windDir": 125,
-    "waveMax": 3.34
+    "windMax": 11.38,
+    "windDir": 126,
+    "waveMax": 3.38
    },
    {
     "date": "2026-12-30",
     "code": 51,
-    "tmax": 24.2,
-    "tmin": 23.3,
-    "windMax": 10.56,
-    "windDir": 102,
+    "tmax": 24.3,
+    "tmin": 23,
+    "windMax": 10.51,
+    "windDir": 103,
     "waveMax": 2.48
    },
    {
     "date": "2026-12-31",
     "code": 51,
     "tmax": 24,
-    "tmin": 22.5,
-    "windMax": 9.53,
+    "tmin": 22.4,
+    "windMax": 9.47,
     "windDir": 88,
     "waveMax": 2.12
    },
    {
     "date": "2027-01-01",
     "code": 53,
-    "tmax": 23.8,
-    "tmin": 22.5,
-    "windMax": 9.23,
-    "windDir": 80,
+    "tmax": 23.9,
+    "tmin": 22.6,
+    "windMax": 9.35,
+    "windDir": 81,
     "waveMax": 2.24
    }
   ]
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-29",
+    "text": "Dag 10: etter flere dager med vind og bølger ble havet helt blankt, og laget rodde inn i solnedgangen.",
+    "text_en": "Day 10: after several days of wind and waves the ocean went completely calm, and the team rowed into the sunset.",
+    "text_hi": "दिन 10: कई दिनों की हवा और लहरों के बाद समुद्र पूरी तरह शांत हो गया, और टीम सूर्यास्त की ओर नाव खेती रही।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhi4RgRMGJy/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-29",
     "text": "Nattskift på julaften: Dippo holder vakt mens fullmånen lyser opp veien, og laget spør hvem følgerne helst vil ha ved sin side på nattevakt.",
     "text_en": "Christmas Eve night shift: Dippo is on watch with the full moon lighting the way, and the team asks who followers would want beside them on a night shift.",
     "text_hi": "क्रिसमस की पूर्व संध्या की रात की पाली: पूर्णिमा का चाँद रास्ता दिखा रहा है और Dippo पहरे पर है; टीम पूछती है कि रात की पाली में आप किसे अपने साथ चाहेंगे।",
@@ -499,14 +507,6 @@
     "text_en": "\"Live from the Atlantic\": the crew invites every boat to a concert in the middle of the ocean – tickets are free, but you have to row there and bring your own oar.",
     "text_hi": "\"अटलांटिक से लाइव\": टीम सभी नावों को समुद्र के बीच एक कॉन्सर्ट में बुलाती है – टिकट मुफ़्त हैं, लेकिन वहाँ ख़ुद चप्पू चलाकर पहुँचना होगा और अपना चप्पू साथ लाना होगा।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTNzcuMvuN/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "Julebord på Atlanteren: dresskoden er regnjakke, dansegulvet gynger kraftig, og festen varer helt til Antigua.",
-    "text_en": "A Christmas party on the Atlantic: the dress code is a rain jacket, the dance floor rocks a lot, and the party lasts all the way to Antigua.",
-    "text_hi": "अटलांटिक पर क्रिसमस पार्टी: ड्रेस कोड रेन जैकेट है, डांस फ़्लोर ख़ूब हिलता है, और पार्टी एंटीगुआ तक चलेगी।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTCaKhsSek/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhil2w4sAIA/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhi4RgRMGJy/",
   "date": "2026-12-29",
   "type": "reel",
-  "caption": "Christmas Eve, night shift 🌕",
-  "likes": 22,
+  "caption": "Yes, this is the Atlantic 🌅",
+  "likes": 21,
   "comments": 1,
-  "image": "posts/Dhil2w4sAIA.jpg"
+  "image": "posts/Dhi4RgRMGJy.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
