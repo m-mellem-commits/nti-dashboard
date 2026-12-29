@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:41:40Z",
+ "updated": "2026-12-29T18:41:51Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 32.8°W",
   "lat": 22.7345,
   "lon": -32.8179,
-  "fetched": "2026-12-29T16:41:40Z",
+  "fetched": "2026-12-29T18:41:51Z",
   "current": {
-   "temp": 23.9,
-   "wind": 10.33,
-   "gust": 13.8,
-   "windDir": 123,
+   "temp": 24.2,
+   "wind": 8.79,
+   "gust": 11.7,
+   "windDir": 128,
    "code": 3,
-   "cloud": 100,
-   "wave": 2.76,
-   "swell": 1.86
+   "cloud": 99,
+   "wave": 2.66,
+   "swell": 1.88
   },
   "daily": [
    {
     "date": "2026-12-29",
     "code": 3,
-    "tmax": 24.2,
+    "tmax": 24.4,
     "tmin": 23.6,
-    "windMax": 11.02,
-    "windDir": 123,
+    "windMax": 11.79,
+    "windDir": 125,
     "waveMax": 3.34
    },
    {
     "date": "2026-12-30",
     "code": 51,
     "tmax": 24.2,
-    "tmin": 23.5,
-    "windMax": 10.07,
-    "windDir": 104,
+    "tmin": 23.3,
+    "windMax": 10.56,
+    "windDir": 102,
     "waveMax": 2.48
    },
    {
     "date": "2026-12-31",
     "code": 51,
-    "tmax": 24.2,
-    "tmin": 22.4,
-    "windMax": 9.25,
+    "tmax": 24,
+    "tmin": 22.5,
+    "windMax": 9.53,
     "windDir": 88,
     "waveMax": 2.12
    },
    {
     "date": "2027-01-01",
-    "code": 55,
-    "tmax": 23.9,
-    "tmin": 22.2,
-    "windMax": 10.18,
-    "windDir": 81,
+    "code": 53,
+    "tmax": 23.8,
+    "tmin": 22.5,
+    "windMax": 9.23,
+    "windDir": 80,
     "waveMax": 2.24
    }
   ]
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-29",
+    "text": "Nattskift på julaften: Dippo holder vakt mens fullmånen lyser opp veien, og laget spør hvem følgerne helst vil ha ved sin side på nattevakt.",
+    "text_en": "Christmas Eve night shift: Dippo is on watch with the full moon lighting the way, and the team asks who followers would want beside them on a night shift.",
+    "text_hi": "क्रिसमस की पूर्व संध्या की रात की पाली: पूर्णिमा का चाँद रास्ता दिखा रहा है और Dippo पहरे पर है; टीम पूछती है कि रात की पाली में आप किसे अपने साथ चाहेंगे।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhil2w4sAIA/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-29",
     "text": "Jul uten nærmeste familie: laget forteller at det var tungt, men at det betydde mye å ringe hjem på dag 10, og takker for støtten som holder dem i gang.",
     "text_en": "Christmas without their closest family: the crew says it was hard, but calling home on day 10 meant a lot, and thanks everyone for the support that keeps them going.",
     "text_hi": "अपने सबसे करीबी परिवार के बिना क्रिसमस: टीम बताती है कि यह मुश्किल था, लेकिन दिन 10 पर घर फ़ोन करना बहुत मायने रखता था, और उस समर्थन के लिए धन्यवाद देती है जो उन्हें आगे बढ़ाता है।",
@@ -499,14 +507,6 @@
     "text_en": "A Christmas party on the Atlantic: the dress code is a rain jacket, the dance floor rocks a lot, and the party lasts all the way to Antigua.",
     "text_hi": "अटलांटिक पर क्रिसमस पार्टी: ड्रेस कोड रेन जैकेट है, डांस फ़्लोर ख़ूब हिलता है, और पार्टी एंटीगुआ तक चलेगी।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTCaKhsSek/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Hvordan går fire roere på do midt på Atlanteren? En humoristisk animasjon viser at bøtta blir en del av hverdagen om bord.",
-    "text_en": "How do four rowers go to the toilet in the middle of the Atlantic? A humorous animation shows how the bucket becomes part of daily life on board.",
-    "text_hi": "अटलांटिक के बीच चार रोअर शौचालय कैसे जाते हैं? एक मज़ेदार एनीमेशन दिखाता है कि नाव पर बाल्टी रोज़मर्रा की ज़िंदगी का हिस्सा बन जाती है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhQx50-sKMU/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhiSb-rsXwc/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhil2w4sAIA/",
   "date": "2026-12-29",
   "type": "reel",
-  "caption": "Christmas without our closest family. We all felt it ❤️",
-  "likes": 33,
+  "caption": "Christmas Eve, night shift 🌕",
+  "likes": 22,
   "comments": 1,
-  "image": "posts/DhiSb-rsXwc.jpg"
+  "image": "posts/Dhil2w4sAIA.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
