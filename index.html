@@ -860,6 +860,7 @@
   @media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}.count b{font-size:34px}.wx-days{grid-template-columns:repeat(2,1fr)}}
 .kpi.hastip{cursor:help}.kpi .tipi{opacity:.6;font-size:.9em}.kpi.hastip{position:relative;overflow:visible}.kpi .kpitip{display:none;position:absolute;top:calc(100% + 6px);right:0;width:min(300px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400}.kpi.hastip:hover .kpitip,.kpi.hastip:focus-visible .kpitip,.kpi.tipopen .kpitip{display:block}
 .tipbox{position:relative;cursor:help}.tipbox .tipi{opacity:.6;font-size:.9em}.tipbox .kpitip{display:none;position:absolute;top:calc(100% + 6px);left:0;width:min(320px,86vw);z-index:30;background:#0c2a42;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.8rem;line-height:1.45;color:var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35);text-align:left;font-weight:400;font-style:normal}.tipbox:hover .kpitip,.tipbox:focus-visible .kpitip,.tipbox.tipopen .kpitip{display:block}
+#map .blab{display:none}#map.zoomlab .blab{display:inline}#map .blab text{font-size:11px;font-weight:600;fill:#fff;stroke:#0c2a42;stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -1373,7 +1374,9 @@ async function drawMap(D,M,fleet){
   fleet.filter(f=>f.lat!=null && !f.isTeam).forEach(f=>{const [x,y]=proj([f.lon,f.lat]);
     root.append('circle').attr('cx',x).attr('cy',y).attr('r',4.5).attr('data-r',4.5).attr('fill','var(--orange)').attr('stroke','var(--sea)').attr('stroke-width',2);
     root.append('circle').attr('cx',x).attr('cy',y).attr('r',11).attr('data-r',11).attr('fill','transparent').style('cursor','pointer')
-      .on('mousemove',e=>show(e,[f.name,`${f.cls} · #${f.rank??'–'}`,f.dtf!=null?L.dtfTip(nf(f.dtf)):''])).on('mouseleave',hide);});
+      .on('mousemove',e=>show(e,[f.name,`${f.cls} · #${f.rank??'–'}`,f.dtf!=null?L.dtfTip(nf(f.dtf)):''])).on('mouseleave',hide);
+    const lg=root.append('g').attr('class','pin blab').attr('data-x',x).attr('data-y',y).attr('transform',`translate(${x},${y})`).style('pointer-events','none');
+    lg.append('text').attr('x',8).attr('y',4).text(f.name);});
   // NTI track
   if(M.P && M.P.length){
     root.append('path').datum({type:'LineString',coordinates:M.P.map(p=>[p.lon,p.lat])}).attr('d',path).attr('fill','none').attr('stroke','var(--accent)').attr('stroke-width',2.5).attr('stroke-linecap','round');
@@ -1395,7 +1398,7 @@ async function drawMap(D,M,fleet){
   }
 
   root.selectAll('path,circle').attr('vector-effect','non-scaling-stroke');
-  const apply=t=>{ root.attr('transform',t); root.selectAll('[data-r]').attr('r',function(){return +this.dataset.r/t.k;});
+  const apply=t=>{ root.attr('transform',t); svg.classed('zoomlab', t.k>=4); root.selectAll('[data-r]').attr('r',function(){return +this.dataset.r/t.k;});
     root.selectAll('g.pin').attr('transform',function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/t.k})`;}); };
   const zoom=d3.zoom().scaleExtent([1,60]).translateExtent([[-W,-H],[2*W,2*H]])
     .filter(e=> e.type==='wheel' ? (e.ctrlKey||e.metaKey) : (e.type.startsWith('touch') ? (e.touches&&e.touches.length>1) : !e.button))
@@ -1432,7 +1435,7 @@ function mergeLive(D, Lv){
   if(newer(Lv.updated, D.updated)) D.updated=Lv.updated;
 }
 
-const APP_BUILD = '20261228080941';
+const APP_BUILD = '20261229065603';
 let DATA=null;
 async function load(){
   try{

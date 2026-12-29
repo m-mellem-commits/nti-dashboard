@@ -1,8 +1,11 @@
 name: Oppdater live-data
 
+# GitHub starter planlagte kjøringer svært ujevnt (ofte bare hver 4.–10. time).
+# Derfor blir hver kjøring stående i nesten 6 timer og henter data hvert 15. minutt.
+# En ny kjøring (planlagt eller manuell) avbryter den gamle og begynner med én gang.
 on:
   schedule:
-    - cron: "7,27,47 * * * *"   # hver time
+    - cron: "7 */2 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -10,24 +13,29 @@ permissions:
 
 concurrency:
   group: update-live
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
-      - name: Hent vær og tracker-data
-        run: python3 scripts/update_live.py
-      - name: Lagre endringer
+      - name: Hent vær og tracker-data hvert 15. minutt
         run: |
-          git add -A gallery 2>/dev/null || true
-          if git diff --quiet -- live.json && git diff --cached --quiet && git ls-files --error-unmatch live.json >/dev/null 2>&1; then
-            echo "Ingen endringer"; exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add live.json gallery
-          git commit -m "Oppdater live-data $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
-          exit 1
+          end=$(( $(date +%s) + 345*60 ))
+          while :; do
+            git pull --rebase --autostash -q origin main || true
+            python3 scripts/update_live.py || echo "Henting feilet, prøver igjen neste runde"
+            git add -A gallery live.json 2>/dev/null || true
+            if git diff --cached --quiet; then
+              echo "Ingen endringer"
+            else
+              git commit -q -m "Oppdater live-data $(date -u +%Y-%m-%dT%H:%MZ)"
+              for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q && break; sleep 5; done
+            fi
+            [ $(( $(date +%s) + 15*60 )) -gt $end ] && break
+            sleep 900
+          done
