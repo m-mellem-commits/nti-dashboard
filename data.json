@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:40:50Z",
+ "updated": "2026-12-29T22:41:30Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 33.0°W",
   "lat": 22.7426,
   "lon": -32.9877,
-  "fetched": "2026-12-29T20:40:50Z",
+  "fetched": "2026-12-29T22:41:30Z",
   "current": {
    "temp": 24.4,
-   "wind": 8.4,
-   "gust": 11.3,
-   "windDir": 128,
+   "wind": 9.02,
+   "gust": 11.7,
+   "windDir": 123,
    "code": 3,
    "cloud": 99,
-   "wave": 2.6,
+   "wave": 2.54,
    "swell": 1.78
   },
   "daily": [
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-29",
-    "text": "Dag 14: Atlantx leder med 1 600 nautiske mil igjen, The Seabirds var raskest siste døgn (85 nm) og klatret mest, og feltet har til sammen rodd 35 821 nautiske mil.",
-    "text_en": "Day 14: Atlantx leads with 1,600 nautical miles to go, The Seabirds were fastest over the last 24 hours (85 nm) and the biggest climbers, and the fleet has rowed 35,821 nautical miles between them.",
-    "text_hi": "दिन 14: Atlantx 1,600 नॉटिकल मील शेष के साथ आगे है, The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (85 nm) और सबसे ज़्यादा स्थान सुधारे, और पूरा बेड़ा मिलकर 35,821 नॉटिकल मील चप्पू चला चुका है।",
+    "text": "Dag 14: Atlantx leder med 1 589 nautiske mil igjen, The Seabirds var raskest siste døgn (84 nm) og klatret mest, og feltet har til sammen rodd 36 278 nautiske mil.",
+    "text_en": "Day 14: Atlantx leads with 1,589 nautical miles to go, The Seabirds were fastest over the last 24 hours (84 nm) and the biggest climbers, and the fleet has rowed 36,278 nautical miles between them.",
+    "text_hi": "दिन 14: Atlantx 1,589 नॉटिकल मील शेष के साथ आगे है, The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (84 nm) और सबसे ज़्यादा स्थान सुधारे, और पूरा बेड़ा मिलकर 36,278 नॉटिकल मील चप्पू चला चुका है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,8 +603,8 @@
   "date": "2026-12-29",
   "type": "reel",
   "caption": "Yes, this is the Atlantic 🌅",
-  "likes": 21,
-  "comments": 1,
+  "likes": 126,
+  "comments": 2,
   "image": "posts/Dhi4RgRMGJy.jpg"
  },
  "notes_en": [
