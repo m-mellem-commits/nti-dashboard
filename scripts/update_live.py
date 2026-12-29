@@ -286,6 +286,52 @@ def gallery(live):
     return live
 
 
+GRID_LATS = [10 + 3 * i for i in range(9)]    # 10..34 °N
+GRID_LONS = [-66 + 3 * i for i in range(19)]  # 66..12 °V
+
+
+def grid(live):
+    """Vind- og bølgerutenett for kartet (Open-Meteo). Hentes hver 3. time for å spare kall."""
+    g = live.get("grid") or {}
+    now = datetime.datetime.now(datetime.timezone.utc)
+    try:
+        age = (now - datetime.datetime.fromisoformat(g["fetched"].replace("Z", "+00:00"))).total_seconds()
+        if age < 3 * 3600 - 600 and g.get("ws"):
+            return live
+    except Exception:
+        pass
+    pts = [(la, lo) for la in GRID_LATS for lo in GRID_LONS]
+    la_s = ",".join(str(a) for a, _ in pts)
+    lo_s = ",".join(str(b) for _, b in pts)
+
+    def col(res, key, nd):
+        if isinstance(res, dict):
+            res = [res]
+        out = []
+        for x in res:
+            v = (x.get("current") or {}).get(key)
+            out.append(None if v is None else (round(v, nd) if nd else int(round(v))))
+        return out, (res[0].get("current") or {}).get("time")
+
+    w = get_json("https://api.open-meteo.com/v1/forecast?latitude=" + la_s + "&longitude=" + lo_s +
+                 "&current=wind_speed_10m,wind_direction_10m&wind_speed_unit=ms&timezone=UTC", timeout=90)
+    ws, t = col(w, "wind_speed_10m", 1)
+    wd, _ = col(w, "wind_direction_10m", 0)
+    out = {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "time": (t + ":00Z") if t else None,
+           "lats": GRID_LATS, "lons": GRID_LONS, "ws": ws, "wd": wd, "wh": None, "whd": None}
+    try:
+        m = get_json("https://marine-api.open-meteo.com/v1/marine?latitude=" + la_s + "&longitude=" + lo_s +
+                     "&current=wave_height,wave_direction&timezone=UTC", timeout=90)
+        out["wh"], _ = col(m, "wave_height", 1)
+        out["whd"], _ = col(m, "wave_direction", 0)
+    except Exception as e:
+        print("marine grid failed:", e, file=sys.stderr)
+        if g.get("wh"):
+            out["wh"], out["whd"] = g["wh"], g.get("whd")
+    live["grid"] = out
+    return live
+
+
 def main():
     data = json.load(open(DATA, encoding="utf-8"))
     live = json.load(open(LIVE, encoding="utf-8")) if os.path.exists(LIVE) else {}
@@ -293,6 +339,10 @@ def main():
 
     live = tracker(live, data)
     live = gallery(live)
+    try:
+        live = grid(live)
+    except Exception as e:
+        print("grid failed:", e, file=sys.stderr)
 
     pos = (live.get("positions") or data.get("positions") or [])
     if pos:
