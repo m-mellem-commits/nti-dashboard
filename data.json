@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:42:26Z",
+ "updated": "2026-12-30T22:41:26Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,60 +290,60 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,6°N 34,0°V",
-  "location_en": "Mid-Atlantic, 22.6°N 34.0°W",
-  "location_hi": "अटलांटिक के बीच, 22.6°N 34.0°W",
-  "lat": 22.6257,
-  "lon": -33.9956,
-  "fetched": "2026-12-30T20:42:26Z",
+  "lat": 22.578,
+  "lon": -34.234,
+  "fetched": "2026-12-30T22:29:58Z",
   "current": {
-   "temp": 23.9,
-   "wind": 9.56,
-   "gust": 12.5,
-   "windDir": 93,
-   "code": 51,
-   "cloud": 88,
-   "wave": 2.3,
-   "swell": 1.84
+   "temp": 24,
+   "wind": 9.85,
+   "gust": 12.7,
+   "windDir": 91,
+   "code": 1,
+   "cloud": 24,
+   "wave": 2.26,
+   "swell": 1.82
   },
   "daily": [
    {
     "date": "2026-12-30",
     "code": 51,
     "tmax": 24.5,
-    "tmin": 23.7,
-    "windMax": 10.3,
-    "windDir": 107,
-    "waveMax": 2.54
+    "tmin": 23.6,
+    "windMax": 10.03,
+    "windDir": 109,
+    "waveMax": 2.56
    },
    {
     "date": "2026-12-31",
     "code": 51,
     "tmax": 24.1,
-    "tmin": 22.4,
-    "windMax": 9.6,
+    "tmin": 22.5,
+    "windMax": 9.69,
     "windDir": 90,
     "waveMax": 2.24
    },
    {
     "date": "2027-01-01",
     "code": 51,
-    "tmax": 24.0,
-    "tmin": 22.0,
-    "windMax": 8.85,
-    "windDir": 84,
-    "waveMax": 2.28
+    "tmax": 24,
+    "tmin": 22.3,
+    "windMax": 8.88,
+    "windDir": 83,
+    "waveMax": 2.26
    },
    {
     "date": "2027-01-02",
-    "code": 53,
+    "code": 55,
     "tmax": 24.3,
     "tmin": 22.2,
-    "windMax": 9.64,
-    "windDir": 83,
+    "windMax": 9.38,
+    "windDir": 82,
     "waveMax": 2.3
    }
-  ]
+  ],
+  "location": "Midt i Atlanterhavet, 22,6°N 34,2°V",
+  "location_en": "Mid-Atlantic, 22.6°N 34.2°W",
+  "location_hi": "अटलांटिक के बीच, 22.6°N 34.2°W"
  },
  "news": {
   "organizer": [
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-30",
+    "text": "Dag 12: etter tre timers roing røk laderen, trolig fordi fuktighet kom inn i USB-porten – heldigvis hadde laget med reservedeler.",
+    "text_en": "Day 12: after three hours of rowing the charger broke, probably because moisture got into the USB port – luckily the team packed spares.",
+    "text_hi": "दिन 12: तीन घंटे की रोइंग के बाद चार्जर खराब हो गया, शायद USB पोर्ट में नमी जाने से – सौभाग्य से टीम अपने साथ अतिरिक्त चार्जर लाई थी।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhll5kpsTm-/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-30",
     "text": "Dag 12: etter en vill natt med tøft vær har laget klatret til sjetteplass, og de takker for all støtten hjemmefra.",
     "text_en": "Day 12: after a wild night of rough weather the crew has climbed to sixth place, and they thank everyone for the support from home.",
     "text_hi": "दिन 12: खराब मौसम वाली एक तूफ़ानी रात के बाद टीम छठे स्थान पर पहुँच गई है, और घर से मिल रहे समर्थन के लिए सबका धन्यवाद करती है।",
@@ -499,14 +507,6 @@
     "text_en": "The team introduces the crew – Rakesh, Oddbjørn, Dippo and Kim – and reports that after 11 days they have rowed about 1,250 km, sit 11th of 40 boats and are just one nautical mile behind 10th place.",
     "text_hi": "टीम अपने दल – राकेश, ओडब्यॉर्न, डिप्पो और किम – का परिचय देती है और बताती है कि 11 दिनों में उन्होंने लगभग 1,250 किमी नाव चलाई है, वे 40 नावों में 11वें स्थान पर हैं और 10वें स्थान से सिर्फ एक समुद्री मील पीछे हैं।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhacIFwJExj/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-25",
-    "text": "«Land i sikte?» Oddbjørn har utkikksvakt sammen med en ny papegøye-mannskapsmann, men ser bare hav i alle retninger – neste stopp er Antigua, og følgerne bes foreslå navn på papegøyen.",
-    "text_en": "\"Land ahoy?\" Oddbjørn is on lookout with a new parrot crew member but sees only ocean in every direction – next stop Antigua, and followers are asked to suggest a name for the parrot.",
-    "text_hi": "\"ज़मीन दिखी?\" Oddbjørn एक नए तोता साथी के साथ निगरानी पर हैं, लेकिन हर तरफ़ सिर्फ़ समुद्र दिखता है – अगला पड़ाव एंटीगुआ है, और फ़ॉलोअर्स से तोते का नाम सुझाने को कहा गया है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhYgNfCMNU9/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhlZB7AsPh7/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhll5kpsTm-/",
   "date": "2026-12-30",
   "type": "reel",
-  "caption": "All the support from home means a lot to us ❤️",
-  "likes": 32,
+  "caption": "Three hours of rowing. Then the charger breaks 🔌💥",
+  "likes": 51,
   "comments": 4,
-  "image": "posts/DhlZB7AsPh7.jpg"
+  "image": "posts/Dhll5kpsTm-.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
