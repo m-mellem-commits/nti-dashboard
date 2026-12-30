@@ -2,16 +2,16 @@
  "weather": {
   "lat": 22.626,
   "lon": -33.996,
-  "fetched": "2026-12-30T16:36:05Z",
+  "fetched": "2026-12-30T16:51:10Z",
   "current": {
    "temp": 24.0,
-   "wind": 8.72,
-   "gust": 11.6,
+   "wind": 8.8,
+   "gust": 11.5,
    "windDir": 104,
    "code": 2,
-   "cloud": 69,
-   "wave": 2.42,
-   "swell": 1.84
+   "cloud": 71,
+   "wave": 2.4,
+   "swell": 1.88
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 22.6°N 34.0°W",
   "location_hi": "अटलांटिक के बीच, 22.6°N 34.0°W"
  },
- "updated": "2026-12-30T16:36:05Z",
+ "updated": "2026-12-30T16:51:10Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -593,7 +593,7 @@
   "dtf_nm": 1600.6,
   "km24": 121.3,
   "rank": 7,
-  "fetched": "2026-12-30T16:36:03Z"
+  "fetched": "2026-12-30T16:51:08Z"
  },
  "positions": [
   {
