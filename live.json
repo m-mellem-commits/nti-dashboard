@@ -2,16 +2,16 @@
  "weather": {
   "lat": 22.626,
   "lon": -33.996,
-  "fetched": "2026-12-30T17:21:20Z",
+  "fetched": "2026-12-30T17:36:25Z",
   "current": {
-   "temp": 24.0,
-   "wind": 8.85,
+   "temp": 23.9,
+   "wind": 8.86,
    "gust": 11.5,
-   "windDir": 102,
+   "windDir": 101,
    "code": 2,
-   "cloud": 70,
-   "wave": 2.38,
-   "swell": 1.96
+   "cloud": 67,
+   "wave": 2.36,
+   "swell": 2.0
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 22.6°N 34.0°W",
   "location_hi": "अटलांटिक के बीच, 22.6°N 34.0°W"
  },
- "updated": "2026-12-30T17:21:20Z",
+ "updated": "2026-12-30T17:36:25Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -322,11 +322,11 @@
    "name": "C'OAR'nish Maid",
    "cls": "Solo",
    "ybId": 4,
-   "dtf_nm": 1922.9,
-   "km24": 121.2,
+   "dtf_nm": 1908.1,
+   "km24": 108.8,
    "rankYB": 40,
-   "lat": 23.6679,
-   "lon": -28.2437
+   "lat": 23.5615,
+   "lon": -28.5033
   },
   {
    "name": "Firefly",
@@ -593,7 +593,7 @@
   "dtf_nm": 1600.6,
   "km24": 121.3,
   "rank": 7,
-  "fetched": "2026-12-30T17:21:19Z"
+  "fetched": "2026-12-30T17:36:23Z"
  },
  "positions": [
   {
