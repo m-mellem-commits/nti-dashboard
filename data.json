@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:40:59Z",
+ "updated": "2026-12-30T16:40:47Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,30 +290,30 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,6°N 33,8°V",
-  "location_en": "Mid-Atlantic, 22.6°N 33.8°W",
-  "location_hi": "अटलांटिक के बीच, 22.6°N 33.8°W",
-  "lat": 22.6368,
-  "lon": -33.8062,
-  "fetched": "2026-12-30T14:40:59Z",
+  "location": "Midt i Atlanterhavet, 22,6°N 34,0°V",
+  "location_en": "Mid-Atlantic, 22.6°N 34.0°W",
+  "location_hi": "अटलांटिक के बीच, 22.6°N 34.0°W",
+  "lat": 22.6257,
+  "lon": -33.9956,
+  "fetched": "2026-12-30T16:40:47Z",
   "current": {
-   "temp": 24.1,
-   "wind": 9.17,
-   "gust": 12.3,
-   "windDir": 108,
+   "temp": 24.0,
+   "wind": 8.72,
+   "gust": 11.6,
+   "windDir": 104,
    "code": 2,
-   "cloud": 66,
-   "wave": 2.5,
-   "swell": 1.48
+   "cloud": 69,
+   "wave": 2.42,
+   "swell": 1.84
   },
   "daily": [
    {
     "date": "2026-12-30",
     "code": 3,
-    "tmax": 24.3,
-    "tmin": 23.6,
-    "windMax": 10.25,
-    "windDir": 107,
+    "tmax": 24.4,
+    "tmin": 23.7,
+    "windMax": 10.07,
+    "windDir": 108,
     "waveMax": 2.54
    },
    {
@@ -321,27 +321,27 @@
     "code": 51,
     "tmax": 24.2,
     "tmin": 22.6,
-    "windMax": 9.39,
+    "windMax": 9.7,
     "windDir": 90,
     "waveMax": 2.24
    },
    {
     "date": "2027-01-01",
     "code": 53,
-    "tmax": 24.2,
-    "tmin": 22.1,
-    "windMax": 10.12,
-    "windDir": 84,
+    "tmax": 24.0,
+    "tmin": 21.4,
+    "windMax": 9.88,
+    "windDir": 82,
     "waveMax": 2.28
    },
    {
     "date": "2027-01-02",
-    "code": 55,
+    "code": 53,
     "tmax": 24.0,
-    "tmin": 22.2,
-    "windMax": 9.28,
+    "tmin": 22.4,
+    "windMax": 9.02,
     "windDir": 86,
-    "waveMax": 2.32
+    "waveMax": 2.3
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-30",
-    "text": "Dag 15: Atlantx leder med 1 539 nautiske mil igjen, The Seabirds var raskest siste døgn (80 nm), og gROW klatret tre plasser; feltet har til sammen rodd 38 146 nm.",
-    "text_en": "Day 15: Atlantx leads with 1,539 nautical miles to go, The Seabirds were fastest over the last 24 hours (80 nm), and gROW climbed three places; the fleet has rowed 38,146 nm in total.",
-    "text_hi": "दिन 15: Atlantx 1,539 नॉटिकल मील शेष के साथ आगे है, The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (80 nm), और gROW तीन स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 38,146 nm की दूरी तय की है।",
+    "text": "Dag 15: Atlantx leder med 1 526 nautiske mil igjen, Coastal Commanders var raskest siste døgn (78 nm), og gROW klatret tre plasser; feltet har til sammen rodd 38 617 nm.",
+    "text_en": "Day 15: Atlantx leads with 1,526 nautical miles to go, Coastal Commanders were fastest over the last 24 hours (78 nm), and gROW climbed three places; the fleet has rowed 38,617 nm in total.",
+    "text_hi": "दिन 15: Atlantx 1,526 नॉटिकल मील शेष के साथ आगे है, Coastal Commanders पिछले 24 घंटों में सबसे तेज़ रही (78 nm), और gROW तीन स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 38,617 nm की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2026-12-30",
   "type": "reel",
   "caption": "Ten days at sea. It was time for a wash 🧼",
-  "likes": 78,
+  "likes": 82,
   "comments": 0,
   "image": "posts/DhkHd-YMZeR.jpg"
  },
