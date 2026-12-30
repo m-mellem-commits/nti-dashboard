@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:41:11Z",
+ "updated": "2026-12-30T20:42:26Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.6°N 34.0°W",
   "lat": 22.6257,
   "lon": -33.9956,
-  "fetched": "2026-12-30T18:41:11Z",
+  "fetched": "2026-12-30T20:42:26Z",
   "current": {
-   "temp": 24.3,
-   "wind": 9.16,
-   "gust": 12.2,
+   "temp": 23.9,
+   "wind": 9.56,
+   "gust": 12.5,
    "windDir": 93,
    "code": 51,
-   "cloud": 84,
-   "wave": 2.34,
-   "swell": 2.02
+   "cloud": 88,
+   "wave": 2.3,
+   "swell": 1.84
   },
   "daily": [
    {
@@ -328,8 +328,8 @@
    {
     "date": "2027-01-01",
     "code": 51,
-    "tmax": 24,
-    "tmin": 22,
+    "tmax": 24.0,
+    "tmin": 22.0,
     "windMax": 8.85,
     "windDir": 84,
     "waveMax": 2.28
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-30",
-    "text": "Dag 15: Atlantx leder med 1 526 nautiske mil igjen, Coastal Commanders var raskest siste døgn (78 nm), og gROW klatret tre plasser; feltet har til sammen rodd 38 617 nm.",
-    "text_en": "Day 15: Atlantx leads with 1,526 nautical miles to go, Coastal Commanders were fastest over the last 24 hours (78 nm), and gROW climbed three places; the fleet has rowed 38,617 nm in total.",
-    "text_hi": "दिन 15: Atlantx 1,526 नॉटिकल मील शेष के साथ आगे है, Coastal Commanders पिछले 24 घंटों में सबसे तेज़ रही (78 nm), और gROW तीन स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 38,617 nm की दूरी तय की है।",
+    "text": "Dag 15: Atlantx leder med 1 512 nautiske mil igjen, The Daisy Voyage var raskest siste døgn (80 nm), og gROW klatret to plasser; feltet har til sammen rodd 39 118 nm.",
+    "text_en": "Day 15: Atlantx leads with 1,512 nautical miles to go, The Daisy Voyage was fastest over the last 24 hours (80 nm), and gROW climbed two places; the fleet has rowed 39,118 nm in total.",
+    "text_hi": "दिन 15: Atlantx 1,512 नॉटिकल मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में सबसे तेज़ रही (80 nm), और gROW दो स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 39,118 nm की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2026-12-30",
+    "text": "Dag 12: etter en vill natt med tøft vær har laget klatret til sjetteplass, og de takker for all støtten hjemmefra.",
+    "text_en": "Day 12: after a wild night of rough weather the crew has climbed to sixth place, and they thank everyone for the support from home.",
+    "text_hi": "दिन 12: खराब मौसम वाली एक तूफ़ानी रात के बाद टीम छठे स्थान पर पहुँच गई है, और घर से मिल रहे समर्थन के लिए सबका धन्यवाद करती है।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhlZB7AsPh7/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-30",
     "text": "Dag 11: etter ti dager på havet ga blikkstille vær laget sjansen til å hoppe i sjøen, rengjøre bunnen av båten og vaske seg selv.",
     "text_en": "Day 11: after ten days at sea, a flat calm gave the crew the chance to jump in, clean the hull and wash themselves too.",
     "text_hi": "दिन 11: समुद्र में दस दिन बाद शांत पानी ने टीम को समुद्र में कूदने, नाव के नीचे की सफ़ाई करने और खुद नहाने का मौका दिया।",
@@ -499,14 +507,6 @@
     "text_en": "\"Land ahoy?\" Oddbjørn is on lookout with a new parrot crew member but sees only ocean in every direction – next stop Antigua, and followers are asked to suggest a name for the parrot.",
     "text_hi": "\"ज़मीन दिखी?\" Oddbjørn एक नए तोता साथी के साथ निगरानी पर हैं, लेकिन हर तरफ़ सिर्फ़ समुद्र दिखता है – अगला पड़ाव एंटीगुआ है, और फ़ॉलोअर्स से तोते का नाम सुझाने को कहा गया है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhYgNfCMNU9/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-25",
-    "text": "Fire nisser midt på Atlanteren: laget ønsker god jul, sender tanker hjem til familie og venner og takker for all støtte.",
-    "text_en": "Four Santas in the middle of the Atlantic: the crew wishes everyone a merry Christmas, sends their thoughts home to family and friends and thanks everyone for their support.",
-    "text_hi": "अटलांटिक के बीच चार सांता: टीम सभी को क्रिसमस की शुभकामनाएँ देती है, घर पर परिवार और दोस्तों को याद करती है और सभी के समर्थन के लिए धन्यवाद कहती है।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhX0gT2ssSs/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhkHd-YMZeR/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhlZB7AsPh7/",
   "date": "2026-12-30",
   "type": "reel",
-  "caption": "Ten days at sea. It was time for a wash 🧼",
-  "likes": 88,
-  "comments": 0,
-  "image": "posts/DhkHd-YMZeR.jpg"
+  "caption": "All the support from home means a lot to us ❤️",
+  "likes": 32,
+  "comments": 4,
+  "image": "posts/DhlZB7AsPh7.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
