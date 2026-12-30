@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:04:33Z",
+ "updated": "2026-12-30T12:41:56Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,52 +295,52 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 33.6°W",
   "lat": 22.6586,
   "lon": -33.6052,
-  "fetched": "2026-12-30T11:04:33Z",
+  "fetched": "2026-12-30T12:41:56Z",
   "current": {
    "temp": 23.9,
-   "wind": 11.38,
-   "gust": 15.0,
-   "windDir": 108,
+   "wind": 9.92,
+   "gust": 13.2,
+   "windDir": 109,
    "code": 3,
-   "cloud": 100,
-   "wave": 2.3,
-   "swell": 1.24
+   "cloud": 91,
+   "wave": 2.52,
+   "swell": 1.04
   },
   "daily": [
    {
     "date": "2026-12-30",
     "code": 95,
-    "tmax": 24.4,
-    "tmin": 23.6,
-    "windMax": 11.73,
-    "windDir": 108,
-    "waveMax": 2.48
+    "tmax": 24.3,
+    "tmin": 23.7,
+    "windMax": 10.29,
+    "windDir": 106,
+    "waveMax": 2.52
    },
    {
     "date": "2026-12-31",
-    "code": 53,
-    "tmax": 23.9,
-    "tmin": 22.8,
-    "windMax": 9.86,
-    "windDir": 92,
-    "waveMax": 2.2
+    "code": 51,
+    "tmax": 24.2,
+    "tmin": 22.5,
+    "windMax": 9.39,
+    "windDir": 88,
+    "waveMax": 2.24
    },
    {
     "date": "2027-01-01",
     "code": 53,
     "tmax": 24.1,
-    "tmin": 22.0,
-    "windMax": 9.29,
-    "windDir": 83,
-    "waveMax": 2.24
+    "tmin": 21.6,
+    "windMax": 9.8,
+    "windDir": 82,
+    "waveMax": 2.28
    },
    {
     "date": "2027-01-02",
     "code": 53,
     "tmax": 23.9,
-    "tmin": 22.7,
-    "windMax": 9.42,
-    "windDir": 87,
+    "tmin": 22.3,
+    "windMax": 9.45,
+    "windDir": 86,
     "waveMax": 2.34
    }
   ]
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-30",
-    "text": "Dag 15: Atlantx leder med 1 550 nautiske mil igjen, mens The Seabirds var raskest siste døgn (84 nm) og klatret fire plasser; feltet har til sammen rodd 37 646 nm.",
-    "text_en": "Day 15: Atlantx leads with 1,550 nautical miles to go, while The Seabirds were fastest over the last 24 hours (84 nm) and climbed four places; the fleet has rowed 37,646 nm in total.",
-    "text_hi": "दिन 15: Atlantx 1,550 नॉटिकल मील शेष के साथ आगे है, जबकि The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (84 nm) और चार स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 37,646 nm की दूरी तय की है।",
+    "text": "Dag 15: Atlantx leder med 1 539 nautiske mil igjen, The Seabirds var raskest siste døgn (80 nm), og gROW klatret tre plasser; feltet har til sammen rodd 38 146 nm.",
+    "text_en": "Day 15: Atlantx leads with 1,539 nautical miles to go, The Seabirds were fastest over the last 24 hours (80 nm), and gROW climbed three places; the fleet has rowed 38,146 nm in total.",
+    "text_hi": "दिन 15: Atlantx 1,539 नॉटिकल मील शेष के साथ आगे है, The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (80 nm), और gROW तीन स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 38,146 nm की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -512,6 +512,14 @@
   ],
   "sponsor": [
    {
+    "date": "2026-12-30",
+    "text": "Delphi deler et morgenbilde fra «Delphi-båten» med kaffe og soloppgang, og Oddbjørn forteller om å være til stede og ta én oppgave av gangen.",
+    "text_en": "Delphi shares a morning scene from the 'Delphi boat' with coffee at sunrise, and Oddbjørn talks about staying present and taking one task at a time.",
+    "text_hi": "Delphi 'Delphi नाव' से सूर्योदय के समय कॉफ़ी का एक सुबह का दृश्य साझा करता है, और Oddbjørn वर्तमान में रहने और एक समय में एक काम करने की बात करते हैं।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhkjI9cgAO_/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
     "date": "2026-12-28",
     "text": "Delphi forteller om lagets teamkontrakt RAUS – respekt, ansvar, utholdenhet og støtte – og sammenligner den med sin egen kultur for «krevende raushet».",
     "text_en": "Delphi describes the crew's team contract RAUS – respect, responsibility, endurance and support – and compares it with its own culture of 'demanding generosity'.",
@@ -582,14 +590,6 @@
     "text_hi": "Delphi अटलांटिक के मौसम की तुलना शेयर बाज़ार के उतार-चढ़ाव से करता है और टीम को उदाहरण बनाकर सोच-समझकर जोखिम लेने पर Finansavisen के एक लेख की ओर इशारा करता है।",
     "url": "https://www.instagram.com/delphi_fondene/p/DhQYQw0NMvt/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Delphi viser Rakesh som «trimmer porteføljen» om bord – mindre vekt gir raskere båt på den 4800 km lange turen, og Delphi kaller det å vekte seg ned.",
-    "text_en": "Delphi shows Rakesh 'trimming the portfolio' on board – less weight means a faster boat over the 4,800 km crossing, which Delphi calls reducing its weighting.",
-    "text_hi": "Delphi दिखाता है कि Rakesh नाव पर 'पोर्टफोलियो ट्रिम' कर रहे हैं – 4800 किमी की यात्रा में कम वज़न का मतलब तेज़ नाव है, और Delphi इसे वज़न घटाना कहता है।",
-    "url": "https://www.instagram.com/delphi_fondene/reel/DhNEU2rNCEM/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -603,7 +603,7 @@
   "date": "2026-12-30",
   "type": "reel",
   "caption": "Ten days at sea. It was time for a wash 🧼",
-  "likes": 59,
+  "likes": 70,
   "comments": 0,
   "image": "posts/DhkHd-YMZeR.jpg"
  },
