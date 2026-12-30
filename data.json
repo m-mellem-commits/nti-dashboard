@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:42:06Z",
+ "updated": "2026-12-30T11:04:33Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 22.7°N 33.6°W",
   "lat": 22.6586,
   "lon": -33.6052,
-  "fetched": "2026-12-30T08:42:06Z",
+  "fetched": "2026-12-30T11:04:33Z",
   "current": {
-   "temp": 23.8,
-   "wind": 10.96,
-   "gust": 14.2,
+   "temp": 23.9,
+   "wind": 11.38,
+   "gust": 15.0,
    "windDir": 108,
-   "code": 2,
-   "cloud": 78,
-   "wave": 2.28,
-   "swell": 1.2
+   "code": 3,
+   "cloud": 100,
+   "wave": 2.3,
+   "swell": 1.24
   },
   "daily": [
    {
@@ -603,7 +603,7 @@
   "date": "2026-12-30",
   "type": "reel",
   "caption": "Ten days at sea. It was time for a wash 🧼",
-  "likes": 22,
+  "likes": 59,
   "comments": 0,
   "image": "posts/DhkHd-YMZeR.jpg"
  },
