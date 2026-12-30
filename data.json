@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:41:32Z",
+ "updated": "2026-12-30T08:42:06Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,56 +290,56 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,7°N 33,4°V",
-  "location_en": "Mid-Atlantic, 22.7°N 33.4°W",
-  "location_hi": "अटलांटिक के बीच, 22.7°N 33.4°W",
-  "lat": 22.6766,
-  "lon": -33.3975,
-  "fetched": "2026-12-30T06:41:32Z",
+  "location": "Midt i Atlanterhavet, 22,7°N 33,6°V",
+  "location_en": "Mid-Atlantic, 22.7°N 33.6°W",
+  "location_hi": "अटलांटिक के बीच, 22.7°N 33.6°W",
+  "lat": 22.6586,
+  "lon": -33.6052,
+  "fetched": "2026-12-30T08:42:06Z",
   "current": {
-   "temp": 23.6,
-   "wind": 9.65,
-   "gust": 12.8,
-   "windDir": 114,
-   "code": 53,
-   "cloud": 100,
-   "wave": 2.26,
-   "swell": 1.58
+   "temp": 23.8,
+   "wind": 10.96,
+   "gust": 14.2,
+   "windDir": 108,
+   "code": 2,
+   "cloud": 78,
+   "wave": 2.28,
+   "swell": 1.2
   },
   "daily": [
    {
     "date": "2026-12-30",
     "code": 95,
     "tmax": 24.4,
-    "tmin": 23.5,
-    "windMax": 11.8,
-    "windDir": 107,
-    "waveMax": 2.46
+    "tmin": 23.6,
+    "windMax": 11.73,
+    "windDir": 108,
+    "waveMax": 2.48
    },
    {
     "date": "2026-12-31",
-    "code": 51,
-    "tmax": 24,
-    "tmin": 22.7,
-    "windMax": 9.65,
+    "code": 53,
+    "tmax": 23.9,
+    "tmin": 22.8,
+    "windMax": 9.86,
     "windDir": 92,
-    "waveMax": 2.22
+    "waveMax": 2.2
    },
    {
     "date": "2027-01-01",
     "code": 53,
     "tmax": 24.1,
-    "tmin": 22.2,
-    "windMax": 9.02,
+    "tmin": 22.0,
+    "windMax": 9.29,
     "windDir": 83,
     "waveMax": 2.24
    },
    {
     "date": "2027-01-02",
     "code": 53,
-    "tmax": 24,
-    "tmin": 22.8,
-    "windMax": 9.36,
+    "tmax": 23.9,
+    "tmin": 22.7,
+    "windMax": 9.42,
     "windDir": 87,
     "waveMax": 2.34
    }
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2026-12-30",
-    "text": "Dag 14: Atlantx leder med 1 562 nautiske mil igjen, The Seabirds var raskest siste døgn (85 nm) og klatret mest, og feltet har til sammen rodd 37 185 nautiske mil.",
-    "text_en": "Day 14: Atlantx leads with 1,562 nautical miles to go, The Seabirds were fastest over the last 24 hours (85 nm) and the biggest climbers, and the fleet has rowed 37,185 nautical miles between them.",
-    "text_hi": "दिन 14: Atlantx 1,562 नॉटिकल मील शेष के साथ आगे है, The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (85 nm) और सबसे ज़्यादा स्थान सुधारे, और पूरा बेड़ा मिलकर 37,185 नॉटिकल मील चप्पू चला चुका है।",
+    "text": "Dag 15: Atlantx leder med 1 550 nautiske mil igjen, mens The Seabirds var raskest siste døgn (84 nm) og klatret fire plasser; feltet har til sammen rodd 37 646 nm.",
+    "text_en": "Day 15: Atlantx leads with 1,550 nautical miles to go, while The Seabirds were fastest over the last 24 hours (84 nm) and climbed four places; the fleet has rowed 37,646 nm in total.",
+    "text_hi": "दिन 15: Atlantx 1,550 नॉटिकल मील शेष के साथ आगे है, जबकि The Seabirds पिछले 24 घंटों में सबसे तेज़ रही (84 nm) और चार स्थान ऊपर चढ़ी; पूरे बेड़े ने कुल 37,646 nm की दूरी तय की है।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2026-12-30",
+    "text": "Dag 11: etter ti dager på havet ga blikkstille vær laget sjansen til å hoppe i sjøen, rengjøre bunnen av båten og vaske seg selv.",
+    "text_en": "Day 11: after ten days at sea, a flat calm gave the crew the chance to jump in, clean the hull and wash themselves too.",
+    "text_hi": "दिन 11: समुद्र में दस दिन बाद शांत पानी ने टीम को समुद्र में कूदने, नाव के नीचे की सफ़ाई करने और खुद नहाने का मौका दिया।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhkHd-YMZeR/",
+    "source": "Instagram"
+   },
+   {
     "date": "2026-12-29",
     "text": "Dag 10: etter flere dager med vind og bølger ble havet helt blankt, og laget rodde inn i solnedgangen.",
     "text_en": "Day 10: after several days of wind and waves the ocean went completely calm, and the team rowed into the sunset.",
@@ -499,14 +507,6 @@
     "text_en": "Four Santas in the middle of the Atlantic: the crew wishes everyone a merry Christmas, sends their thoughts home to family and friends and thanks everyone for their support.",
     "text_hi": "अटलांटिक के बीच चार सांता: टीम सभी को क्रिसमस की शुभकामनाएँ देती है, घर पर परिवार और दोस्तों को याद करती है और सभी के समर्थन के लिए धन्यवाद कहती है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhX0gT2ssSs/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "«Live fra Atlanteren»: laget inviterer alle båtene til konsert midt på havet – gratis billetter, men man må ro dit selv og ta med egen åre.",
-    "text_en": "\"Live from the Atlantic\": the crew invites every boat to a concert in the middle of the ocean – tickets are free, but you have to row there and bring your own oar.",
-    "text_hi": "\"अटलांटिक से लाइव\": टीम सभी नावों को समुद्र के बीच एक कॉन्सर्ट में बुलाती है – टिकट मुफ़्त हैं, लेकिन वहाँ ख़ुद चप्पू चलाकर पहुँचना होगा और अपना चप्पू साथ लाना होगा।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhTNzcuMvuN/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhi4RgRMGJy/",
-  "date": "2026-12-29",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhkHd-YMZeR/",
+  "date": "2026-12-30",
   "type": "reel",
-  "caption": "Yes, this is the Atlantic 🌅",
-  "likes": 278,
-  "comments": 3,
-  "image": "posts/Dhi4RgRMGJy.jpg"
+  "caption": "Ten days at sea. It was time for a wash 🧼",
+  "likes": 22,
+  "comments": 0,
+  "image": "posts/DhkHd-YMZeR.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
