@@ -2,27 +2,18 @@
  "weather": {
   "lat": 22.578,
   "lon": -34.234,
-  "fetched": "2026-12-30T23:45:20Z",
+  "fetched": "2026-12-31T00:00:24Z",
   "current": {
    "temp": 24.1,
-   "wind": 9.72,
-   "gust": 12.8,
-   "windDir": 99,
+   "wind": 9.69,
+   "gust": 12.7,
+   "windDir": 100,
    "code": 1,
-   "cloud": 21,
+   "cloud": 23,
    "wave": 2.24,
    "swell": 1.84
   },
   "daily": [
-   {
-    "date": "2026-12-30",
-    "code": 51,
-    "tmax": 24.5,
-    "tmin": 23.6,
-    "windMax": 10.03,
-    "windDir": 109,
-    "waveMax": 2.56
-   },
    {
     "date": "2026-12-31",
     "code": 51,
@@ -49,13 +40,22 @@
     "windMax": 9.38,
     "windDir": 82,
     "waveMax": 2.3
+   },
+   {
+    "date": "2027-01-03",
+    "code": 53,
+    "tmax": 24.1,
+    "tmin": 22.0,
+    "windMax": 9.01,
+    "windDir": 102,
+    "waveMax": 2.22
    }
   ],
   "location": "Midt i Atlanterhavet, 22,6°N 34,2°V",
   "location_en": "Mid-Atlantic, 22.6°N 34.2°W",
   "location_hi": "अटलांटिक के बीच, 22.6°N 34.2°W"
  },
- "updated": "2026-12-30T23:45:20Z",
+ "updated": "2026-12-31T00:00:24Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -593,7 +593,7 @@
   "dtf_nm": 1587.2,
   "km24": 129.1,
   "rank": 7,
-  "fetched": "2026-12-30T23:45:18Z"
+  "fetched": "2026-12-31T00:00:23Z"
  },
  "positions": [
   {
