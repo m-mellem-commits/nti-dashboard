@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:41:26Z",
+ "updated": "2026-12-31T10:41:25Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,14 +295,14 @@
   "location_hi": "अटलांटिक के बीच, 22.5°N 34.8°W",
   "lat": 22.4603,
   "lon": -34.778,
-  "fetched": "2026-12-31T08:41:26Z",
+  "fetched": "2026-12-31T10:41:25Z",
   "current": {
-   "temp": 24.3,
-   "wind": 8.7,
-   "gust": 11.8,
-   "windDir": 91,
+   "temp": 24.2,
+   "wind": 8.91,
+   "gust": 11.3,
+   "windDir": 92,
    "code": 2,
-   "cloud": 64,
+   "cloud": 59,
    "wave": 2.1,
    "swell": 1.72
   },
@@ -603,7 +603,7 @@
   "date": "2026-12-30",
   "type": "reel",
   "caption": "Three hours of rowing. Then the charger breaks 🔌💥",
-  "likes": 97,
+  "likes": 109,
   "comments": 6,
   "image": "posts/Dhll5kpsTm-.jpg"
  },
