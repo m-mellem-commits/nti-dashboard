@@ -2,52 +2,52 @@
  "weather": {
   "lat": 22.337,
   "lon": -35.237,
-  "fetched": "2026-12-31T12:09:19Z",
+  "fetched": "2026-12-31T12:24:35Z",
   "current": {
    "temp": 24.6,
-   "wind": 7.11,
-   "gust": 10.5,
-   "windDir": 98,
+   "wind": 8.66,
+   "gust": 10.9,
+   "windDir": 93,
    "code": 1,
-   "cloud": 36,
+   "cloud": 38,
    "wave": 2.06,
-   "swell": 1.82
+   "swell": 1.8
   },
   "daily": [
    {
     "date": "2026-12-31",
     "code": 51,
-    "tmax": 24.6,
+    "tmax": 24.8,
     "tmin": 23.1,
     "windMax": 9.55,
-    "windDir": 92,
+    "windDir": 91,
     "waveMax": 2.18
    },
    {
     "date": "2027-01-01",
-    "code": 53,
-    "tmax": 23.9,
+    "code": 51,
+    "tmax": 24.0,
     "tmin": 22.8,
-    "windMax": 8.87,
-    "windDir": 86,
+    "windMax": 9.31,
+    "windDir": 83,
     "waveMax": 2.18
    },
    {
     "date": "2027-01-02",
-    "code": 53,
-    "tmax": 24.0,
+    "code": 51,
+    "tmax": 24.1,
     "tmin": 22.6,
-    "windMax": 8.66,
-    "windDir": 87,
+    "windMax": 9.21,
+    "windDir": 85,
     "waveMax": 2.26
    },
    {
     "date": "2027-01-03",
-    "code": 53,
-    "tmax": 24.6,
+    "code": 51,
+    "tmax": 24.5,
     "tmin": 22.9,
-    "windMax": 8.39,
-    "windDir": 102,
+    "windMax": 8.53,
+    "windDir": 104,
     "waveMax": 2.22
    }
   ],
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 22.3°N 35.2°W",
   "location_hi": "अटलांटिक के बीच, 22.3°N 35.2°W"
  },
- "updated": "2026-12-31T12:09:19Z",
+ "updated": "2026-12-31T12:24:35Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -244,7 +244,7 @@
    "ybId": 29,
    "dtf_nm": 1691.1,
    "km24": 116.2,
-   "rankYB": 29,
+   "rankYB": 30,
    "lat": 22.1555,
    "lon": -32.2995
   },
@@ -254,7 +254,7 @@
    "ybId": 9,
    "dtf_nm": 1681.3,
    "km24": 134.1,
-   "rankYB": 26,
+   "rankYB": 28,
    "lat": 20.1813,
    "lon": -32.3495
   },
@@ -292,11 +292,11 @@
    "name": "The Entrepreneur Ship",
    "cls": "Pairs",
    "ybId": 10,
-   "dtf_nm": 1683.2,
-   "km24": 119.1,
-   "rankYB": 27,
-   "lat": 22.4155,
-   "lon": -32.4698
+   "dtf_nm": 1671.0,
+   "km24": 118.9,
+   "rankYB": 25,
+   "lat": 22.3667,
+   "lon": -32.6849
   },
   {
    "name": "The Exploring Duo",
@@ -424,7 +424,7 @@
    "ybId": 17,
    "dtf_nm": 1672.6,
    "km24": 121.3,
-   "rankYB": 25,
+   "rankYB": 26,
    "lat": 21.9239,
    "lon": -32.6111
   },
@@ -434,7 +434,7 @@
    "ybId": 23,
    "dtf_nm": 1689.1,
    "km24": 127.1,
-   "rankYB": 28,
+   "rankYB": 29,
    "lat": 20.5037,
    "lon": -32.2222
   },
@@ -452,11 +452,11 @@
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "dtf_nm": 1691.5,
-   "km24": 129.7,
-   "rankYB": 30,
-   "lat": 21.1005,
-   "lon": -32.209
+   "dtf_nm": 1679.6,
+   "km24": 126.5,
+   "rankYB": 27,
+   "lat": 21.0108,
+   "lon": -32.4168
   }
  ],
  "race": {
@@ -562,7 +562,7 @@
   "dtf_nm": 1530.1,
   "km24": 149.9,
   "rank": 6,
-  "fetched": "2026-12-31T12:09:17Z"
+  "fetched": "2026-12-31T12:24:23Z"
  },
  "positions": [
   {
