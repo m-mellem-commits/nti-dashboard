@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:40:35Z",
+ "updated": "2027-01-02T06:08:37Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,70 +290,78 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 22,3°N 35,2°V",
-  "location_en": "Mid-Atlantic, 22.3°N 35.2°W",
-  "location_hi": "अटलांटिक के बीच, 22.3°N 35.2°W",
-  "lat": 22.3369,
-  "lon": -35.2374,
-  "fetched": "2026-12-31T14:40:35Z",
+  "location": "Midt i Atlanterhavet, 21,5°N 37,2°V",
+  "location_en": "Mid-Atlantic, 21.5°N 37.2°W",
+  "location_hi": "अटलांटिक के बीच, 21.5°N 37.2°W",
+  "lat": 21.507,
+  "lon": -37.235,
+  "fetched": "2027-01-02T06:08:37Z",
   "current": {
-   "temp": 24,
-   "wind": 8.49,
-   "gust": 11.5,
-   "windDir": 98,
+   "temp": 23.3,
+   "wind": 6.82,
+   "gust": 9.9,
+   "windDir": 77,
    "code": 51,
-   "cloud": 38,
-   "wave": 2.08,
-   "swell": 1.7
+   "cloud": 9,
+   "wave": 2.02,
+   "swell": 0.76
   },
   "daily": [
    {
-    "date": "2026-12-31",
-    "code": 51,
-    "tmax": 24.8,
-    "tmin": 23.1,
-    "windMax": 9.55,
-    "windDir": 91,
-    "waveMax": 2.18
-   },
-   {
-    "date": "2027-01-01",
-    "code": 51,
-    "tmax": 24,
-    "tmin": 22.7,
-    "windMax": 9.31,
-    "windDir": 83,
-    "waveMax": 2.18
-   },
-   {
     "date": "2027-01-02",
     "code": 51,
-    "tmax": 24.1,
-    "tmin": 22.3,
-    "windMax": 9.21,
-    "windDir": 85,
-    "waveMax": 2.26
+    "tmax": 24.7,
+    "tmin": 23.2,
+    "windMax": 8.06,
+    "windDir": 82,
+    "waveMax": 2.1
    },
    {
     "date": "2027-01-03",
-    "code": 51,
-    "tmax": 24.5,
-    "tmin": 23.2,
-    "windMax": 8.53,
-    "windDir": 104,
-    "waveMax": 2.22
+    "code": 53,
+    "tmax": 25.2,
+    "tmin": 23.5,
+    "windMax": 8.62,
+    "windDir": 102,
+    "waveMax": 2.12
+   },
+   {
+    "date": "2027-01-04",
+    "code": 3,
+    "tmax": 24.8,
+    "tmin": 23.7,
+    "windMax": 8.12,
+    "windDir": 102,
+    "waveMax": 1.92
+   },
+   {
+    "date": "2027-01-05",
+    "code": 53,
+    "tmax": 25.2,
+    "tmin": 23.8,
+    "windMax": 7.53,
+    "windDir": 101,
+    "waveMax": 1.84
    }
   ]
  },
  "news": {
   "organizer": [
    {
-    "date": "2026-12-31",
-    "text": "Dag 16: Atlantx leder med 1 459 nautiske mil igjen, The Daisy Voyage var raskest siste døgn med 85 nautiske mil, og Norwegian Team India var dagens største klatrer med to plasser opp.",
-    "text_en": "Day 16: Atlantx leads with 1,459 nautical miles to go, The Daisy Voyage was fastest in the last 24 hours with 85 nautical miles, and Norwegian Team India was the biggest climber, up two places.",
-    "text_hi": "दिन 16: Atlantx 1,459 नॉटिकल मील शेष के साथ आगे है, The Daisy Voyage पिछले 24 घंटों में 85 नॉटिकल मील के साथ सबसे तेज़ रही, और Norwegian Team India दो स्थान ऊपर चढ़कर दिन की सबसे बड़ी छलांग लगाने वाली टीम रही।",
+    "date": "2027-01-02",
+    "text": "Dag 17: AtlantX leder med 1 345 nautiske mil igjen, The Seabirds var raskest siste døgn med 71 nm, og Beyond the Blue klatret to plasser.",
+    "text_en": "Day 17: AtlantX leads with 1,345 nautical miles to go, The Seabirds were fastest over the last day with 71 nm, and Beyond the Blue climbed two places.",
+    "text_hi": "दिन 17: AtlantX 1,345 समुद्री मील शेष के साथ आगे है, The Seabirds पिछले दिन 71 nm के साथ सबसे तेज़ रहे, और Beyond the Blue दो स्थान ऊपर चढ़ी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
+   },
+   {
+    "date": "2027-01-01",
+    "text": "Arrangøren ønsker godt nytt år: de 40 lagene feiret nyttårsaften et sted mellom La Gomera og Antigua, mens familiene snart pakker for mottakelsen i English Harbour.",
+    "text_en": "The organiser wishes a happy new year: the 40 crews saw in 2027 somewhere between La Gomera and Antigua, while families will soon pack for the welcome in English Harbour.",
+    "text_hi": "आयोजक नए साल की शुभकामनाएँ देता है: 40 टीमों ने ला गोमेरा और एंटीगुआ के बीच कहीं 2027 का स्वागत किया, जबकि परिवार जल्द ही इंग्लिश हार्बर में स्वागत के लिए तैयारी करेंगे।",
+    "url": "https://www.instagram.com/worlds.toughest.row/p/DhqcLyzij9M/",
+    "source": "Instagram @worlds.toughest.row"
    },
    {
     "date": "2026-12-28",
@@ -418,17 +426,25 @@
     "text_hi": "आयोजक बताते हैं कि दौड़ को रोज़ाना कैसे फ़ॉलो करें, और बताते हैं कि 40 टीमें मिलकर 17–22 नॉट की हवा और 2–3 मीटर ऊँची लहरों में 16,679 नॉटिकल मील चप्पू चला चुकी हैं।",
     "url": "https://www.instagram.com/worlds.toughest.row/p/DhQSXMdiNO2/",
     "source": "Instagram @worlds.toughest.row"
-   },
-   {
-    "date": "2026-12-17",
-    "text": "Arrangøren minner om at 40 lag med 121 roere fra 18 nasjoner nå er på vei mot Antigua, og at alle båtene kan følges på live-siden.",
-    "text_en": "The organiser notes that 40 crews with 121 rowers from 18 nations are now heading for Antigua, and every boat can be followed on the live page.",
-    "text_hi": "आयोजक बताते हैं कि 18 देशों के 121 रोअर वाली 40 टीमें अब एंटीगुआ की ओर बढ़ रही हैं, और हर नाव को लाइव पेज पर फ़ॉलो किया जा सकता है।",
-    "url": "https://www.instagram.com/worlds.toughest.row/reel/DhDvtHfIz2Q/",
-    "source": "Instagram @worlds.toughest.row"
    }
   ],
   "team": [
+   {
+    "date": "2027-01-01",
+    "text": "Dag 13: lagets tøffeste natt så langt ga ny toppfart på 12,5 knop – ingen tørre klær, men rikelig med knekkebrød.",
+    "text_en": "Day 13: the crew's toughest night so far brought a new top speed of 12.5 knots – no dry clothes, but plenty of crispbread.",
+    "text_hi": "दिन 13: टीम की अब तक की सबसे कठिन रात में 12.5 नॉट की नई सर्वोच्च गति मिली – सूखे कपड़े नहीं, पर क्रिस्पब्रेड भरपूर।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhqSLxVgkzt/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Del 2 av laderdramaet: ny ladeport er satt inn, strømmen slås på og laget krysser fingrene for at det virker.",
+    "text_en": "Part 2 of the charger drama: a new charging port is fitted, the power goes on and the crew keep their fingers crossed that it works.",
+    "text_hi": "चार्जर की कहानी का भाग 2: नया चार्जिंग पोर्ट लगाया गया, बिजली चालू की गई और टीम उम्मीद कर रही है कि यह काम करेगा।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhnd7aMMbo6/",
+    "source": "Instagram"
+   },
    {
     "date": "2026-12-30",
     "text": "Dag 12: etter tre timers roing røk laderen, trolig fordi fuktighet kom inn i USB-porten – heldigvis hadde laget med reservedeler.",
@@ -492,25 +508,25 @@
     "text_hi": "दिन 8: रात भर में टीम सभी 40 नावों में दूसरी सबसे तेज़ रही, 9.9 नॉट की नई शीर्ष गति हासिल की और 19वें से 11वें स्थान पर पहुँची।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhdO5KHO4qG/",
     "source": "Instagram"
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Laget ser tilbake på dag 7: store bølger, sterk vind og ingenting om bord som holder seg tørt – men båten nådde 8,9 knop og de kommer seg framover.",
-    "text_en": "The crew looks back at day 7: big waves, strong wind and nothing on board staying dry – but the boat hit 8.9 knots and they keep moving forward.",
-    "text_hi": "टीम दिन 7 को याद करती है: ऊँची लहरें, तेज़ हवा और नाव पर कुछ भी सूखा नहीं रहता – फिर भी नाव 8.9 नॉट तक पहुँची और वे आगे बढ़ते रहे।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhdI_JdufnH/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Laget presenterer mannskapet – Rakesh, Oddbjørn, Dippo og Kim – og melder at de etter 11 dager har rodd rundt 1 250 km, ligger på 11. plass av 40 båter og bare én nautisk mil bak 10. plass.",
-    "text_en": "The team introduces the crew – Rakesh, Oddbjørn, Dippo and Kim – and reports that after 11 days they have rowed about 1,250 km, sit 11th of 40 boats and are just one nautical mile behind 10th place.",
-    "text_hi": "टीम अपने दल – राकेश, ओडब्यॉर्न, डिप्पो और किम – का परिचय देती है और बताती है कि 11 दिनों में उन्होंने लगभग 1,250 किमी नाव चलाई है, वे 40 नावों में 11वें स्थान पर हैं और 10वें स्थान से सिर्फ एक समुद्री मील पीछे हैं।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/p/DhacIFwJExj/",
-    "source": "Instagram"
    }
   ],
   "sponsor": [
+   {
+    "date": "2027-01-01",
+    "text": "Delphi melder at laget satte ny toppfart på 12,5 knop i vind opp mot 30 m/s i kastene, og at «Delphi-båten» nå har klatret til 5. plass.",
+    "text_en": "Delphi reports that the crew set a new top speed of 12.5 knots in gusts of up to 30 m/s, and that the 'Delphi boat' has now climbed to 5th place.",
+    "text_hi": "Delphi बताता है कि टीम ने 30 मी/से तक के झोंकों में 12.5 नॉट की नई सर्वोच्च गति हासिल की, और 'Delphi नाव' अब 5वें स्थान पर पहुँच गई है।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhqU6WPgHeb/",
+    "source": "Instagram @delphi_fondene"
+   },
+   {
+    "date": "2026-12-31",
+    "text": "Delphi ønsker godt nytt år og forteller at laget ror inn i 2027 i høye bølger – urolig sjø bygger ferdigheter, også i markedet.",
+    "text_en": "Delphi wishes everyone a happy new year and says the crew is rowing into 2027 in big waves – rough seas build skill, in the markets too.",
+    "text_hi": "Delphi नए साल की शुभकामनाएँ देता है और बताता है कि टीम ऊँची लहरों में 2027 में प्रवेश कर रही है – उथल-पुथल वाला समुद्र कौशल बनाता है, बाज़ार में भी।",
+    "url": "https://www.instagram.com/delphi_fondene/p/DhnorJAAHhJ/",
+    "source": "Instagram @delphi_fondene"
+   },
    {
     "date": "2026-12-30",
     "text": "Delphi deler et morgenbilde fra «Delphi-båten» med kaffe og soloppgang, og Oddbjørn forteller om å være til stede og ta én oppgave av gangen.",
@@ -574,22 +590,6 @@
     "text_hi": "Delphi उस उड़ने वाली मछली का ज़िक्र करता है जिसने Kim को लगभग गिरा दिया था, और इसकी तुलना वित्तीय बाज़ारों से करता है: हर चीज़ का अनुमान नहीं लगाया जा सकता, और अप्रत्याशित होने पर शांत रहना ज़रूरी है।",
     "url": "https://www.instagram.com/delphi_fondene/p/DhTijFfCXcZ/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "Delphi presenterer seg som «aksjeplukkere med sans for ekstremsport», takker byråene bak kampanjen rundt laget og forteller at Kampanje har omtalt den.",
-    "text_en": "Delphi calls itself 'stock pickers with a taste for extreme sports', thanks the agencies behind its campaign around the crew and notes that Kampanje has covered it.",
-    "text_hi": "Delphi खुद को 'एक्सट्रीम स्पोर्ट्स के शौकीन स्टॉक पिकर' बताता है, टीम से जुड़े अपने अभियान के पीछे की एजेंसियों का धन्यवाद करता है और बताता है कि Kampanje ने इसके बारे में लिखा है।",
-    "url": "https://www.instagram.com/delphi_fondene/p/DhStJrTN3Ld/",
-    "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Delphi sammenligner været på Atlanterhavet med svingningene i aksjemarkedet og viser til en Finansavisen-sak om å ta kalkulert risiko, med laget som eksempel.",
-    "text_en": "Delphi compares the weather on the Atlantic with swings in the stock market and points to a Finansavisen feature on taking calculated risks, using the crew as an example.",
-    "text_hi": "Delphi अटलांटिक के मौसम की तुलना शेयर बाज़ार के उतार-चढ़ाव से करता है और टीम को उदाहरण बनाकर सोच-समझकर जोखिम लेने पर Finansavisen के एक लेख की ओर इशारा करता है।",
-    "url": "https://www.instagram.com/delphi_fondene/p/DhQYQw0NMvt/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhll5kpsTm-/",
-  "date": "2026-12-30",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhqSLxVgkzt/",
+  "date": "2027-01-01",
   "type": "reel",
-  "caption": "Three hours of rowing. Then the charger breaks 🔌💥",
-  "likes": 116,
-  "comments": 6,
-  "image": "posts/Dhll5kpsTm-.jpg"
+  "caption": "12.5 knots. In a rowing boat 🚀",
+  "likes": 107,
+  "comments": 10,
+  "image": "posts/DhqSLxVgkzt.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
