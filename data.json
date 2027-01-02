@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:41:44Z",
+ "updated": "2027-01-02T14:42:33Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,15 +295,15 @@
   "location_hi": "अटलांटिक के बीच, 21.3°N 37.6°W",
   "lat": 21.2931,
   "lon": -37.6008,
-  "fetched": "2027-01-02T12:40:00Z",
+  "fetched": "2027-01-02T14:42:33Z",
   "current": {
-   "temp": 24.1,
-   "wind": 8.06,
+   "temp": 24,
+   "wind": 7.77,
    "gust": 10.6,
-   "windDir": 83,
-   "code": 0,
-   "cloud": 13,
-   "wave": 1.98,
+   "windDir": 86,
+   "code": 51,
+   "cloud": 30,
+   "wave": 2.02,
    "swell": 0.78
   },
   "daily": [
@@ -603,7 +603,7 @@
   "date": "2027-01-01",
   "type": "reel",
   "caption": "12.5 knots. In a rowing boat 🚀",
-  "likes": 127,
+  "likes": 132,
   "comments": 11,
   "image": "posts/DhqSLxVgkzt.jpg"
  },
