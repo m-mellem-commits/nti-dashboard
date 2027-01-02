@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:41:13Z",
+ "updated": "2027-01-02T18:41:11Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -295,16 +295,16 @@
   "location_hi": "अटलांटिक के बीच, 21.2°N 37.8°W",
   "lat": 21.168,
   "lon": -37.808,
-  "fetched": "2027-01-02T16:41:13Z",
+  "fetched": "2027-01-02T18:41:11Z",
   "current": {
-   "temp": 24.2,
-   "wind": 7.29,
-   "gust": 10,
-   "windDir": 84,
-   "code": 0,
-   "cloud": 15,
+   "temp": 24.4,
+   "wind": 7.42,
+   "gust": 9.7,
+   "windDir": 78,
+   "code": 51,
+   "cloud": 25,
    "wave": 2.02,
-   "swell": 1.18
+   "swell": 1.58
   },
   "daily": [
    {
@@ -430,6 +430,14 @@
   ],
   "team": [
    {
+    "date": "2027-01-02",
+    "text": "Episode 2 av lagets videoserie: Chirag velger tre norske kjendiser han ville rodd over Atlanteren med, og spør følgerne hvem de ville valgt.",
+    "text_en": "Episode 2 of the team's video series: Chirag picks three Norwegian celebrities he would row across the Atlantic with, and asks followers who they would choose.",
+    "text_hi": "टीम की वीडियो सीरीज़ का दूसरा एपिसोड: चिराग तीन नॉर्वेजियन हस्तियों को चुनते हैं जिनके साथ वे अटलांटिक पार करना चाहेंगे, और फ़ॉलोअर्स से पूछते हैं कि वे किसे चुनेंगे।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhs8UrsMxu-/",
+    "source": "Instagram"
+   },
+   {
     "date": "2027-01-01",
     "text": "Dag 13: lagets tøffeste natt så langt ga ny toppfart på 12,5 knop – ingen tørre klær, men rikelig med knekkebrød.",
     "text_en": "Day 13: the crew's toughest night so far brought a new top speed of 12.5 knots – no dry clothes, but plenty of crispbread.",
@@ -499,14 +507,6 @@
     "text_en": "Santa hats on and oars in the water: the crew shows what Christmas Eve on day 9 looked like in the middle of the Atlantic, and asks followers where they spent theirs.",
     "text_hi": "सांता टोपी पहने और चप्पू पानी में: टीम दिखाती है कि अटलांटिक के बीच दिन 9 पर क्रिसमस की पूर्व संध्या कैसी थी, और फ़ॉलोअर्स से पूछती है कि उन्होंने अपनी कहाँ बिताई।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhftSHms7cG/",
-    "source": "Instagram"
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Dag 8: laget var nest raskest av alle 40 båtene i løpet av natten, satte ny toppfart på 9,9 knop og klatret fra 19. til 11. plass.",
-    "text_en": "Day 8: the crew was the second-fastest of all 40 boats overnight, set a new top speed of 9.9 knots and climbed from 19th to 11th place.",
-    "text_hi": "दिन 8: रात भर में टीम सभी 40 नावों में दूसरी सबसे तेज़ रही, 9.9 नॉट की नई शीर्ष गति हासिल की और 19वें से 11वें स्थान पर पहुँची।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhdO5KHO4qG/",
     "source": "Instagram"
    }
   ],
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhqSLxVgkzt/",
-  "date": "2027-01-01",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhs8UrsMxu-/",
+  "date": "2027-01-02",
   "type": "reel",
-  "caption": "12.5 knots. In a rowing boat 🚀",
-  "likes": 134,
-  "comments": 11,
-  "image": "posts/DhqSLxVgkzt.jpg"
+  "caption": "Chirag picks three Norwegian celebrities to row across the Atlantic with 🚣",
+  "likes": 27,
+  "comments": 6,
+  "image": "posts/Dhs8UrsMxu-.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
