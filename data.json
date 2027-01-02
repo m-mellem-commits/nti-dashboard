@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:08:37Z",
+ "updated": "2027-01-02T06:57:50Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -293,16 +293,16 @@
   "location": "Midt i Atlanterhavet, 21,5°N 37,2°V",
   "location_en": "Mid-Atlantic, 21.5°N 37.2°W",
   "location_hi": "अटलांटिक के बीच, 21.5°N 37.2°W",
-  "lat": 21.507,
-  "lon": -37.235,
-  "fetched": "2027-01-02T06:08:37Z",
+  "lat": 21.5074,
+  "lon": -37.2347,
+  "fetched": "2027-01-02T06:57:50Z",
   "current": {
    "temp": 23.3,
-   "wind": 6.82,
-   "gust": 9.9,
+   "wind": 7.03,
+   "gust": 9.4,
    "windDir": 77,
-   "code": 51,
-   "cloud": 9,
+   "code": 1,
+   "cloud": 30,
    "wave": 2.02,
    "swell": 0.76
   },
