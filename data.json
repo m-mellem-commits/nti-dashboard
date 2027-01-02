@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:41:11Z",
+ "updated": "2027-01-02T20:43:30Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 21,2°N 37,8°V",
-  "location_en": "Mid-Atlantic, 21.2°N 37.8°W",
-  "location_hi": "अटलांटिक के बीच, 21.2°N 37.8°W",
-  "lat": 21.168,
-  "lon": -37.808,
-  "fetched": "2027-01-02T18:41:11Z",
+  "location": "Midt i Atlanterhavet, 21,1°N 38,0°V",
+  "location_en": "Mid-Atlantic, 21.1°N 38.0°W",
+  "location_hi": "अटलांटिक के बीच, 21.1°N 38.0°W",
+  "lat": 21.057,
+  "lon": -37.999,
+  "fetched": "2027-01-02T20:43:30Z",
   "current": {
-   "temp": 24.4,
-   "wind": 7.42,
-   "gust": 9.7,
-   "windDir": 78,
+   "temp": 24.3,
+   "wind": 7.32,
+   "gust": 9.5,
+   "windDir": 72,
    "code": 51,
-   "cloud": 25,
+   "cloud": 28,
    "wave": 2.02,
-   "swell": 1.58
+   "swell": 1.6
   },
   "daily": [
    {
     "date": "2027-01-02",
     "code": 51,
-    "tmax": 24.6,
-    "tmin": 23.1,
-    "windMax": 8.71,
-    "windDir": 84,
-    "waveMax": 2.06
+    "tmax": 24.8,
+    "tmin": 22.5,
+    "windMax": 8.23,
+    "windDir": 82,
+    "waveMax": 2.04
    },
    {
     "date": "2027-01-03",
-    "code": 51,
-    "tmax": 24.9,
-    "tmin": 23.9,
-    "windMax": 8.37,
+    "code": 53,
+    "tmax": 24.8,
+    "tmin": 23.5,
+    "windMax": 8.28,
     "windDir": 102,
     "waveMax": 2.08
    },
    {
     "date": "2027-01-04",
-    "code": 3,
+    "code": 51,
     "tmax": 25,
-    "tmin": 24,
-    "windMax": 7.99,
-    "windDir": 101,
+    "tmin": 23.7,
+    "windMax": 7.75,
+    "windDir": 98,
     "waveMax": 1.9
    },
    {
     "date": "2027-01-05",
     "code": 51,
-    "tmax": 25.4,
-    "tmin": 23.8,
-    "windMax": 7.68,
+    "tmax": 25.2,
+    "tmin": 23.6,
+    "windMax": 8,
     "windDir": 96,
-    "waveMax": 2
+    "waveMax": 1.98
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2027-01-02",
-    "text": "Dag 18: AtlantX leder med 1 305 nautiske mil igjen, Oardinary Crew var raskest siste døgn med 72 nautiske mil, og Coastal Commanders klatret mest.",
-    "text_en": "Day 18: AtlantX leads with 1,305 nautical miles to go, Oardinary Crew was fastest over the last 24 hours with 72 nautical miles, and Coastal Commanders climbed the most.",
-    "text_hi": "दिन 18: AtlantX 1,305 समुद्री मील शेष के साथ सबसे आगे है, Oardinary Crew पिछले 24 घंटों में 72 समुद्री मील के साथ सबसे तेज़ रही, और Coastal Commanders सबसे ज़्यादा ऊपर चढ़ी।",
+    "text": "Dag 18: AtlantX leder med 1 294 nautiske mil igjen, The Daisy Voyage var raskest siste døgn med 77 nautiske mil, og Coastal Commanders klatret mest.",
+    "text_en": "Day 18: AtlantX leads with 1,294 nautical miles to go, The Daisy Voyage was fastest over the last 24 hours with 77 nautical miles, and Coastal Commanders climbed the most.",
+    "text_hi": "दिन 18: AtlantX 1,294 समुद्री मील शेष के साथ सबसे आगे है, The Daisy Voyage पिछले 24 घंटों में 77 समुद्री मील के साथ सबसे तेज़ रही, और Coastal Commanders सबसे ज़्यादा ऊपर चढ़ी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -431,6 +431,14 @@
   "team": [
    {
     "date": "2027-01-02",
+    "text": "Godt nytt år fra midt i Atlanterhavet: på dag 16 markerte laget nyttårsfeiringen om bord i båten og sender hilsener hjem.",
+    "text_en": "Happy New Year from the middle of the Atlantic: on day 16 the crew marked the New Year on board and send greetings home.",
+    "text_hi": "अटलांटिक के बीच से नया साल मुबारक: दिन 16 पर टीम ने नाव पर नए साल का जश्न मनाया और घर शुभकामनाएँ भेजीं।",
+    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhtD28UM988/",
+    "source": "Instagram"
+   },
+   {
+    "date": "2027-01-02",
     "text": "Episode 2 av lagets videoserie: Chirag velger tre norske kjendiser han ville rodd over Atlanteren med, og spør følgerne hvem de ville valgt.",
     "text_en": "Episode 2 of the team's video series: Chirag picks three Norwegian celebrities he would row across the Atlantic with, and asks followers who they would choose.",
     "text_hi": "टीम की वीडियो सीरीज़ का दूसरा एपिसोड: चिराग तीन नॉर्वेजियन हस्तियों को चुनते हैं जिनके साथ वे अटलांटिक पार करना चाहेंगे, और फ़ॉलोअर्स से पूछते हैं कि वे किसे चुनेंगे।",
@@ -500,17 +508,17 @@
     "text_hi": "अपने सबसे करीबी परिवार के बिना क्रिसमस: टीम बताती है कि यह मुश्किल था, लेकिन दिन 10 पर घर फ़ोन करना बहुत मायने रखता था, और उस समर्थन के लिए धन्यवाद देती है जो उन्हें आगे बढ़ाता है।",
     "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhiSb-rsXwc/",
     "source": "Instagram"
-   },
-   {
-    "date": "2026-12-28",
-    "text": "Nisseluer på og årene i vannet: laget viser hvordan julaften på dag 9 så ut midt på Atlanteren, og spør følgerne hvor de feiret sin.",
-    "text_en": "Santa hats on and oars in the water: the crew shows what Christmas Eve on day 9 looked like in the middle of the Atlantic, and asks followers where they spent theirs.",
-    "text_hi": "सांता टोपी पहने और चप्पू पानी में: टीम दिखाती है कि अटलांटिक के बीच दिन 9 पर क्रिसमस की पूर्व संध्या कैसी थी, और फ़ॉलोअर्स से पूछती है कि उन्होंने अपनी कहाँ बिताई।",
-    "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhftSHms7cG/",
-    "source": "Instagram"
    }
   ],
   "sponsor": [
+   {
+    "date": "2027-01-02",
+    "text": "Delphi trekker fram de tre årene med forberedelser bak eventyret, og Dipesh Aasbø-Patel forteller at trening og gode rutiner tar ned risikoen.",
+    "text_en": "Delphi highlights the three years of preparation behind the adventure, and Dipesh Aasbø-Patel explains that training and good routines reduce the risk.",
+    "text_hi": "Delphi इस रोमांच के पीछे तीन साल की तैयारी को उजागर करता है, और Dipesh Aasbø-Patel बताते हैं कि प्रशिक्षण और अच्छी दिनचर्या जोखिम कम करती है।",
+    "url": "https://www.instagram.com/delphi_fondene/reel/DhtMyzSASXU/",
+    "source": "Instagram @delphi_fondene"
+   },
    {
     "date": "2027-01-01",
     "text": "Delphi melder at laget satte ny toppfart på 12,5 knop i vind opp mot 30 m/s i kastene, og at «Delphi-båten» nå har klatret til 5. plass.",
@@ -582,14 +590,6 @@
     "text_hi": "Delphi और Norwegian Team India एक साझा पोस्ट में सभी फ़ॉलोअर्स को क्रिसमस और नए साल की शुभकामनाएँ देते हैं।",
     "url": "https://www.instagram.com/delphi_fondene/p/DhU6XTstdaM/",
     "source": "Instagram @delphi_fondene"
-   },
-   {
-    "date": "2026-12-23",
-    "text": "Delphi trekker fram flygefisken som nesten slo Kim ut, og sammenligner det med finansmarkedene: ikke alt kan forutses, og man må holde roen når det uventede skjer.",
-    "text_en": "Delphi highlights the flying fish that nearly knocked Kim out and compares it with financial markets: not everything can be foreseen, and you have to stay calm when the unexpected happens.",
-    "text_hi": "Delphi उस उड़ने वाली मछली का ज़िक्र करता है जिसने Kim को लगभग गिरा दिया था, और इसकी तुलना वित्तीय बाज़ारों से करता है: हर चीज़ का अनुमान नहीं लगाया जा सकता, और अप्रत्याशित होने पर शांत रहना ज़रूरी है।",
-    "url": "https://www.instagram.com/delphi_fondene/p/DhTijFfCXcZ/",
-    "source": "Instagram @delphi_fondene"
    }
   ]
  },
@@ -599,13 +599,13 @@
  ],
  "latestPost": {
   "account": "worlds_toughest_row_nti",
-  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/Dhs8UrsMxu-/",
+  "url": "https://www.instagram.com/worlds_toughest_row_nti/reel/DhtD28UM988/",
   "date": "2027-01-02",
   "type": "reel",
-  "caption": "Chirag picks three Norwegian celebrities to row across the Atlantic with 🚣",
-  "likes": 27,
-  "comments": 6,
-  "image": "posts/Dhs8UrsMxu-.jpg"
+  "caption": "Happy New Year from the middle of the Atlantic 🥂",
+  "likes": 62,
+  "comments": 9,
+  "image": "posts/DhtD28UM988.jpg"
  },
  "notes_en": [
   "Instagram posts are fetched from the profile pages without logging in.",
