@@ -2,14 +2,14 @@
  "weather": {
   "lat": 21.577,
   "lon": -37.056,
-  "fetched": "2027-01-02T00:17:21Z",
+  "fetched": "2027-01-02T00:32:26Z",
   "current": {
-   "temp": 23.9,
-   "wind": 7.45,
-   "gust": 9.8,
-   "windDir": 92,
-   "code": 53,
-   "cloud": 36,
+   "temp": 24.2,
+   "wind": 7.36,
+   "gust": 10.0,
+   "windDir": 88,
+   "code": 51,
+   "cloud": 58,
    "wave": 2.0,
    "swell": 0.72
   },
@@ -18,36 +18,36 @@
     "date": "2027-01-02",
     "code": 53,
     "tmax": 24.6,
-    "tmin": 22.7,
-    "windMax": 8.11,
-    "windDir": 85,
+    "tmin": 23.1,
+    "windMax": 8.23,
+    "windDir": 83,
     "waveMax": 2.12
    },
    {
     "date": "2027-01-03",
     "code": 53,
-    "tmax": 24.7,
-    "tmin": 23.9,
-    "windMax": 8.59,
+    "tmax": 25.0,
+    "tmin": 23.1,
+    "windMax": 8.71,
     "windDir": 103,
     "waveMax": 2.12
    },
    {
     "date": "2027-01-04",
-    "code": 51,
-    "tmax": 24.9,
-    "tmin": 23.8,
-    "windMax": 7.98,
+    "code": 3,
+    "tmax": 25.0,
+    "tmin": 23.7,
+    "windMax": 8.37,
     "windDir": 101,
     "waveMax": 1.92
    },
    {
     "date": "2027-01-05",
     "code": 51,
-    "tmax": 24.6,
-    "tmin": 22.9,
-    "windMax": 7.1,
-    "windDir": 110,
+    "tmax": 24.9,
+    "tmin": 23.6,
+    "windMax": 7.97,
+    "windDir": 101,
     "waveMax": 1.86
    }
   ],
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 21.6°N 37.1°W",
   "location_hi": "अटलांटिक के बीच, 21.6°N 37.1°W"
  },
- "updated": "2027-01-02T00:17:21Z",
+ "updated": "2027-01-02T00:32:26Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -593,7 +593,7 @@
   "dtf_nm": 1424.1,
   "km24": 125.5,
   "rank": 5,
-  "fetched": "2027-01-02T00:17:18Z"
+  "fetched": "2027-01-02T00:32:25Z"
  },
  "positions": [
   {
