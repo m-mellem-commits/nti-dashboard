@@ -2,16 +2,16 @@
  "weather": {
   "lat": 21.293,
   "lon": -37.601,
-  "fetched": "2027-01-02T12:04:59Z",
+  "fetched": "2027-01-02T12:20:04Z",
   "current": {
-   "temp": 24.2,
-   "wind": 7.54,
-   "gust": 9.9,
+   "temp": 24.3,
+   "wind": 7.64,
+   "gust": 10.0,
    "windDir": 79,
    "code": 0,
    "cloud": 10,
    "wave": 1.98,
-   "swell": 0.76
+   "swell": 0.78
   },
   "daily": [
    {
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 21.3°N 37.6°W",
   "location_hi": "अटलांटिक के बीच, 21.3°N 37.6°W"
  },
- "updated": "2027-01-02T12:04:59Z",
+ "updated": "2027-01-02T12:20:05Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -101,11 +101,11 @@
    "name": "Atlantx",
    "cls": "Fours",
    "ybId": 30,
-   "dtf_nm": 1332.0,
-   "km24": 110.6,
+   "dtf_nm": 1318.2,
+   "km24": 119.5,
    "rankYB": 1,
-   "lat": 19.49,
-   "lon": -38.5153
+   "lat": 19.4173,
+   "lon": -38.7557
   },
   {
    "name": "Blades of Oary",
@@ -593,7 +593,7 @@
   "dtf_nm": 1391.9,
   "km24": 121.2,
   "rank": 5,
-  "fetched": "2027-01-02T12:04:56Z"
+  "fetched": "2027-01-02T12:20:03Z"
  },
  "positions": [
   {
