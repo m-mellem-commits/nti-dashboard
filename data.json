@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:41:12Z",
+ "updated": "2027-01-02T12:41:44Z",
  "status": "racing",
  "race": {
   "name": "World's Toughest Row – Atlantic 2026",
@@ -290,58 +290,58 @@
   }
  ],
  "weather": {
-  "location": "Midt i Atlanterhavet, 21,4°N 37,4°V",
-  "location_en": "Mid-Atlantic, 21.4°N 37.4°W",
-  "location_hi": "अटलांटिक के बीच, 21.4°N 37.4°W",
-  "lat": 21.3954,
-  "lon": -37.4227,
-  "fetched": "2027-01-02T10:41:12Z",
+  "location": "Midt i Atlanterhavet, 21,3°N 37,6°V",
+  "location_en": "Mid-Atlantic, 21.3°N 37.6°W",
+  "location_hi": "अटलांटिक के बीच, 21.3°N 37.6°W",
+  "lat": 21.2931,
+  "lon": -37.6008,
+  "fetched": "2027-01-02T12:40:00Z",
   "current": {
-   "temp": 24,
-   "wind": 7.11,
-   "gust": 9.3,
+   "temp": 24.1,
+   "wind": 8.06,
+   "gust": 10.6,
    "windDir": 83,
    "code": 0,
-   "cloud": 15,
-   "wave": 2,
+   "cloud": 13,
+   "wave": 1.98,
    "swell": 0.78
   },
   "daily": [
    {
     "date": "2027-01-02",
-    "code": 53,
-    "tmax": 24.5,
-    "tmin": 22.4,
-    "windMax": 8.47,
+    "code": 51,
+    "tmax": 24.7,
+    "tmin": 23,
+    "windMax": 8.67,
     "windDir": 83,
-    "waveMax": 2.08
+    "waveMax": 2.1
    },
    {
     "date": "2027-01-03",
     "code": 51,
-    "tmax": 24.7,
-    "tmin": 24,
-    "windMax": 8.26,
+    "tmax": 24.8,
+    "tmin": 23.8,
+    "windMax": 8.5,
     "windDir": 103,
-    "waveMax": 2.08
+    "waveMax": 2.12
    },
    {
     "date": "2027-01-04",
     "code": 3,
-    "tmax": 25.1,
-    "tmin": 23.8,
-    "windMax": 8.56,
-    "windDir": 102,
+    "tmax": 25,
+    "tmin": 23.9,
+    "windMax": 8.3,
+    "windDir": 98,
     "waveMax": 1.9
    },
    {
     "date": "2027-01-05",
     "code": 51,
-    "tmax": 24.7,
-    "tmin": 22.7,
-    "windMax": 8.63,
-    "windDir": 96,
-    "waveMax": 1.8
+    "tmax": 25.1,
+    "tmin": 23.8,
+    "windMax": 7.91,
+    "windDir": 93,
+    "waveMax": 2.04
    }
   ]
  },
@@ -349,9 +349,9 @@
   "organizer": [
    {
     "date": "2027-01-02",
-    "text": "Dag 18: AtlantX leder med 1 332 nautiske mil igjen, mens Oardinary Crew var raskest siste døgn med 72 nautiske mil og klatret mest.",
-    "text_en": "Day 18: AtlantX leads with 1,332 nautical miles to go, while Oardinary Crew was fastest over the last 24 hours with 72 nautical miles and climbed the most.",
-    "text_hi": "दिन 18: AtlantX 1,332 समुद्री मील शेष के साथ सबसे आगे है, जबकि Oardinary Crew पिछले 24 घंटों में 72 समुद्री मील के साथ सबसे तेज़ रही और सबसे ज़्यादा ऊपर चढ़ी।",
+    "text": "Dag 18: AtlantX leder med 1 318 nautiske mil igjen, Oardinary Crew var raskest siste døgn med 73 nautiske mil, og Coastal Commanders klatret mest.",
+    "text_en": "Day 18: AtlantX leads with 1,318 nautical miles to go, Oardinary Crew was fastest over the last 24 hours with 73 nautical miles, and Coastal Commanders climbed the most.",
+    "text_hi": "दिन 18: AtlantX 1,318 समुद्री मील शेष के साथ सबसे आगे है, Oardinary Crew पिछले 24 घंटों में 73 समुद्री मील के साथ सबसे तेज़ रही, और Coastal Commanders सबसे ज़्यादा ऊपर चढ़ी।",
     "url": "https://www.worldstoughestrow.com/live/",
     "source": "worldstoughestrow.com"
    },
@@ -603,7 +603,7 @@
   "date": "2027-01-01",
   "type": "reel",
   "caption": "12.5 knots. In a rowing boat 🚀",
-  "likes": 123,
+  "likes": 127,
   "comments": 11,
   "image": "posts/DhqSLxVgkzt.jpg"
  },
