@@ -2,14 +2,14 @@
  "weather": {
   "lat": 21.507,
   "lon": -37.235,
-  "fetched": "2027-01-02T04:09:30Z",
+  "fetched": "2027-01-02T04:24:35Z",
   "current": {
-   "temp": 24.4,
-   "wind": 6.6,
-   "gust": 8.7,
-   "windDir": 83,
+   "temp": 24.3,
+   "wind": 6.77,
+   "gust": 8.8,
+   "windDir": 82,
    "code": 51,
-   "cloud": 20,
+   "cloud": 26,
    "wave": 2.0,
    "swell": 0.74
   },
@@ -55,7 +55,7 @@
   "location_en": "Mid-Atlantic, 21.5°N 37.2°W",
   "location_hi": "अटलांटिक के बीच, 21.5°N 37.2°W"
  },
- "updated": "2027-01-02T04:09:31Z",
+ "updated": "2027-01-02T04:24:36Z",
  "fleet": [
   {
    "name": "Force Atlantic",
@@ -452,11 +452,11 @@
    "name": "Wrekin OARsome",
    "cls": "Trios",
    "ybId": 18,
-   "dtf_nm": 1585.1,
-   "km24": 108.8,
+   "dtf_nm": 1575.9,
+   "km24": 107.3,
    "rankYB": 28,
-   "lat": 20.5288,
-   "lon": -34.0756
+   "lat": 20.4898,
+   "lon": -34.237
   }
  ],
  "race": {
@@ -593,7 +593,7 @@
   "dtf_nm": 1413.7,
   "km24": 118.8,
   "rank": 5,
-  "fetched": "2027-01-02T04:09:29Z"
+  "fetched": "2027-01-02T04:24:34Z"
  },
  "positions": [
   {
